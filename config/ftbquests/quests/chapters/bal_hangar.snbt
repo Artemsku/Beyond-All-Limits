@@ -1,0 +1,382 @@
+{
+	filename: "bal_hangar"
+	group: ""
+	icon: "aeronautics:andesite_propeller"
+	id: "689EE4F09AC078E2"
+	order_index: 17
+	quest_links: []
+	quests: [
+		{
+			id: "6BB6618DCD97C3EB"
+			x: 0.0d
+			y: 0.0d
+			title: "The Test Hangar"
+			subtitle: "Pack a wrench and goggles. Work over an empty field and keep the first prototype small."
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [
+				{
+					id: "65DD1EED0EB4285A"
+					type: "item"
+					item: "create:wrench"
+				}
+				{
+					id: "65315CF2DBAF8376"
+					type: "item"
+					item: "create:goggles"
+				}
+			]
+			rewards: [
+				{
+					id: "647D8F8FBABE7F01"
+					type: "item"
+					item: "create:andesite_alloy"
+					count: 6
+				}
+				{
+					id: "619FB1DA8310684F"
+					type: "item"
+					item: "minecraft:bread"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "6C49E913A17E7770"
+			x: 2.0d
+			y: -2.0d
+			title: "A Pocket of Air"
+			subtitle: "Start with four white envelope blocks. Save room for the burner below."
+			shape: "circle"
+			dependencies: ["6BB6618DCD97C3EB"]
+			tasks: [
+				{
+					id: "625D26B57D8D8E87"
+					type: "item"
+					item: "aeronautics:white_envelope"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "6071D9E7A79F436B"
+					type: "item"
+					item: "minecraft:string"
+					count: 12
+				}
+			]
+		}
+		{
+			id: "64745E96B5BE56A2"
+			x: 4.0d
+			y: -2.0d
+			title: "Heat Control"
+			subtitle: "Prepare an adjustable burner. Check its controls before you assemble the hull."
+			shape: "circle"
+			dependencies: ["6C49E913A17E7770"]
+			tasks: [
+				{
+					id: "6EE650A87175381E"
+					type: "item"
+					item: "aeronautics:adjustable_burner"
+				}
+			]
+			rewards: [
+				{
+					id: "6E4BF59F4BA10959"
+					type: "item"
+					item: "minecraft:coal"
+					count: 12
+				}
+				{
+					id: "66ED5E38DCDE1BAB"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "6DF2C73F5E4901AE"
+			x: 6.0d
+			y: -2.0d
+			title: "Signal Colours"
+			subtitle: "Make a red stripe along the envelope so you can recognise the bow from below."
+			shape: "square"
+			dependencies: ["64745E96B5BE56A2"]
+			tasks: [
+				{
+					id: "6FD173E2C7677246"
+					type: "item"
+					item: "aeronautics:red_envelope"
+					count: 4
+				}
+				{
+					id: "62DFEA0D4F216DB3"
+					type: "item"
+					item: "aeronautics:white_envelope"
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "6641E18CB5C84240"
+					type: "item"
+					item: "minecraft:red_dye"
+					count: 6
+				}
+				{
+					id: "613F63D9C8BB8255"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "6948957AD4AC95FA"
+			x: 2.0d
+			y: 0.0d
+			title: "A Spinning Shaft"
+			subtitle: "Prepare a propeller bearing and the shaft that will drive it."
+			shape: "circle"
+			dependencies: ["6BB6618DCD97C3EB"]
+			tasks: [
+				{
+					id: "67CD5FB91D7A6C0B"
+					type: "item"
+					item: "aeronautics:propeller_bearing"
+				}
+				{
+					id: "68CC18D4359AD573"
+					type: "item"
+					item: "create:shaft"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "656FC75FAC94EA40"
+					type: "item"
+					item: "create:cogwheel"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "64DA465DE2709BC1"
+			x: 4.0d
+			y: 0.0d
+			title: "Twin Engines"
+			subtitle: "Make a matched pair of andesite propellers. Leave clearance on both sides."
+			shape: "circle"
+			dependencies: ["6948957AD4AC95FA"]
+			tasks: [
+				{
+					id: "644D771ACD3D2082"
+					type: "item"
+					item: "aeronautics:andesite_propeller"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "6DDADBEA43B035B1"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "642C162C5F06517E"
+			x: 6.0d
+			y: 0.0d
+			title: "Variable Thrust"
+			subtitle: "Build a smart propeller for the test rig. Check its response before takeoff."
+			shape: "square"
+			dependencies: ["64DA465DE2709BC1"]
+			tasks: [
+				{
+					id: "6545BB1092F458A9"
+					type: "item"
+					item: "aeronautics:smart_propeller"
+				}
+			]
+			rewards: [
+				{
+					id: "60DBA98B19C755DD"
+					type: "item"
+					item: "create:brass_ingot"
+					count: 4
+				}
+				{
+					id: "65B539CC0815CB7F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "6FE7DC74C37F6C57"
+			x: 2.0d
+			y: 2.0d
+			title: "Read the Horizon"
+			subtitle: "Equip the cockpit with a pair of aviation goggles."
+			shape: "circle"
+			dependencies: ["6BB6618DCD97C3EB"]
+			tasks: [
+				{
+					id: "641D6F39587A3226"
+					type: "item"
+					item: "aeronautics:aviators_goggles"
+				}
+			]
+			rewards: [
+				{
+					id: "6E08A01A8918D91D"
+					type: "item"
+					item: "minecraft:glass"
+					count: 12
+				}
+			]
+		}
+		{
+			id: "67BD0BC0287300DF"
+			x: 4.0d
+			y: 2.0d
+			title: "Above the Trees"
+			subtitle: "Prepare an altitude sensor and a lamp for a visible warning circuit."
+			shape: "circle"
+			dependencies: ["6FE7DC74C37F6C57"]
+			tasks: [
+				{
+					id: "6392B562E68F34F8"
+					type: "item"
+					item: "simulated:altitude_sensor"
+				}
+				{
+					id: "6BE3E093CBEFC78E"
+					type: "item"
+					item: "minecraft:redstone_lamp"
+				}
+			]
+			rewards: [
+				{
+					id: "66028C44B90C3EA6"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 12
+				}
+			]
+		}
+		{
+			id: "65BC545EE6D3C148"
+			x: 6.0d
+			y: 2.0d
+			title: "Level Flight"
+			subtitle: "Build a gimbal sensor. Tilt the test rig and watch the signal change."
+			shape: "square"
+			dependencies: ["67BD0BC0287300DF"]
+			tasks: [
+				{
+					id: "64B9655ABA05AFA1"
+					type: "item"
+					item: "simulated:gimbal_sensor"
+				}
+			]
+			rewards: [
+				{
+					id: "6F7370C6F91B6CEC"
+					type: "item"
+					item: "minecraft:quartz"
+					count: 8
+				}
+				{
+					id: "68AA4F3A44D80262"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "65A1C7B365973B0B"
+			x: 8.0d
+			y: 0.0d
+			title: "Both Ends of the Dock"
+			subtitle: "Bring two docking connectors together in your inventory. Reserve one for the ground station."
+			shape: "hexagon"
+			dependencies: ["6DF2C73F5E4901AE", "642C162C5F06517E", "65BC545EE6D3C148"]
+			tasks: [
+				{
+					id: "63853E9C8469DB5E"
+					type: "item"
+					item: "simulated:docking_connector"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "618383B616391922"
+					type: "item"
+					item: "create:precision_mechanism"
+				}
+				{
+					id: "6200DECA97B6E772"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "660884EA59F34ECD"
+			x: 10.0d
+			y: 0.0d
+			title: "Flight Certification"
+			subtitle: "Present the complete steering kit. The check covers equipment only. Try a short return flight over water."
+			shape: "diamond"
+			size: 1.4d
+			dependencies: ["65A1C7B365973B0B"]
+			tasks: [
+				{
+					id: "6C50D2C24719279F"
+					type: "item"
+					item: "aeronautics:gyroscopic_propeller_bearing"
+				}
+				{
+					id: "67B7309182765D8D"
+					type: "item"
+					item: "aeronautics:smart_propeller"
+				}
+				{
+					id: "6A9CDFBFD95AFEED"
+					type: "item"
+					item: "simulated:altitude_sensor"
+				}
+				{
+					id: "68263B102662871F"
+					type: "item"
+					item: "simulated:gimbal_sensor"
+				}
+			]
+			rewards: [
+				{
+					id: "6FAD87BAD7B53026"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 3
+				}
+				{
+					id: "6518B7FAA35B5AC7"
+					type: "item"
+					item: "minecraft:name_tag"
+				}
+				{
+					id: "61F663884B6BD24E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+	]
+	title: "Flight School"
+}

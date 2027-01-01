@@ -1,0 +1,809 @@
+{
+	filename: "bal_industrial_scale"
+	id: "628CBD8D2F48B137"
+	title: "Industrial Scale"
+	icon: "mekanism:steel_casing"
+	group: "66D85CEF84069812"
+	order_index: 43
+	quest_links: []
+	quests: [
+		{
+			id: "6D50FA36C607DFBE"
+			title: "Industrial Scale • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6EF2F87213BB7D94"
+					type: "item"
+					item: "mekanism:ingot_osmium"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "660888ABEE1CE336"
+					type: "item"
+					item: "minecraft:ladder"
+					count: 12
+				}
+			]
+			subtitle: "Give each processing stage a buffer. Test a single ore before committing an entire stack."
+			description: ["Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "mekanism:steel_casing"
+			size: 1.3d
+		}
+		{
+			id: "62BA7D13296795F2"
+			title: "First Steps"
+			x: 2.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "65551339FDA79DEE"
+					type: "advancement"
+					advancement: "mekanism:materials"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E081332F4A8D042"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 12
+				}
+			]
+			subtitle: "Acquire some natural Mekanism resources"
+			icon: "mekanism:ingot_osmium"
+			dependencies: ["6D50FA36C607DFBE"]
+		}
+		{
+			id: "6F6507AE6D347A1D"
+			title: "Cleaning Gauges"
+			x: 4.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6433CD31276BE414"
+					type: "advancement"
+					advancement: "mekanism:cleaning_gauges"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C5995308E135991"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 6
+				}
+				{
+					id: "60873D84F4ED94B0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Use a Gauge Dropper on any Gauge in a Mekanism GUI"
+			icon: "mekanism:gauge_dropper"
+			dependencies: ["62BA7D13296795F2"]
+		}
+		{
+			id: "60AF74C2FAF7BBFD"
+			title: "The Alloy That Started it All"
+			x: 6.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "67034E8713DB62C4"
+					type: "advancement"
+					advancement: "mekanism:infused_alloy"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6592659AB9C073BF"
+					type: "item"
+					item: "minecraft:charcoal"
+					count: 12
+				}
+			]
+			subtitle: "Infuse Iron with Redstone"
+			icon: "mekanism:alloy_infused"
+			dependencies: ["6D50FA36C607DFBE"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "69E93C0E83251A42"
+			title: "In Place Transmitter Upgrades"
+			x: 8.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6D78ECDBF21B942E"
+					type: "advancement"
+					advancement: "mekanism:alloy_upgrading"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6AF72789E5A9B941"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 6
+				}
+				{
+					id: "6973ACAA05ED2FEC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Upgrade transmitters in world using the next tier of alloy"
+			icon: "mekanism:alloy_infused"
+			dependencies: ["60AF74C2FAF7BBFD"]
+		}
+		{
+			id: "62BF6F38F64A5A17"
+			title: "Reading the Network"
+			x: 10.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6677EA4F564F8AC4"
+					type: "advancement"
+					advancement: "mekanism:network_reader"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "62ABE9C3240DBB7A"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 3
+				}
+			]
+			subtitle: "View the contents of a transmitter network"
+			icon: "mekanism:network_reader"
+			dependencies: ["60AF74C2FAF7BBFD"]
+		}
+		{
+			id: "6F90A126D4129BA3"
+			title: "Make it Stronger"
+			x: 12.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "652D55DAD10E7C3A"
+					type: "advancement"
+					advancement: "mekanism:reinforced_alloy"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "695ED1F7BFD96032"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 12
+				}
+			]
+			subtitle: "Diamonds make everything better!"
+			icon: "mekanism:alloy_reinforced"
+			dependencies: ["60AF74C2FAF7BBFD"]
+		}
+		{
+			id: "6BF47294DB6BAD11"
+			title: "A New Best Friend!"
+			x: 2.0d
+			y: -1.75d
+			shape: "square"
+			tasks: [
+				{
+					id: "626C03E61BB5A611"
+					type: "advancement"
+					advancement: "mekanism:robit"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "64B41933FFE11C3F"
+					type: "item"
+					item: "minecraft:charcoal"
+					count: 12
+				}
+				{
+					id: "65C6FE5243DAB592"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Craft and place a Robit on a Chargepad"
+			description: ["Place the charging pad in an accessible bay. Leave a path back to the pad before enabling follow mode."]
+			icon: "mekanism:robit"
+			dependencies: ["6D50FA36C607DFBE"]
+		}
+		{
+			id: "6447468FFA71969C"
+			title: "Stabilizing The Universe"
+			x: 4.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "613841C0B93D2EB5"
+					type: "advancement"
+					advancement: "mekanism:stabilizing_chunks"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6CA7F25E7F209842"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 6
+				}
+				{
+					id: "6F98922BF1D4D8DF"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Craft a Dimensional Stabilizer and an Anchor Upgrade"
+			icon: "mekanism:dimensional_stabilizer"
+			dependencies: ["6D50FA36C607DFBE"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "66FBC18330C0C48C"
+			title: "True Dedication"
+			x: 6.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "615EB7938A5DA1F7"
+					type: "advancement"
+					advancement: "mekanism:upgraded_mekasuit"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6FE1405DED212067"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 3
+				}
+				{
+					id: "6BEF046627160419"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Install the max number of all modules in the MekaSuit and Meka-Tool"
+			icon: "mekanism:mekasuit_bodyarmor"
+			dependencies: ["6D50FA36C607DFBE"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "60DE96A9129186DB"
+			title: "Hydrogen Powered Flight"
+			x: 8.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "699D0C595C1EDFED"
+					type: "advancement"
+					advancement: "mekanism:hydrogen_powered_flight"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "60B8FCCFEA423ABB"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 12
+				}
+			]
+			subtitle: "Use a Jetpack to take to the skies"
+			icon: "mekanism:jetpack"
+			dependencies: ["6D50FA36C607DFBE"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6BA8B0B0FD30030B"
+			title: "Playing With Fire"
+			x: 10.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "655EE39A8F822C76"
+					type: "advancement"
+					advancement: "mekanism:playing_with_fire"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6FBF8B2F4FF37296"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 6
+				}
+			]
+			subtitle: "Be responsible and don't burn down any forests; or do, we're not your manager"
+			icon: "mekanism:flamethrower"
+			dependencies: ["6D50FA36C607DFBE"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6EC1B9DA160EF2B7"
+			title: "Alchemy, But Make It Sciencey"
+			x: 12.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6F27B35618B28D97"
+					type: "advancement"
+					advancement: "mekanism:nucleosynthesizer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6444FA0C44E9B565"
+					type: "item"
+					item: "minecraft:charcoal"
+					count: 12
+				}
+				{
+					id: "66162C32AF6A82D4"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Craft an Antiprotonic Nucleosynthesizer and don't worry if you can't pronounce the name"
+			icon: "mekanism:antiprotonic_nucleosynthesizer"
+			dependencies: ["6D50FA36C607DFBE"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "60874038DA5D050D"
+			title: "Parallel Universe Detected"
+			x: 2.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6C4C85B2196363BF"
+					type: "advancement"
+					advancement: "mekanism:ultimate_qio_drive"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6EE316CD9B2D137D"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 3
+				}
+				{
+					id: "6D619B110D5B66CC"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Where do all the items go"
+			icon: "mekanism:qio_drive_supermassive"
+			dependencies: ["6D50FA36C607DFBE"]
+		}
+		{
+			id: "6A1F2732CB093BFC"
+			title: "Industrial Revolution"
+			x: 4.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6FF577ED047C28CA"
+					type: "advancement"
+					advancement: "mekanism:steel_ingot"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A1DBD19D050F9A3"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 12
+				}
+			]
+			subtitle: "Infuse Iron with Carbon and repeat"
+			icon: "mekanism:ingot_steel"
+			dependencies: ["6D50FA36C607DFBE"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6DF19AED7116BE24"
+			title: "Electron Super Highway"
+			x: 6.0d
+			y: 1.75d
+			shape: "square"
+			tasks: [
+				{
+					id: "6C6670DC124A9567"
+					type: "advancement"
+					advancement: "mekanism:energy_transport"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6F53A530DA65EBC3"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 6
+				}
+				{
+					id: "69D69A659F3DF717"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Craft a Universal Cable"
+			description: ["Run a short cable to one machine. Check both side configurations if energy stalls."]
+			icon: "mekanism:basic_universal_cable"
+			dependencies: ["6A1F2732CB093BFC"]
+		}
+		{
+			id: "6327C47FF6AE7D20"
+			title: "The Perfect Foundation"
+			x: 8.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "63601824CDC983A7"
+					type: "advancement"
+					advancement: "mekanism:steel_casing"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B51045210BDECD0"
+					type: "item"
+					item: "minecraft:charcoal"
+					count: 12
+				}
+			]
+			subtitle: "Used in even the most advanced machines"
+			icon: "mekanism:steel_casing"
+			dependencies: ["6A1F2732CB093BFC"]
+		}
+		{
+			id: "642B6783DECCCD48"
+			title: "The Most Bang for Your Buck"
+			x: 10.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "62A73D30C57C783B"
+					type: "advancement"
+					advancement: "mekanism:chemical_crystallizer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6FBC19602217B38E"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 6
+				}
+				{
+					id: "67BF590A927CBC1F"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Craft a Chemical Crystallizer, Dissolution Chamber and Washer"
+			icon: "mekanism:chemical_crystallizer"
+			dependencies: ["6D50FA36C607DFBE"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6F43F7D7A381DB43"
+			title: "Green Light, Red Light"
+			x: 12.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "63CCF5B5FAF611E3"
+					type: "advancement"
+					advancement: "mekanism:diversion_item_transport"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6FE84B488B31946B"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 3
+				}
+			]
+			subtitle: "Precise side control"
+			icon: "mekanism:diversion_transporter"
+			dependencies: ["6D50FA36C607DFBE"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6C0B4114A9EFF15F"
+			title: "Pick and Place"
+			x: 2.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6063D5715AF0C3E9"
+					type: "advancement"
+					advancement: "mekanism:logistical_sorter"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B08AD35291A1FB1"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 6
+				}
+				{
+					id: "65F093EADF47AB14"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Filter which items you are sending to where"
+			icon: "mekanism:logistical_sorter"
+			dependencies: ["6D50FA36C607DFBE"]
+		}
+		{
+			id: "64BC35F684C7014B"
+			title: "Power of the Sun"
+			x: 4.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6EE9389B78E93E1D"
+					type: "advancement"
+					advancement: "mekanismgenerators:solar_generator"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B9929863446DCC2"
+					type: "item"
+					item: "minecraft:charcoal"
+					count: 12
+				}
+			]
+			subtitle: "Renewable daytime energy"
+			icon: "mekanismgenerators:solar_generator"
+			dependencies: ["6D50FA36C607DFBE"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "68F414133AF4F769"
+			title: "Spin Baby Spin"
+			x: 6.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "620EEFB27951571A"
+					type: "advancement"
+					advancement: "mekanismgenerators:wind_generator"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6BD1E7591A246554"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 6
+				}
+			]
+			subtitle: "Hopefully there is some wind nearby"
+			icon: "mekanismgenerators:wind_generator"
+			dependencies: ["6D50FA36C607DFBE"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "602BA883EB035162"
+			title: "Woop Woop Woop!"
+			x: 8.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6562C1E9EECE7852"
+					type: "advancement"
+					advancement: "mekanism:alarm"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67364D1D611C4D2D"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 3
+				}
+			]
+			subtitle: "Alarms are loud, especially the industrial kind"
+			icon: "mekanism:industrial_alarm"
+			dependencies: ["6D50FA36C607DFBE"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "683D156C09E27E02"
+			title: "Ctrl+C, Ctrl+V"
+			x: 10.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6835B1E9DC5FA597"
+					type: "advancement"
+					advancement: "mekanism:configuration_copying"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "66BA44419B96F2B1"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 12
+				}
+			]
+			subtitle: "Use a configuration card to copy the configuration of one machine to another"
+			icon: "mekanism:configuration_card"
+			dependencies: ["6D50FA36C607DFBE"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "699C81B8535684ED"
+			title: "Yeah I'm Freeeeee Fallin'"
+			x: 12.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "691A38437DB46442"
+					type: "advancement"
+					advancement: "mekanism:running_free"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "645E7BDBA7C41335"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 6
+				}
+			]
+			subtitle: "Protect yourself from falling with a pair of Free Runners"
+			icon: "mekanism:free_runners"
+			dependencies: ["6D50FA36C607DFBE"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "62074E901055B3EE"
+			title: "The Steel Reserve"
+			x: 2.0d
+			y: -3.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6DF67322E47C29AB"
+					type: "item"
+					item: "mekanism:ingot_steel"
+					count: 24
+				}
+				{
+					id: "6D16FD7349AAE347"
+					type: "item"
+					item: "minecraft:iron_block"
+					count: 3
+				}
+			]
+			rewards: [
+				{
+					id: "675904A15A224249"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 2
+				}
+				{
+					id: "69AC0246395B78FF"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 8
+				}
+			]
+			subtitle: "Produce a reserve while the rest of the factory is idle. Leave a manual bypass for unfinished stock."
+			description: ["Milestone: A New Best Friend!. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "mekanism:steel_casing"
+			dependencies: ["6BF47294DB6BAD11"]
+		}
+		{
+			id: "663ABA49D2C65232"
+			title: "Two Steelworks"
+			x: 6.0d
+			y: 3.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6CD7D17E62F687FD"
+					type: "item"
+					item: "mekanism:alloy_reinforced"
+					count: 8
+				}
+				{
+					id: "6EACA2D082AB073E"
+					type: "item"
+					item: "immersiveengineering:component_steel"
+					count: 6
+				}
+			]
+			rewards: [
+				{
+					id: "68776DC10D8372BF"
+					type: "item"
+					item: "minecraft:emerald_block"
+				}
+				{
+					id: "6F7EFBEEE6476C1B"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			subtitle: "Supply an electronic works and a heavy machine shop in the same shipment."
+			description: ["Milestone: Electron Super Highway. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "mekanism:steel_casing"
+			dependencies: ["6DF19AED7116BE24"]
+		}
+	]
+}

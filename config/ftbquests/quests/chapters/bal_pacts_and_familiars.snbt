@@ -1,0 +1,782 @@
+{
+	filename: "bal_pacts_and_familiars"
+	id: "66502858BEE65D1E"
+	title: "Pacts and Familiars"
+	icon: "minecraft:book"
+	group: "6616EB3BF5141AC7"
+	order_index: 32
+	quest_links: []
+	quests: [
+		{
+			id: "6D5B67B71D282064"
+			title: "Pacts and Familiars • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6E9D8ABA11159AAC"
+					type: "item"
+					item: "minecraft:book"
+				}
+				{
+					id: "6E6A3EAF29063DAA"
+					type: "item"
+					item: "minecraft:candle"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "6B246EF205008304"
+					type: "item"
+					item: "minecraft:leather"
+					count: 3
+				}
+			]
+			subtitle: "Open the Dictionary of Spirits. Leave space around the summoning circle and read the terms of each pact."
+			description: ["Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "minecraft:book"
+			size: 1.3d
+		}
+		{
+			id: "649532F0031C6EF3"
+			title: "The Black Goat of the Woods"
+			x: 2.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "696EBDEA833D5316"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/shub_niggurath_summon"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "62AE926636C5F580"
+					type: "item"
+					item: "minecraft:candle"
+					count: 4
+				}
+			]
+			subtitle: "Transform your goat familiar into something terrible"
+			icon: "occultism:advancement_icon"
+			dependencies: ["6D5B67B71D282064"]
+		}
+		{
+			id: "67FEC640B0C608EC"
+			title: "Eldritch Love"
+			x: 4.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6164AA449E5EA84B"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/shub_cthulhu_friends"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69078C2C0939E8BC"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 6
+				}
+			]
+			subtitle: "Watch Shub Niggurath and Cthulhu hold hands"
+			icon: "minecraft:poppy"
+			dependencies: ["649532F0031C6EF3"]
+		}
+		{
+			id: "6475703DB5AAF4B8"
+			title: "Think of the Children!"
+			x: 6.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6D24063C04EEF64B"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/shub_niggurath_spawn"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "687C0767151B5192"
+					type: "item"
+					item: "minecraft:ink_sac"
+					count: 4
+				}
+			]
+			subtitle: "Let a spawn of Shub Niggurath damage an enemy by exploding"
+			icon: "occultism:advancement_icon"
+			dependencies: ["649532F0031C6EF3"]
+		}
+		{
+			id: "64E9E3AA48CEFFE7"
+			title: "Fully Equipped!"
+			x: 8.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "64EA1D0240F50AAE"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/blacksmith_upgrade"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65DAB29F306C932E"
+					type: "item"
+					item: "minecraft:amethyst_shard"
+					count: 4
+				}
+			]
+			subtitle: "Let your blacksmith familiar upgrade one of your other familiars"
+			icon: "occultism:advancement_icon"
+			dependencies: ["6D5B67B71D282064"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "620907015CA80A54"
+			title: "Ore Doubling"
+			x: 10.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6B4F51F8E294EF3D"
+					type: "advancement"
+					advancement: "occultism:occultism/summon_foliot_crusher"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6241F0D427594D3B"
+					type: "item"
+					item: "minecraft:leather"
+					count: 5
+				}
+			]
+			subtitle: "Crunch! Crunch! Crunch!"
+			dependencies: ["6D5B67B71D282064"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6E58415BB6431797"
+			title: "Cannibalism"
+			x: 12.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "60CA4EBD3BE1E046"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/bat"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69DB08783FA253BA"
+					type: "item"
+					item: "minecraft:candle"
+					count: 4
+				}
+			]
+			subtitle: "Lure a normal bat near your bat familiar"
+			icon: "occultism:advancement_icon"
+			dependencies: ["6D5B67B71D282064"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "62838D606DB32DF4"
+			title: "Woodchopper"
+			x: 2.0d
+			y: -1.75d
+			shape: "square"
+			tasks: [
+				{
+					id: "61C48904407AAB85"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/beaver_woodchop"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D3CEFAE39ADE9F1"
+					type: "item"
+					item: "minecraft:ink_sac"
+					count: 4
+				}
+				{
+					id: "6490CDC4B14AB57F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Let your Beaver familiar chop down a tree"
+			description: ["Give the beaver a small grove away from wooden houses. Clear a path to the trunks."]
+			icon: "occultism:advancement_icon"
+			dependencies: ["6D5B67B71D282064"]
+		}
+		{
+			id: "64DE507F08309303"
+			title: "Hunger"
+			x: 4.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "69E08872C7173323"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/beholder_eat"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "644F4090AE954EA6"
+					type: "item"
+					item: "minecraft:amethyst_shard"
+					count: 4
+				}
+			]
+			subtitle: "Watch your Beholder familiar eat a spawn of Shub Niggurath"
+			icon: "minecraft:pumpkin_pie"
+			dependencies: ["6D5B67B71D282064"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6CF1662670992A30"
+			title: "Death Ray"
+			x: 6.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6B761CA8E5DC7C7A"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/beholder_ray"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "62D5BC18150A495F"
+					type: "item"
+					item: "minecraft:leather"
+					count: 5
+				}
+			]
+			subtitle: "Let your Beholder familiar attack an enemy"
+			icon: "occultism:advancement_icon"
+			dependencies: ["6D5B67B71D282064"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "63C16A3FAAB90E87"
+			title: "Catch them all!"
+			x: 8.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6022EB441B10B79C"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/capture"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "68317E51F98E7D2F"
+					type: "item"
+					item: "minecraft:candle"
+					count: 4
+				}
+			]
+			subtitle: "Trap your familiar in a familiar ring"
+			icon: "occultism:familiar_ring"
+			dependencies: ["6D5B67B71D282064"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "613F6B5A81AFC2D5"
+			title: "Mount up!"
+			x: 10.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "614BCF16B5E25393"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/chimera_ride"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "63DC586F4C95C466"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 6
+				}
+			]
+			subtitle: "Ride on your Chimera familiar when you have fed it enough"
+			icon: "occultism:advancement_icon"
+			dependencies: ["6D5B67B71D282064"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "666207CFFC7E90B2"
+			title: "You Monster!"
+			x: 12.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "60BD83541DFEB5A3"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/cthulhu"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6EF342D0C64AE2F2"
+					type: "item"
+					item: "minecraft:ink_sac"
+					count: 4
+				}
+			]
+			subtitle: "Make your cthulhu familiar sad"
+			icon: "occultism:advancement_icon"
+			dependencies: ["6D5B67B71D282064"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6A1EEA43E24A2374"
+			title: "Demonic Poop"
+			x: 2.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "611E184EB3F6EC6F"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/deer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69678A1C61CED574"
+					type: "item"
+					item: "minecraft:leather"
+					count: 5
+				}
+			]
+			subtitle: "Observe when your deer familiar poops demon seed"
+			icon: "occultism:advancement_icon"
+			dependencies: ["6D5B67B71D282064"]
+		}
+		{
+			id: "676039A16A8C63E7"
+			title: "Hellfire"
+			x: 4.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "62054C0C60987044"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/devil"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E636F41575722DF"
+					type: "item"
+					item: "minecraft:candle"
+					count: 4
+				}
+			]
+			subtitle: "Command your devil familiar to breath fire"
+			icon: "occultism:advancement_icon"
+			dependencies: ["6D5B67B71D282064"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6DD083E975F9B329"
+			title: "Deal!"
+			x: 6.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6B21EF2CF1DD3C74"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/dragon_nugget"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67543264F958E85D"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 6
+				}
+			]
+			subtitle: "Give a gold nugget to your dragon familiar"
+			icon: "minecraft:gold_nugget"
+			dependencies: ["6D5B67B71D282064"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6769F383038037CE"
+			title: "Working together"
+			x: 8.0d
+			y: 1.75d
+			shape: "square"
+			tasks: [
+				{
+					id: "6D9E910CE0B0500F"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/dragon_ride"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "682DB5D529223E2C"
+					type: "item"
+					item: "minecraft:ink_sac"
+					count: 4
+				}
+				{
+					id: "60A32FE6044885BE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Let your greedy familiar pick something up while riding a dragon familiar"
+			description: ["Keep the two familiars away from hoppers. Drop a single spare item for the rider."]
+			icon: "occultism:advancement_icon"
+			dependencies: ["6D5B67B71D282064"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "623A4A19844C5637"
+			title: "Guardian Angel"
+			x: 10.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6BDBE3AC39C9D59C"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/fairy_save"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6519514B1B04A905"
+					type: "item"
+					item: "minecraft:amethyst_shard"
+					count: 4
+				}
+			]
+			subtitle: "Let your Fairy familiar save one of your other familiars from certain death"
+			icon: "occultism:advancement_icon"
+			dependencies: ["6D5B67B71D282064"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6B67D7A83F1EAC62"
+			title: "Disassemble"
+			x: 12.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "65AEAA5BBD97D72F"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/goat_detach"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A3E1A7ED1AE8D3F"
+					type: "item"
+					item: "minecraft:leather"
+					count: 5
+				}
+			]
+			subtitle: "Give your Chimera familiar a golden apple"
+			icon: "minecraft:golden_apple"
+			dependencies: ["6D5B67B71D282064"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "638E8254A45FDDEA"
+			title: "Errand Boy"
+			x: 2.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "61173EBD91411018"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/greedy"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C39EB3F5EF1C667"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 6
+				}
+			]
+			subtitle: "Let your greedy familiar pick something up for you"
+			icon: "occultism:advancement_icon"
+			dependencies: ["6D5B67B71D282064"]
+		}
+		{
+			id: "6A2824E725C65A37"
+			title: "The Ultimate Sacrifice"
+			x: 4.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6E7A8538B1C2669B"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/guardian_ultimate_sacrifice"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69FD542BFCFEDD00"
+					type: "item"
+					item: "minecraft:ink_sac"
+					count: 4
+				}
+			]
+			subtitle: "Let your Guardian Familiar die to save yourself"
+			icon: "occultism:advancement_icon"
+			dependencies: ["6D5B67B71D282064"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6524C652E64C3B03"
+			title: "The Horror!"
+			x: 6.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6AC07A2AEB051E36"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/headless_cthulhu_head"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B3CCCD0061519D6"
+					type: "item"
+					item: "minecraft:amethyst_shard"
+					count: 4
+				}
+			]
+			subtitle: "Kill Cthulhu near your Headless Ratman familiar"
+			icon: "occultism:advancement_icon"
+			dependencies: ["6D5B67B71D282064"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6233A3A4A43503EE"
+			title: "We can rebuild him"
+			x: 8.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "64003D31C656E906"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/headless_rebuilt"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "64C6B4BC4D9AD016"
+					type: "item"
+					item: "minecraft:leather"
+					count: 5
+				}
+			]
+			subtitle: "\"Rebuild\" your Headless Ratman familiar after he has died"
+			icon: "minecraft:hay_block"
+			dependencies: ["6D5B67B71D282064"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "687475C78C826F6A"
+			title: "Man's Best Friend"
+			x: 10.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "63A7559548850EFF"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/mans_best_friend"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "662FD402F53E9C21"
+					type: "item"
+					item: "minecraft:candle"
+					count: 4
+				}
+			]
+			subtitle: "Pet your dragon familiar; and play fetch with it"
+			icon: "minecraft:stick"
+			dependencies: ["6D5B67B71D282064"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6BEC2FC793DBB6BB"
+			title: "Ninja!"
+			x: 12.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "61FF31AAB7E649A4"
+					type: "advancement"
+					advancement: "occultism:occultism/familiar/mummy_dodge"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6CFB75019A269CD4"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 6
+				}
+			]
+			subtitle: "Dodge an attack with the Mummy familiar dodge effect"
+			icon: "occultism:advancement_icon"
+			dependencies: ["6D5B67B71D282064"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6E9FC8CAF151FFD2"
+			title: "Circle of Candles"
+			x: 2.0d
+			y: -3.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6C967CFAB0F43053"
+					type: "item"
+					item: "minecraft:candle"
+					count: 12
+				}
+				{
+					id: "6DF9F5984A867CE6"
+					type: "item"
+					item: "minecraft:book"
+					count: 4
+				}
+				{
+					id: "60AF31E41C67B566"
+					type: "item"
+					item: "minecraft:quartz"
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "61CF4A2A0BA85F1A"
+					type: "item"
+					item: "minecraft:name_tag"
+				}
+				{
+					id: "6B1AB41E56E9D46E"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 2
+				}
+			]
+			subtitle: "Lay out a clean ritual room. Mark the entrance with a different floor material."
+			description: ["Milestone: Woodchopper. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:book"
+			dependencies: ["62838D606DB32DF4"]
+		}
+		{
+			id: "685E4FB03F6CB781"
+			title: "The Night Library"
+			x: 8.0d
+			y: 3.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6B8945661B690B17"
+					type: "item"
+					item: "ars_nouveau:source_jar"
+				}
+				{
+					id: "6D2D7D884367E218"
+					type: "item"
+					item: "minecraft:enchanting_table"
+				}
+				{
+					id: "6FCC21EA0A1180C7"
+					type: "item"
+					item: "minecraft:bookshelf"
+					count: 12
+				}
+			]
+			rewards: [
+				{
+					id: "673EDE7E8866CD8E"
+					type: "item"
+					item: "minecraft:gold_block"
+					count: 2
+				}
+				{
+					id: "6A0961058632672D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Give each school of magic its own reading desk and keep the summoning floor clear."
+			description: ["Milestone: Working together. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:book"
+			dependencies: ["6769F383038037CE"]
+		}
+	]
+}

@@ -1,0 +1,846 @@
+{
+	filename: "bal_the_reliquary"
+	id: "6AAD7281A249F194"
+	title: "The Reliquary"
+	icon: "minecraft:enchanting_table"
+	group: "6616EB3BF5141AC7"
+	order_index: 50
+	quest_links: []
+	quests: [
+		{
+			id: "6C8D683A2605C995"
+			title: "The Reliquary • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6F0804ECFE55AD7C"
+					type: "item"
+					item: "minecraft:book"
+				}
+				{
+					id: "6291DCFCBEB58368"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 6
+				}
+			]
+			rewards: [
+				{
+					id: "6A9B482E6563C738"
+					type: "item"
+					item: "minecraft:ladder"
+					count: 12
+				}
+			]
+			subtitle: "Build a separate shelf wall for experiments. Change one shelf at a time and record the enchanting stats."
+			description: ["Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "minecraft:enchanting_table"
+			size: 1.3d
+		}
+		{
+			id: "66DBE0162B6EC3E0"
+			title: "Just a Few Tweaks..."
+			x: 2.0d
+			y: -7.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "656C8AE657A5E5BA"
+					type: "advancement"
+					advancement: "apotheosis:spawner/modifier"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6948C63750B4ACEB"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 8
+				}
+			]
+			subtitle: "Use a spawner modifier to change the stats of a spawner."
+			icon: "minecraft:sugar"
+			dependencies: ["6C8D683A2605C995"]
+		}
+		{
+			id: "6D32B44DA958D4E2"
+			title: "Brain Drain"
+			x: 4.0d
+			y: -7.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6B75FD061431EE56"
+					type: "advancement"
+					advancement: "apotheosis:spawner/noai"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "68F72A36BF22C80D"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 3
+				}
+				{
+					id: "6C1E1EF0523C6D83"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Disable Mob AI for a spawner."
+			icon: "minecraft:chorus_fruit"
+			dependencies: ["66DBE0162B6EC3E0"]
+		}
+		{
+			id: "6C30301CF7FD63DF"
+			title: "Unchecked Spawning"
+			x: 6.0d
+			y: -7.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "66EEDF04935487D9"
+					type: "advancement"
+					advancement: "apotheosis:spawner/conditions"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "629ECE8D8E6978E5"
+					type: "item"
+					item: "minecraft:book"
+					count: 4
+				}
+				{
+					id: "6F51F7B288845B6A"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Disable spawn conditions for a spawner"
+			icon: "minecraft:dragon_egg"
+			dependencies: ["6C8D683A2605C995"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "616375ADA1F9D182"
+			title: "The Ultimate Spawner"
+			x: 8.0d
+			y: -7.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6EDA8B36EB9A646E"
+					type: "advancement"
+					advancement: "apotheosis:spawner/ultimate_spawner"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D9A787BC262E266"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+				{
+					id: "62E71D89EA960974"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			description: ["Create a spawner with minimal delays that has redstone control, no AI, ignores spawn conditions, and ignores players."]
+			icon: "minecraft:spawner"
+			dependencies: ["6C30301CF7FD63DF"]
+		}
+		{
+			id: "63B38ACCD26D1E1E"
+			title: "Factory-Ready"
+			x: 10.0d
+			y: -7.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "68D9888E9B8B6BE7"
+					type: "advancement"
+					advancement: "apotheosis:spawner/players"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A8895591161D8A9"
+					type: "item"
+					item: "minecraft:obsidian"
+					count: 4
+				}
+				{
+					id: "60639EF4888C2F90"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Disable the need for nearby players for a spawner"
+			icon: "minecraft:nether_star"
+			dependencies: ["6C8D683A2605C995"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "625667222F57CE81"
+			title: "I Found It Underground"
+			x: 12.0d
+			y: -7.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "668E3D9EC1211070"
+					type: "advancement"
+					advancement: "apotheosis:affix/chests"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6FEA2438AC50242B"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 8
+				}
+			]
+			subtitle: "Find an affix item in a chest."
+			icon: "minecraft:chest"
+			dependencies: ["6C8D683A2605C995"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6CA2541E8CF0E3D1"
+			title: "Not a Diamond"
+			x: 2.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "64CFDB277A5E6256"
+					type: "advancement"
+					advancement: "apotheosis:affix/gem"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6F27C6B4309E06A3"
+					type: "item"
+					item: "minecraft:book"
+					count: 4
+				}
+			]
+			subtitle: "Find a Apothic Gem, which can be socketed into Affix Items."
+			icon: "apotheosis:gem"
+			dependencies: ["6C8D683A2605C995"]
+		}
+		{
+			id: "6133208E1093F2EB"
+			title: "Far From Perfect"
+			x: 4.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "631914EA95BA3319"
+					type: "advancement"
+					advancement: "apotheosis:affix/rare_gem"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D7D7E513A41980E"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Acquire a Flawed Gem."
+			icon: "apotheosis:gem"
+			dependencies: ["6CA2541E8CF0E3D1"]
+		}
+		{
+			id: "689F8E65F433DF5F"
+			title: "Infinity Stones"
+			x: 6.0d
+			y: -3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "684BE9AD4B5F8216"
+					type: "advancement"
+					advancement: "apotheosis:affix/ancient_gem"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69D4875D1EB7F8A9"
+					type: "item"
+					item: "minecraft:obsidian"
+					count: 4
+				}
+				{
+					id: "6DB4A464FD877D3E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Using the Gem Cutting Table, create a Perfect Gemstone."
+			icon: "apotheosis:gem"
+			dependencies: ["6C8D683A2605C995"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "64EC0BC8AE5982A1"
+			title: "The Lapidary"
+			x: 8.0d
+			y: -3.5d
+			shape: "square"
+			tasks: [
+				{
+					id: "6AAE9650F1C9603E"
+					type: "advancement"
+					advancement: "apotheosis:affix/gem_cut"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "621DEC51DE633A98"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 8
+				}
+				{
+					id: "6526EEB317EF5216"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Use the Gem Cutting Table to upgrade an Apothic Gem."
+			description: ["Keep one uncut gem for comparison. Check the preview and the dust cost before confirming."]
+			icon: "apotheosis:gem_cutting_table"
+			dependencies: ["6C8D683A2605C995"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "653194F3671A0897"
+			title: "I Got Deals"
+			x: 10.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "660399F2F382BFA1"
+					type: "advancement"
+					advancement: "apotheosis:affix/merchant"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "624B50C4A8F4E6CD"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 3
+				}
+				{
+					id: "6446A03120310728"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Purchase an affix item from the wandering trader."
+			icon: "minecraft:emerald"
+			dependencies: ["6C8D683A2605C995"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "63E1F0334DDF23DF"
+			title: "How'd You Get This?"
+			x: 12.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6B6D7698E2CA16FA"
+					type: "advancement"
+					advancement: "apotheosis:affix/random"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69D2276F23990509"
+					type: "item"
+					item: "minecraft:book"
+					count: 4
+				}
+			]
+			subtitle: "Retrieve an affix item from a random monster."
+			icon: "minecraft:skeleton_skull"
+			dependencies: ["6C8D683A2605C995"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "60BC6CDEC5A6F8CC"
+			title: "Worthy Equipment"
+			x: 2.0d
+			y: 0.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "6E8C11C9326C131F"
+					type: "advancement"
+					advancement: "apotheosis:affix/rare"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "66766D0236938B7A"
+					type: "item"
+					item: "minecraft:obsidian"
+					count: 4
+				}
+				{
+					id: "6A064D326D22CD4C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Find a rare affix item."
+			description: ["Check the rarity on the tooltip before salvaging loot. Keep the first qualifying piece."]
+			icon: "minecraft:golden_sword"
+			dependencies: ["6C8D683A2605C995"]
+		}
+		{
+			id: "64FBA330F98A18DC"
+			title: "Epic!"
+			x: 4.0d
+			y: 0.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "666990DD1B9C7807"
+					type: "advancement"
+					advancement: "apotheosis:affix/epic"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69A8B798D94941A9"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 8
+				}
+			]
+			subtitle: "Find an epic affix item."
+			icon: "minecraft:diamond_sword"
+			dependencies: ["60BC6CDEC5A6F8CC"]
+		}
+		{
+			id: "62FC347D1B6E4BD3"
+			title: "Titan-Forged"
+			x: 6.0d
+			y: 0.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6597E63FF76774EC"
+					type: "advancement"
+					advancement: "apotheosis:affix/mythic"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A24FC314096A431"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 3
+				}
+				{
+					id: "65BC2531D843D291"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Find a mythic affix item."
+			icon: "minecraft:diamond_sword"
+			dependencies: ["64FBA330F98A18DC"]
+		}
+		{
+			id: "60EFC5334F4526B2"
+			title: "Lost Treasures of the Gods"
+			x: 8.0d
+			y: 0.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "69D71579245F01F0"
+					type: "advancement"
+					advancement: "apotheosis:affix/ancient"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "64FAA676A8467D73"
+					type: "item"
+					item: "minecraft:book"
+					count: 4
+				}
+				{
+					id: "6EF3E19A27EBDD5D"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Find an Ancient item."
+			icon: "minecraft:netherite_sword"
+			dependencies: ["62FC347D1B6E4BD3"]
+		}
+		{
+			id: "6B87F4A1C6064AA2"
+			title: "The Final Bookshelf"
+			x: 10.0d
+			y: 0.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6ED7F20EDEB048DF"
+					type: "advancement"
+					advancement: "apotheosis:enchanting/upgrade_endshelf"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67714D197136C99C"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+				{
+					id: "67506E074E426A82"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Upgrade an Endshelf into a Draconic Endshelf."
+			icon: "apotheosis:draconic_endshelf"
+			dependencies: ["6C8D683A2605C995"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "652D6B95BA457537"
+			title: "Eterna, Quanta, Arcana"
+			x: 2.0d
+			y: 3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6944D908E23C86DB"
+					type: "advancement"
+					advancement: "apotheosis:enchanting/enchanting_stats"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E687CDD01D320F8"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 3
+				}
+			]
+			subtitle: "Enchant an item while having at least 10 of each stat."
+			icon: "minecraft:experience_bottle"
+			dependencies: ["6C8D683A2605C995"]
+		}
+		{
+			id: "66175ECFE8BB5C55"
+			title: "Magical Energy"
+			x: 4.0d
+			y: 3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6FD3D836132002F5"
+					type: "advancement"
+					advancement: "apotheosis:enchanting/arcana50"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A654C5257CF2FF5"
+					type: "item"
+					item: "minecraft:book"
+					count: 4
+				}
+			]
+			subtitle: "Enchant an item at 50% Arcana."
+			icon: "minecraft:experience_bottle"
+			dependencies: ["652D6B95BA457537"]
+		}
+		{
+			id: "6EECA13763335F61"
+			title: "Stable Power"
+			x: 6.0d
+			y: 3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "67E2D1A56BD2A8C6"
+					type: "advancement"
+					advancement: "apotheosis:enchanting/max_stable"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6F7E11D95A4BBB0C"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+				{
+					id: "68FABF8C4FE6CF3B"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Enchant an item while having max Eterna and Arcana, but 0% Quanta."
+			icon: "minecraft:experience_bottle"
+			dependencies: ["6C8D683A2605C995"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6FC5AEC3BF77A6DC"
+			title: "Only the Best"
+			x: 8.0d
+			y: 3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "64BC08977251689A"
+					type: "advancement"
+					advancement: "apotheosis:enchanting/max_rectified"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6DECEF618E47C530"
+					type: "item"
+					item: "minecraft:obsidian"
+					count: 4
+				}
+				{
+					id: "6E579CF146D163E4"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Enchant an item with max stats and max rectification."
+			icon: "minecraft:experience_bottle"
+			dependencies: ["6C8D683A2605C995"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "674B4F0000B33848"
+			title: "The Basics"
+			x: 2.0d
+			y: 7.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6E41F6E55AC9E93E"
+					type: "advancement"
+					advancement: "apotheosis:enchanting/30ench"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6FDDBE63756FABDA"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Enchant an item at level 30."
+			icon: "minecraft:enchanted_book"
+			dependencies: ["6C8D683A2605C995"]
+		}
+		{
+			id: "64DE70368A39D5D5"
+			title: "Mastering Hell and Sea"
+			x: 4.0d
+			y: 7.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6571AFB68DFD1F72"
+					type: "advancement"
+					advancement: "apotheosis:enchanting/60ench"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6360F1812390B56C"
+					type: "item"
+					item: "minecraft:obsidian"
+					count: 4
+				}
+				{
+					id: "6AE70911A3BA62E5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Enchant an item at level 60."
+			icon: "minecraft:enchanted_book"
+			dependencies: ["674B4F0000B33848"]
+		}
+		{
+			id: "616F04C27980F2B3"
+			title: "Draconic Enchanting"
+			x: 6.0d
+			y: 7.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6F5EB122CD03C307"
+					type: "advancement"
+					advancement: "apotheosis:enchanting/100ench"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6CFFBF33C44757FF"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 8
+				}
+				{
+					id: "6122C2B2A248B9B7"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Enchant an item at level 100."
+			icon: "minecraft:enchanted_book"
+			dependencies: ["6C8D683A2605C995"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6C0C5493E5A36CCD"
+			title: "The Appraiser"
+			x: 8.0d
+			y: -4.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6F3DE96F7AB255FB"
+					type: "advancement"
+					advancement: "apotheosis:affix/boss"
+					criterion: ""
+				}
+				{
+					id: "641D23AF15EC6F26"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "6F19ED11E637E6EF"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 12
+				}
+				{
+					id: "668B54AE72FD3D87"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Defeat an affix boss and retrieve its equipment. Bring an appraisal fee in emeralds."
+			description: ["Milestone: The Lapidary. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:enchanting_table"
+			dependencies: ["64EC0BC8AE5982A1"]
+		}
+		{
+			id: "61C30E58BBA515F8"
+			title: "Museum of Wonders"
+			x: 2.0d
+			y: 1.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6E96B85A06A65EBD"
+					type: "advancement"
+					advancement: "apotheosis:affix/socket"
+					criterion: ""
+				}
+				{
+					id: "611429A578965DFF"
+					type: "item"
+					item: "minecraft:netherite_scrap"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "6A19B1C94D6922C9"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 2
+				}
+				{
+					id: "6FDDE0F7DC107740"
+					type: "item"
+					item: "minecraft:name_tag"
+				}
+				{
+					id: "6A45C1A1B8E5961C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Socket a gem and collect two scraps to restore the next relic."
+			description: ["Milestone: Worthy Equipment. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:enchanting_table"
+			dependencies: ["60BC6CDEC5A6F8CC"]
+		}
+	]
+}

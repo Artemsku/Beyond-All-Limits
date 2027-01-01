@@ -1,0 +1,1858 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create"
+	group: ""
+	icon: "create:cogwheel"
+	id: "43E7337FEC53727B"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6D9F8BD5460B63B8"]
+			id: "393FEC02E3B447BD"
+			rewards: [{
+				count: 5
+				id: "3062F5FFE12596BE"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Andesite and iron nuggets make a sturdy alloy - the backbone of every Create machine."
+			tasks: [{
+				id: "7143DA52CD974B54"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			title: "Andesite Alloy"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["393FEC02E3B447BD"]
+			id: "79D9E478315B5EB6"
+			rewards: [{
+				count: 2
+				id: "42CD831B2150F6E1"
+				item: "create:andesite_casing"
+				type: "item"
+			}]
+			subtitle: "Stripped logs and andesite alloy make casings - the shell of nearly every machine."
+			tasks: [{
+				count: 2L
+				id: "2DD8ABC6AAE18ADB"
+				item: { Count: 2, id: "create:andesite_casing" }
+				type: "item"
+			}]
+			title: "Andesite Casing"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["79D9E478315B5EB6"]
+			id: "5E24F8E34633303D"
+			rewards: [
+				{
+					id: "4181787D4C5ECA46"
+					item: "create:cogwheel"
+					type: "item"
+				}
+				{
+					id: "633F38F76F492E3F"
+					item: "create:large_cogwheel"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Place the Water Wheel in flowing water and connect it to machines with Shafts. This is your first source of rotational force."
+			tasks: [{
+				id: "6274DB494DBAC3E4"
+				item: "create:water_wheel"
+				type: "item"
+			}]
+			title: "Water Wheel"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5E24F8E34633303D"]
+			id: "4EA524645EE1AFF7"
+			rewards: [{
+				count: 8
+				id: "264DC14526EA8F9F"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			subtitle: "Shafts carry rotation in a straight line. Cogwheels let you turn corners and change speed."
+			tasks: [{
+				count: 8L
+				id: "25B968D3051DBFEE"
+				item: { Count: 8, id: "create:shaft" }
+				type: "item"
+			}]
+			title: "Shafts and Cogs"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4EA524645EE1AFF7"]
+			id: "397417311245FF7C"
+			rewards: [{
+				count: 8
+				id: "621974791E362FB4"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Millstone crushes ores and stone into useful powders. Cheap, slow, and reliable."
+			tasks: [{
+				id: "5CF553BC07C6E016"
+				item: "create:millstone"
+				type: "item"
+			}]
+			title: "Millstone"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5E24F8E34633303D"]
+			id: "3B30E7206E38CAC0"
+			rewards: [{
+				count: 8
+				id: "6CE27C853E72D55E"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Presses ingots into sheets and packs items into blocks. Put a Depot or a Belt under it."
+			tasks: [{
+				id: "49D678D5D08E0EE6"
+				item: "create:mechanical_press"
+				type: "item"
+			}]
+			title: "Mechanical Press"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["79D9E478315B5EB6"]
+			id: "48D1FF6465BB0DBF"
+			rewards: [{
+				count: 2
+				id: "078AD8C4C01451A0"
+				item: "create:belt_connector"
+				type: "item"
+			}]
+			subtitle: "A Depot holds one item for the Press or a Deployer to work on."
+			tasks: [{
+				id: "650964479B2A0EF8"
+				item: "create:depot"
+				type: "item"
+			}]
+			title: "Depot"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4EA524645EE1AFF7"]
+			id: "3B0484758A6CEE34"
+			rewards: [{
+				count: 2
+				id: "570AEA103027A3FA"
+				item: "create:chute"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Blowing air through water washes items, through lava smelts them, and through fire burns them. Essential for bulk processing."
+			tasks: [{
+				id: "59741FF8BAB4D3FF"
+				item: "create:encased_fan"
+				type: "item"
+			}]
+			title: "Encased Fan"
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["752733C1FEBDDBCA"]
+			id: "1157B9D92B29EC88"
+			rewards: [{
+				count: 8
+				id: "2D0506FF3F6468E7"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Two Crushing Wheels facing each other grind ores with far better yields than a Millstone. Feed them from above."
+			tasks: [{
+				count: 2L
+				id: "2D25364354BE7F25"
+				item: { Count: 2, id: "create:crushing_wheel" }
+				type: "item"
+			}]
+			title: "Crushing Wheels"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4EA524645EE1AFF7"]
+			id: "768D1075955F0BB6"
+			rewards: [{
+				count: 4
+				id: "70A00EE1205F8016"
+				item: "create:iron_sheet"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Saw cuts logs into planks in bulk and can strip logs. Point it at a belt or a depot."
+			tasks: [{
+				id: "35A31FBBD6EB6A48"
+				item: "create:mechanical_saw"
+				type: "item"
+			}]
+			title: "Mechanical Saw"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4EA524645EE1AFF7"]
+			id: "0E0A04C98CB4BA02"
+			rewards: [{
+				count: 4
+				id: "19B5E86E3A5818AC"
+				item: "create:iron_sheet"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Drill breaks blocks in front of it. Mount it on a contraption to build a tunnel bore."
+			tasks: [{
+				id: "4CC61C7BF5546C28"
+				item: "create:mechanical_drill"
+				type: "item"
+			}]
+			title: "Mechanical Drill"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4EA524645EE1AFF7"]
+			id: "6214A0F2B7E36C84"
+			rewards: [{
+				count: 4
+				id: "4EBC0FB135148ECD"
+				item: "create:iron_sheet"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Harvester collects mature crops in a wide arc. Combine it with a Plough for a fully automatic farm."
+			tasks: [{
+				id: "2546D561C7722A6C"
+				item: "create:mechanical_harvester"
+				type: "item"
+			}]
+			title: "Mechanical Harvester"
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4EA524645EE1AFF7"]
+			id: "7171D69977DFBE85"
+			rewards: [{
+				count: 4
+				id: "774696B40141601E"
+				item: "create:iron_sheet"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Plough tills soil and breaks dirt in front of it. A moving plough makes farmland on the fly."
+			tasks: [{
+				id: "1DFDCCA7BD7A5534"
+				item: "create:mechanical_plough"
+				type: "item"
+			}]
+			title: "Mechanical Plough"
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4EA524645EE1AFF7"]
+			id: "140D7903DA3FD5E7"
+			rewards: [{
+				count: 8
+				id: "53891CE23EBDCD2D"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Mixer works above a Basin and mixes ingredients - the only way to make Brass."
+			tasks: [
+				{
+					id: "6DB061251785F6B6"
+					item: "create:mechanical_mixer"
+					type: "item"
+				}
+				{
+					id: "682E32373726FA4D"
+					item: "create:basin"
+					type: "item"
+				}
+			]
+			title: "Mechanical Mixer"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12DC666BDA046D42"]
+			id: "753841A5EF8392B6"
+			rewards: [{
+				count: 2
+				id: "653FFAF8F42F7925"
+				item: "create:blaze_cake"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "A Blaze Burner heats a Basin. Feed it coal, wood or Blaze Cake for the hottest recipes. Blaze Cakes keep it fed much longer."
+			tasks: [{
+				id: "5007E2EFD0359EF0"
+				item: "create:blaze_burner"
+				type: "item"
+			}]
+			title: "Blaze Burner"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["753841A5EF8392B6"]
+			id: "1382E46FE6BAFED2"
+			rewards: [{
+				count: 2
+				id: "48BC0E17A12F2C07"
+				item: "create:brass_ingot"
+				type: "item"
+			}]
+			subtitle: "Mix Copper and Zinc in a heated Basin. Brass unlocks the advanced half of Create."
+			tasks: [{
+				count: 4L
+				id: "0ABB4D426B282693"
+				item: { Count: 4, id: "create:brass_ingot" }
+				type: "item"
+			}]
+			title: "Brass"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1382E46FE6BAFED2"]
+			id: "3037813B52AA0D05"
+			rewards: [{
+				count: 2
+				id: "18A43240EA1D4681"
+				item: "create:brass_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Brass Funnels can filter items and move them in both directions. The backbone of any sorting system."
+			tasks: [{
+				count: 2L
+				id: "4EE3156358286AF5"
+				item: { Count: 2, id: "create:brass_funnel" }
+				type: "item"
+			}]
+			title: "Brass Funnel"
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1382E46FE6BAFED2"]
+			id: "0A14A0CC92808534"
+			rewards: [{
+				count: 2
+				id: "5E0390D8B7C58522"
+				item: "create:brass_casing"
+				type: "item"
+			}]
+			subtitle: "A Smart Chute moves items faster than a funnel and can be filtered with a filter item."
+			tasks: [{
+				id: "4F91046DD3AD0E79"
+				item: "create:smart_chute"
+				type: "item"
+			}]
+			title: "Smart Chute"
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1382E46FE6BAFED2"]
+			id: "3DC1A4ABDF14E567"
+			rewards: [{
+				count: 2
+				id: "01E2E94B3796ED9C"
+				item: "create:brass_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A mechanical hand. It uses tools, places blocks and assembles components such as Precision Mechanisms."
+			tasks: [{
+				id: "280BFA01D0E0A6C5"
+				item: "create:deployer"
+				type: "item"
+			}]
+			title: "Deployer"
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1382E46FE6BAFED2"]
+			id: "752733C1FEBDDBCA"
+			rewards: [
+				{
+					id: "792BF3AFC4F8832C"
+					item: "create:crafting_blueprint"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4EA742A0B724AFE0"
+					item: "create:brass_casing"
+					type: "item"
+				}
+			]
+			shape: "square"
+			subtitle: "A grid of Mechanical Crafters crafts automatically when powered. Use the Crafting Blueprint to lay out the recipe."
+			tasks: [{
+				count: 2L
+				id: "29B516F9F3AE14F2"
+				item: { Count: 2, id: "create:mechanical_crafter" }
+				type: "item"
+			}]
+			title: "Mechanical Crafter"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3DC1A4ABDF14E567"]
+			id: "520BDFBF9F077C4F"
+			rewards: [{
+				id: "54BD026DD80D36F9"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "The most important component of Create. Requires Brass Sheets, a Cogwheel and an Electron Tube assembled by a Deployer."
+			tasks: [
+				{
+					id: "78A03DA1AD4689C3"
+					item: "create:electron_tube"
+					type: "item"
+				}
+				{
+					id: "1786F79DBA82BE2B"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
+			]
+			title: "Precision Mechanism"
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1382E46FE6BAFED2"]
+			id: "30C4B7C39C20B7B6"
+			rewards: [{
+				count: 2
+				id: "2734D7A85AC6D93C"
+				item: "create:brass_sheet"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Sets the exact rotation speed of everything after it. Essential for machines that demand a precise RPM."
+			tasks: [{
+				id: "4FE043C35617E5CE"
+				item: "create:rotation_speed_controller"
+				type: "item"
+			}]
+			title: "Rotation Speed Controller"
+			x: 16.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1382E46FE6BAFED2"]
+			id: "2AB9159FCD437AC9"
+			rewards: [{
+				count: 2
+				id: "16F5EF8AF3431342"
+				item: "create:brass_sheet"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "A Bearing turns a structure into a moving contraption. Wrench it to change the rotation mode."
+			tasks: [
+				{
+					id: "237E267337EAAFCF"
+					item: "create:mechanical_bearing"
+					type: "item"
+				}
+				{
+					id: "5B6F35B2AB005815"
+					item: "create:contraption_controls"
+					type: "item"
+				}
+			]
+			title: "Mechanical Bearing"
+			x: 14.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["79D9E478315B5EB6"]
+			id: "72F4D93153BEBA3A"
+			rewards: [{
+				count: 8
+				id: "0A9BC6A63367EA00"
+				item: "minecraft:gunpowder"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Schematicannon builds a saved schematic for you. Load it with the Schematic and Quill and give it materials."
+			tasks: [
+				{
+					id: "7D8FEEBAABCE9B23"
+					item: "create:schematicannon"
+					type: "item"
+				}
+				{
+					id: "6D4E0EBB96EA0FDF"
+					item: "create:schematic_and_quill"
+					type: "item"
+				}
+			]
+			title: "Schematicannon"
+			x: 16.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["520BDFBF9F077C4F"]
+			id: "3C86AEE903127360"
+			rewards: [{
+				count: 8
+				id: "17AD4E32CCC61BFC"
+				item: "minecraft:copper_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Copper casings carry fluids. They open the door to tanks, spouts and the whole fluid side of Create."
+			tasks: [{
+				count: 2L
+				id: "79548B3DE903E88C"
+				item: { Count: 2, id: "create:copper_casing" }
+				type: "item"
+			}]
+			title: "Copper Casing"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C86AEE903127360"]
+			id: "10953C32CBC8B5F8"
+			rewards: [{
+				count: 4
+				id: "570DF4BC85E9CAB7"
+				item: "create:copper_sheet"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Fluid Tanks store liquids and stack into taller towers. They connect to pipes and pumps."
+			tasks: [{
+				id: "2F566B0BC56BFC21"
+				item: "create:fluid_tank"
+				type: "item"
+			}]
+			title: "Fluid Tank"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10953C32CBC8B5F8"]
+			id: "63B90EC89A2006A6"
+			rewards: [{
+				count: 2
+				id: "2F6D02DEC4AC1CE5"
+				item: "create:copper_casing"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "A Spout fills bottles and buckets, an Item Drain empties them. Together they automate any liquid recipe."
+			tasks: [
+				{
+					id: "7C3911F87E5AED94"
+					item: "create:spout"
+					type: "item"
+				}
+				{
+					id: "2FF0F66D1B78FF38"
+					item: "create:item_drain"
+					type: "item"
+				}
+			]
+			title: "Spout and Drain"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10953C32CBC8B5F8"]
+			id: "5D236EAF1EB27AB8"
+			rewards: [{
+				count: 4
+				id: "4CAC1A605B1D57EC"
+				item: "create:copper_sheet"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Hose Pulley lowers a pipe into lakes and oceans, then pumps the liquid into your tanks."
+			tasks: [
+				{
+					id: "474642EB634DA80B"
+					item: "create:hose_pulley"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "69AC305162986360"
+					item: { Count: 8, id: "create:fluid_pipe" }
+					type: "item"
+				}
+			]
+			title: "Hose Pulley"
+			x: 18.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1382E46FE6BAFED2"]
+			id: "38A1AA09AD024510"
+			rewards: [{
+				id: "0DD6329EF8F9563C"
+				item: "create:schedule"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Trains move items and players across the world. Lay track, then build a station and a locomotive."
+			tasks: [{
+				count: 16L
+				id: "4B02D4A26CA7860F"
+				item: { Count: 16, id: "create:track" }
+				type: "item"
+			}]
+			title: "Train Track"
+			x: 14.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["38A1AA09AD024510"]
+			id: "472B505B70F8EEE5"
+			rewards: [{
+				count: 8
+				id: "1A583DBB7CF2947C"
+				item: "create:track"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "A Train Station assembles trains and lets schedules stop there. Place it beside the track and give it a name."
+			tasks: [{
+				id: "45B5D47B884E2DCA"
+				item: "create:track_station"
+				type: "item"
+			}]
+			title: "Train Station"
+			x: 16.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["753841A5EF8392B6"]
+			id: "1718F9166FCAAD29"
+			rewards: [{
+				count: 4
+				id: "073EECD7F3F539A0"
+				item: "create:copper_sheet"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "A Steam Engine turns heat and water into serious rotational power. Feed it from a Blaze Burner and a tank."
+			tasks: [{
+				id: "0414BBBC745F9983"
+				item: "create:steam_engine"
+				type: "item"
+			}]
+			title: "Steam Engine"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1382E46FE6BAFED2"]
+			id: "3C8E63E297EC33FE"
+			rewards: [{
+				count: 2
+				id: "55E22E020930B200"
+				item: "create:brass_sheet"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Mechanical Arm moves items between belts, depots and machines. Select inputs and outputs with the wrench-like interface."
+			tasks: [{
+				id: "3D6AC63714E40915"
+				item: "create:mechanical_arm"
+				type: "item"
+			}]
+			title: "Mechanical Arm"
+			x: 10.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1382E46FE6BAFED2"]
+			id: "10E90C4A70C9FEA0"
+			rewards: [{
+				count: 8
+				id: "43851D57D74CB13C"
+				item: "minecraft:redstone"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Quartz and redstone pressed together make Rose Quartz - the optical component of Create."
+			tasks: [{
+				id: "3491843D3FE0B89D"
+				item: "create:rose_quartz"
+				type: "item"
+			}]
+			title: "Rose Quartz"
+			x: 12.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["10E90C4A70C9FEA0"]
+			id: "07DF46D0D6DECE93"
+			rewards: [{
+				count: 2
+				id: "35FDF0D33020FBF9"
+				item: "create:rose_quartz"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Sandpaper turns Rose Quartz into a polished lens. Used in displays, links and precision devices."
+			tasks: [{
+				id: "5BB87AE22EA76001"
+				item: "create:polished_rose_quartz"
+				type: "item"
+			}]
+			title: "Polished Rose Quartz"
+			x: 14.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["07DF46D0D6DECE93"]
+			id: "0976BE84F1B3615D"
+			rewards: [{
+				count: 2
+				id: "31DDB96854899A13"
+				item: "create:brass_casing"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Stockpile Switch emits redstone based on how full a container is. Automate production without overflowing."
+			tasks: [{
+				id: "38F2BC686C3FCFC5"
+				item: "create:stockpile_switch"
+				type: "item"
+			}]
+			title: "Stockpile Switch"
+			x: 16.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0976BE84F1B3615D"]
+			id: "6EE4465746BE84BE"
+			rewards: [{
+				count: 2
+				id: "5036E57BB35CBF05"
+				item: "create:brass_sheet"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Portable Storage Interface links a contraption to your base. Items flow while the contraption is parked."
+			tasks: [{
+				id: "7E65D362926309A1"
+				item: "create:portable_storage_interface"
+				type: "item"
+			}]
+			title: "Portable Storage Interface"
+			x: 18.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1382E46FE6BAFED2"]
+			id: "0C84E3B7FD61EE7E"
+			rewards: [{
+				count: 8
+				id: "0877CA71C09A1B0B"
+				item: "create:cardboard"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Packagers turn items into packages that can be shipped by frogports and trains. The start of Create logistics."
+			tasks: [{
+				id: "529EE4144C0B1844"
+				item: "create:packager"
+				type: "item"
+			}]
+			title: "Packager"
+			x: 20.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["4EA524645EE1AFF7"]
+			id: "3E795D95921078F7"
+			rewards: [{
+				count: 8
+				id: "03F04FB589B6B561"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.3d
+			subtitle: "Create Crafts and Additions begins with the Rolling Mill. It turns ingots into rods, wires and sheets."
+			tasks: [{
+				id: "4B12ABD8006958AF"
+				item: "createaddition:rolling_mill"
+				type: "item"
+			}]
+			title: "Rolling Mill"
+			x: 0.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["3E795D95921078F7"]
+			id: "24DAA0964DA57C70"
+			rewards: [{
+				count: 2
+				id: "777A818F8DD20C76"
+				item: "createaddition:spool"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Roll copper ingots into wire, then wrap the wire around a Spool. Everything electric starts here."
+			tasks: [{
+				count: 8L
+				id: "0D2B3FE7375E570F"
+				item: { Count: 8, id: "createaddition:copper_wire" }
+				type: "item"
+			}]
+			title: "Copper Wire"
+			x: 2.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["24DAA0964DA57C70"]
+			id: "5208DBD8A3623CA1"
+			rewards: [{
+				count: 4
+				id: "2C17DEF91363825A"
+				item: "createaddition:copper_wire"
+				type: "item"
+			}]
+			subtitle: "Capacitors store a small charge and are used in almost every electrical component."
+			tasks: [{
+				count: 2L
+				id: "65452D60F21BD13D"
+				item: { Count: 2, id: "createaddition:capacitor" }
+				type: "item"
+			}]
+			title: "Capacitor"
+			x: 4.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5208DBD8A3623CA1"]
+			id: "3FB7D1CE92B52580"
+			rewards: [{
+				count: 2
+				id: "39B878C5D95EF9B4"
+				item: "createaddition:capacitor"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Electric Motor converts Forge Energy into rotation. No water, no wind - just power."
+			tasks: [{
+				id: "64D744AD75243178"
+				item: "createaddition:electric_motor"
+				type: "item"
+			}]
+			title: "Electric Motor"
+			x: 6.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5208DBD8A3623CA1"]
+			id: "360F9C18772C141F"
+			rewards: [{
+				count: 4
+				id: "2937A76A3CA40D19"
+				item: "createaddition:copper_wire"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Alternator does the opposite: rotation in, energy out. Pair it with a windmill or a steam engine."
+			tasks: [{
+				id: "42FDDDD32BF63128"
+				item: "createaddition:alternator"
+				type: "item"
+			}]
+			title: "Alternator"
+			x: 8.0d
+			y: -7.5d
+		}
+		{
+			id: "5760BB362715E153"
+			title: "Wire the Workshop"
+			subtitle: "Keep the alternator turning and run a line between two connectors."
+			x: 10.0d
+			y: -7.5d
+			dependencies: ["360F9C18772C141F"]
+			shape: "diamond"
+			size: 1.3d
+			tasks: [
+				{
+					id: "27028B9DE2967EBA"
+					type: "item"
+					item: "createaddition:connector"
+					count: 2
+				}
+				{
+					id: "688429CAA52FCE42"
+					type: "item"
+					item: "createaddition:copper_wire"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "68A13F8A567CD722"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+				{
+					id: "656522A65A302491"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			dependencies: ["5760BB362715E153"]
+			id: "22479FBA9AA19860"
+			rewards: [{
+				count: 2
+				id: "5F8B40066A56D824"
+				item: "createaddition:capacitor"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Modular Accumulator is a multiblock battery. Add more blocks to store far more energy."
+			tasks: [{
+				id: "3253158FE887C87A"
+				item: "createaddition:modular_accumulator"
+				type: "item"
+			}]
+			title: "Modular Accumulator"
+			x: 12.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5208DBD8A3623CA1"]
+			id: "5C08CEEC36C28674"
+			rewards: [{
+				count: 4
+				id: "1BE71FF477C88FD3"
+				item: "createaddition:copper_wire"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Tesla Coil charges items and players wirelessly within its range. Give it a redstone signal to toggle it."
+			tasks: [{
+				id: "2384F835B4A38466"
+				item: "createaddition:tesla_coil"
+				type: "item"
+			}]
+			title: "Tesla Coil"
+			x: 14.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["22479FBA9AA19860"]
+			id: "07BE9149D1EB5F97"
+			shape: "square"
+			subtitle: "The PEI moves energy between a contraption and your static power network."
+			tasks: [{
+				id: "1B4286C39C09A044"
+				item: "createaddition:portable_energy_interface"
+				type: "item"
+			}]
+			title: "Portable Energy Interface"
+			x: 16.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5C08CEEC36C28674"]
+			id: "156588F73CAAC100"
+			subtitle: "The Redstone Relay passes energy through a block and lets you switch the circuit with redstone."
+			tasks: [{
+				id: "01B0F81006FEC5B1"
+				item: "createaddition:redstone_relay"
+				type: "item"
+			}]
+			title: "Redstone Relay"
+			x: 18.0d
+			y: -7.5d
+		}
+		{
+			id: "724B66A7FD7B27D1"
+			title: "A Safer Crossing"
+			subtitle: "Route power over a longer span. Prepare two sets of wire for a return line."
+			x: 20.0d
+			y: -7.5d
+			dependencies: ["156588F73CAAC100"]
+			shape: "square"
+			tasks: [
+				{
+					id: "5BC903CD48587680"
+					type: "item"
+					item: "createaddition:copper_spool"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "60E1BFDA6F0B1521"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 6
+				}
+				{
+					id: "6FBA876008020AD3"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			dependencies: ["5208DBD8A3623CA1"]
+			id: "597927769C475374"
+			rewards: [{
+				count: 6
+				id: "7564A49C0CE06170"
+				item: "createaddition:electrum_nugget"
+				type: "item"
+			}]
+			subtitle: "Alloy Gold and Silver in a heated Basin. Electrum conducts better than either metal alone."
+			tasks: [{
+				count: 2L
+				id: "3043AB589F221F46"
+				item: { Count: 2, id: "createaddition:electrum_ingot" }
+				type: "item"
+			}]
+			title: "Electrum"
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			id: "7C99A357D4D6FA2C"
+			title: "Gold on the Line"
+			subtitle: "Turn electrum into wire at the rolling mill."
+			x: 8.0d
+			y: -6.0d
+			dependencies: ["597927769C475374"]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [
+				{
+					id: "4FF692053DCB42DA"
+					type: "item"
+					item: "createaddition:electrum_wire"
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "532DEC8AA8636742"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 3
+				}
+				{
+					id: "65AF5803779FA9E3"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			dependencies: ["1157B9D92B29EC88"]
+			id: "2D22FD4D792DDCD1"
+			rewards: [{
+				count: 2
+				id: "059B3A153B375BB1"
+				item: {
+					Count: 1
+					id: "createaddition:diamond_grit_sandpaper"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "Crush diamonds into grit, then press the grit into sandpaper. Endgame tools need both."
+			tasks: [{
+				count: 2L
+				id: "244DDE7D9F7D1F11"
+				item: { Count: 2, id: "createaddition:diamond_grit" }
+				type: "item"
+			}]
+			title: "Diamond Grit"
+			x: 10.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1382E46FE6BAFED2"]
+			id: "56CC8DEB8139DD34"
+			rewards: [{
+				count: 4
+				id: "01E7E0C048E06BA1"
+				item: "create:brass_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Create Stuff and Additions adds a full brass tool set - a solid upgrade over iron."
+			tasks: [
+				{
+					id: "6EF9116E1E56676B"
+					item: {
+						Count: 1
+						id: "create_sa:brass_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "627C8BE922A0CDB6"
+					item: {
+						Count: 1
+						id: "create_sa:brass_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Brass Tools"
+			x: 2.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["56CC8DEB8139DD34"]
+			id: "266EA58FC718BA4E"
+			rewards: [{
+				count: 2
+				id: "4880E2EE107740B6"
+				item: "create:brass_sheet"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Heat Engine is a portable furnace for your exoskeleton. It burns fuel to keep you warm and powered."
+			tasks: [{
+				id: "5569DFC4CD1452C4"
+				item: "create_sa:heat_engine"
+				type: "item"
+			}]
+			title: "Heat Engine"
+			x: 4.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["266EA58FC718BA4E"]
+			id: "2CE2D250D7131F3A"
+			rewards: [{
+				count: 4
+				id: "7A28578A40C0ED58"
+				item: "create:copper_sheet"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Steam Engine powers heavier exoskeleton modules. Fill it with water and give it fuel."
+			tasks: [{
+				id: "55A41A24FED357D0"
+				item: "create_sa:steam_engine"
+				type: "item"
+			}]
+			title: "Steam Engine"
+			x: 6.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["79D9E478315B5EB6"]
+			id: "3C896CA38DDA25D6"
+			shape: "square"
+			size: 1.2d
+			subtitle: "The exoskeleton is a wearable machine. Install modules to gain speed, strength and protection."
+			tasks: [{
+				id: "027231912E8133D3"
+				item: "create_sa:andesite_exoskeleton_chestplate"
+				type: "item"
+			}]
+			title: "Andesite Exoskeleton"
+			x: 8.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3C896CA38DDA25D6"]
+			id: "13B25B5CEC60F628"
+			rewards: [{
+				count: 8
+				id: "06903C79519DC131"
+				item: "minecraft:gunpowder"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Copper Jetpack gives short bursts of flight. Refuel it with a canister of fuel."
+			tasks: [{
+				id: "18E30B6EF581FE44"
+				item: "create_sa:copper_jetpack_chestplate"
+				type: "item"
+			}]
+			title: "Copper Jetpack"
+			x: 10.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["13B25B5CEC60F628"]
+			id: "6C124F5D7DAC2C0B"
+			rewards: [{
+				id: "22485130ECE0F18A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "The Brass Jetpack holds more fuel and flies longer. The best way to cross a ravine in style."
+			tasks: [{
+				id: "224ABF2F1A1C6B59"
+				item: "create_sa:brass_jetpack_chestplate"
+				type: "item"
+			}]
+			title: "Brass Jetpack"
+			x: 12.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["266EA58FC718BA4E"]
+			id: "10EA30767A7C8D02"
+			rewards: [{
+				count: 4
+				id: "107F2B06B927E0BD"
+				item: "create:brass_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "A handheld drill that mines faster than any pickaxe. It runs on steam and needs the occasional refill."
+			tasks: [{
+				id: "233D7FDE8BED7610"
+				item: "create_sa:portable_drill"
+				type: "item"
+			}]
+			title: "Portable Drill"
+			x: 14.0d
+			y: -10.5d
+		}
+		{
+			dependencies: [
+				"266EA58FC718BA4E"
+				"753841A5EF8392B6"
+			]
+			id: "0071AF6698378826"
+			shape: "square"
+			subtitle: "A portable flamethrower. Excellent against mobs and terrible for anything you wanted to keep."
+			tasks: [{
+				id: "65F804525BA31F94"
+				item: "create_sa:flamethrower"
+				type: "item"
+			}]
+			title: "Flamethrower"
+			x: 14.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["10EA30767A7C8D02"]
+			id: "662A5400EC47BD2B"
+			rewards: [{
+				count: 2
+				id: "5AECDA62E4B2D7BE"
+				item: "create:whisk"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Fire the whisk at a wall and reel yourself in. The fastest way up a cliff without a jetpack."
+			tasks: [{
+				id: "1E91D6A59608932E"
+				item: "create_sa:grapplin_whisk"
+				type: "item"
+			}]
+			title: "Grappling Whisk"
+			x: 16.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["79D9E478315B5EB6"]
+			id: "6B28B25AF318DBA0"
+			rewards: [{
+				count: 8
+				id: "6B5F736F2444B428"
+				item: "minecraft:slime_ball"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Slime Boots remove fall damage and let you bounce. Silly, but genuinely useful."
+			tasks: [{
+				id: "199C4EA8119A8742"
+				item: {
+					Count: 1
+					id: "create_sa:slime_boots"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Slime Boots"
+			x: 18.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["10EA30767A7C8D02"]
+			id: "09330EC905531F7D"
+			rewards: [{
+				id: "0998CD78A45352A2"
+				item: "create:fluid_tank"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A wearable fluid tank that refills your exoskeleton and jetpack on the move."
+			tasks: [{
+				id: "4E6B4A2766789DD9"
+				item: "create_sa:medium_filling_tank"
+				type: "item"
+			}]
+			title: "Filling Tank"
+			x: 20.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["520BDFBF9F077C4F"]
+			id: "1E28365C3196EDB0"
+			rewards: [{
+				count: 2
+				id: "351BB7DD54613977"
+				item: "create:brass_casing"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Big guns and diesel engines. This chapter is for players who looked at Create and asked for more."
+			tasks: [{
+				id: "7E502CC20C31BBE9"
+				item: "create:precision_mechanism"
+				type: "item"
+			}]
+			title: "Heavy Industry"
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1E28365C3196EDB0"]
+			id: "5A3DD8807DFFE1C7"
+			rewards: [{
+				count: 8
+				id: "0EB8B1BCFD35F1A6"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Cannon Builder bores and assembles cannon parts. Place it on a shaft and give it a block to work on."
+			tasks: [{
+				id: "3DDF33FAC6ABD549"
+				item: "createbigcannons:cannon_builder"
+				type: "item"
+			}]
+			title: "Cannon Builder"
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5A3DD8807DFFE1C7"]
+			id: "66FC9E49742A1861"
+			subtitle: "The Wand rotates cannon blocks in place. Faster than rebuilding a barrel by hand."
+			tasks: [{
+				id: "2E330ABA9C0722A9"
+				item: "createbigcannons:cannon_crafting_wand"
+				type: "item"
+			}]
+			title: "Cannon Crafting Wand"
+			x: 2.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["5A3DD8807DFFE1C7"]
+			id: "40FFAE7895FF644D"
+			rewards: [{
+				count: 4
+				id: "6FA21C25285D96DF"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			subtitle: "Melt iron in a Cast Iron Basin and pour it into ingots. Cast iron is the first cannon metal."
+			tasks: [{
+				count: 4L
+				id: "052E3655051982CE"
+				item: { Count: 4, id: "createbigcannons:cast_iron_ingot" }
+				type: "item"
+			}]
+			title: "Cast Iron"
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["40FFAE7895FF644D"]
+			id: "2CAD0E0A4330855F"
+			rewards: [{
+				count: 2
+				id: "21C5FD60269F9A7B"
+				item: "createbigcannons:cast_iron_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Cannon Drill bores out a solid barrel. Without it, a cannon is just a heavy metal tube."
+			tasks: [{
+				id: "53EC16285F94844A"
+				item: "createbigcannons:cannon_drill"
+				type: "item"
+			}]
+			title: "Cannon Drill"
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5A3DD8807DFFE1C7"]
+			id: "6D009D139BE7B067"
+			rewards: [{
+				count: 4
+				id: "4234EC1DAF85DF9C"
+				item: "minecraft:copper_ingot"
+				type: "item"
+			}]
+			subtitle: "Alloy Copper and Tin for bronze. It makes lighter, stronger cannon parts than cast iron."
+			tasks: [{
+				count: 4L
+				id: "00EDB0E80A5AD307"
+				item: { Count: 4, id: "createbigcannons:bronze_ingot" }
+				type: "item"
+			}]
+			title: "Bronze"
+			x: 8.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["6D009D139BE7B067"]
+			id: "6BD883C063EC27EA"
+			rewards: [{
+				count: 2
+				id: "584A1943C182E713"
+				item: "createbigcannons:bronze_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Welder joins cannon layers into a single barrel. Longer barrels need more layers."
+			tasks: [{
+				id: "563ADD0C4E567B34"
+				item: {
+					Count: 1
+					id: "createbigcannons:cannon_welder"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Cannon Welder"
+			x: 10.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["40FFAE7895FF644D"]
+			id: "35852F8D2419D25D"
+			rewards: [{
+				count: 4
+				id: "21F78F46DB0D32EF"
+				item: "createbigcannons:cast_iron_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "A finished barrel. Add a chamber and a breech, then mount the whole thing on a carriage."
+			tasks: [{
+				id: "2F7393D33A7FBD23"
+				item: "createbigcannons:cast_iron_cannon_barrel"
+				type: "item"
+			}]
+			title: "Cannon Barrel"
+			x: 12.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["35852F8D2419D25D"]
+			id: "63C98C2546E4A98A"
+			rewards: [{
+				count: 4
+				id: "3BF793DB69EDBE2D"
+				item: "create:shaft"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Cannon Mount aims a cannon with rotational force. Point it, power it, and fire."
+			tasks: [{
+				id: "2F972CA112578F3C"
+				item: "createbigcannons:cannon_mount"
+				type: "item"
+			}]
+			title: "Cannon Mount"
+			x: 14.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["63C98C2546E4A98A"]
+			id: "319653C296B97AD0"
+			shape: "square"
+			subtitle: "A carriage turns your cannon into a mobile field gun. Ride it or tow it with a train."
+			tasks: [{
+				id: "390142E5CA8093F6"
+				item: "createbigcannons:cannon_carriage"
+				type: "item"
+			}]
+			title: "Cannon Carriage"
+			x: 14.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["63C98C2546E4A98A"]
+			id: "1A00A5C7171AD2A5"
+			rewards: [{
+				count: 2
+				id: "17896485CDA050DE"
+				item: "createbigcannons:powder_charge"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Big Cartridge is the ammunition of the heavy guns. Load it, aim, and stand well back."
+			tasks: [{
+				id: "6CDB90C249440907"
+				item: "createbigcannons:big_cartridge"
+				type: "item"
+			}]
+			title: "Big Cartridge"
+			x: 16.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["63C98C2546E4A98A"]
+			id: "580F0941276C96C4"
+			rewards: [{
+				count: 8
+				id: "1173E168BDDBD1EC"
+				item: "minecraft:gunpowder"
+				type: "item"
+			}]
+			subtitle: "A measured charge of gunpowder. More powder means more range - and more recoil."
+			tasks: [{
+				count: 2L
+				id: "2546106BDC5C1F0B"
+				item: { Count: 2, id: "createbigcannons:powder_charge" }
+				type: "item"
+			}]
+			title: "Powder Charge"
+			x: 18.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["580F0941276C96C4"]
+			id: "6ACD3AA3FAC71CA7"
+			rewards: [{
+				id: "5DBF33CCC2948276"
+				type: "xp_levels"
+				xp_levels: 6
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "Nethersteel is the strongest cannon metal. It takes Nether materials and a very hot furnace."
+			tasks: [{
+				count: 2L
+				id: "3D2A38D053C3BC6D"
+				item: { Count: 2, id: "createbigcannons:nethersteel_ingot" }
+				type: "item"
+			}]
+			title: "Nethersteel"
+			x: 18.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1E28365C3196EDB0"]
+			id: "34E3168483267F87"
+			rewards: [{
+				count: 2
+				id: "650575CE5DE3D63E"
+				item: "create:copper_sheet"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Oil Scanner finds underground oil deposits. Right-click the ground and follow the reading."
+			tasks: [{
+				id: "0DF52B918E038458"
+				item: "createdieselgenerators:oil_scanner"
+				type: "item"
+			}]
+			title: "Oil Scanner"
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["34E3168483267F87"]
+			id: "098CB00A6C22EFAF"
+			rewards: [{
+				count: 4
+				id: "26A86DF992A82AA7"
+				item: "create:shaft"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.3d
+			subtitle: "Build the Pumpjack over an oil deposit and give it rotation. It pumps crude oil into a tank."
+			tasks: [
+				{
+					id: "5AF3F3CE49377C57"
+					item: "createdieselgenerators:pumpjack_bearing"
+					type: "item"
+				}
+				{
+					id: "4633DF1791798377"
+					item: "createdieselgenerators:pumpjack_crank"
+					type: "item"
+				}
+				{
+					id: "59AEE12264CEB5BD"
+					item: "createdieselgenerators:pumpjack_head"
+					type: "item"
+				}
+			]
+			title: "Pumpjack"
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["098CB00A6C22EFAF"]
+			id: "55119788D9132C1C"
+			rewards: [{
+				count: 4
+				id: "196B070F4E89FDA8"
+				item: "create:fluid_pipe"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Canister carries oil, diesel and other fluids in your inventory."
+			tasks: [{
+				id: "37431089580C6159"
+				item: "createdieselgenerators:canister"
+				type: "item"
+			}]
+			title: "Canister"
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["55119788D9132C1C"]
+			id: "219D7ACC19F3DCA4"
+			rewards: [{
+				count: 2
+				id: "5CECB2176CE39F4F"
+				item: "create:copper_casing"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Refine crude oil into diesel in a Distillation Tower. Build the tower, then place the controller at its base."
+			tasks: [{
+				id: "73986ED0C1EEE1EE"
+				item: "createdieselgenerators:distillation_controller"
+				type: "item"
+			}]
+			title: "Distillation Controller"
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["219D7ACC19F3DCA4"]
+			id: "1A371EA92AAAA51C"
+			rewards: [{
+				id: "7C1ADB27F6F30FBA"
+				item: "createdieselgenerators:canister"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "A single-block engine. Feed it diesel and it produces rotational force without water or wind."
+			tasks: [{
+				id: "35A5606FB86D48D0"
+				item: "createdieselgenerators:diesel_engine"
+				type: "item"
+			}]
+			title: "Diesel Engine"
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1A371EA92AAAA51C"]
+			id: "3F7A7F9C5AA4F1CA"
+			rewards: [{
+				count: 4
+				id: "7322F7FA26F41E15"
+				item: "create:iron_sheet"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "A modular engine block. Add cylinders in a row to increase its output."
+			tasks: [{
+				id: "0515C4794DCD5D1B"
+				item: "createdieselgenerators:large_diesel_engine"
+				type: "item"
+			}]
+			title: "Large Diesel Engine"
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3F7A7F9C5AA4F1CA"]
+			id: "483148EEC93E9C6F"
+			rewards: [{
+				id: "28FF3F537EB94CED"
+				type: "xp_levels"
+				xp_levels: 6
+			}]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "The largest engine in the mod. It drinks diesel, but nothing else produces this much torque."
+			tasks: [{
+				id: "6A7013CAC791B6B1"
+				item: "createdieselgenerators:huge_diesel_engine"
+				type: "item"
+			}]
+			title: "Huge Diesel Engine"
+			x: 14.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1A371EA92AAAA51C"]
+			id: "6AC6038BA73D8C53"
+			shape: "square"
+			subtitle: "A turbocharger squeezes more power out of an engine at the cost of more fuel."
+			tasks: [{
+				id: "1802BBBCB8CF5AD2"
+				item: "createdieselgenerators:engine_turbocharger"
+				type: "item"
+			}]
+			title: "Turbocharger"
+			x: 16.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1A371EA92AAAA51C"]
+			id: "7AF4BD5B7FB014E3"
+			subtitle: "Muffles a diesel engine. Your ears - and your villagers - will thank you."
+			tasks: [{
+				id: "3DE678B52743DEA0"
+				item: "createdieselgenerators:engine_silencer"
+				type: "item"
+			}]
+			title: "Engine Silencer"
+			x: 16.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1E28365C3196EDB0"]
+			id: "27A8703946A6A9E3"
+			rewards: [{
+				count: 2
+				id: "65A73617E8BB6F97"
+				item: "create:copper_casing"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Bulk Fermenter turns plant matter into ethanol - the base for biodiesel."
+			tasks: [{
+				id: "61DEAE55EABA9565"
+				item: "createdieselgenerators:bulk_fermenter"
+				type: "item"
+			}]
+			title: "Bulk Fermenter"
+			x: 10.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["27A8703946A6A9E3"]
+			id: "07EEAD45482C3F4E"
+			rewards: [{
+				id: "3D78EF8AA54E1976"
+				item: "createdieselgenerators:canister"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.2d
+			subtitle: "Biodiesel is renewable fuel made from crops. Slower to set up than oil, but it never runs dry."
+			tasks: [{
+				id: "1A7B558F20DA58F4"
+				item: "createdieselgenerators:biodiesel_bucket"
+				type: "item"
+			}]
+			title: "Biodiesel"
+			x: 12.0d
+			y: 4.5d
+		}
+	]
+	title: "Create"
+}

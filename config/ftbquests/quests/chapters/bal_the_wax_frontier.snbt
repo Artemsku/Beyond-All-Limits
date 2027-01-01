@@ -1,0 +1,925 @@
+{
+	filename: "bal_the_wax_frontier"
+	id: "69F9AA0A476E1C0C"
+	title: "The Wax Frontier"
+	icon: "minecraft:honeycomb"
+	group: "6D5C82B7CE72CAFA"
+	order_index: 26
+	quest_links: []
+	quests: [
+		{
+			id: "6F032A4CE7033BE4"
+			title: "The Wax Frontier • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "64CA3271BA28C704"
+					type: "item"
+					item: "minecraft:campfire"
+				}
+				{
+					id: "6D74ECDBF55A7001"
+					type: "item"
+					item: "minecraft:honey_bottle"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "60450FEBEE2AE239"
+					type: "item"
+					item: "minecraft:torch"
+					count: 8
+				}
+			]
+			description: ["Find a safe landing in the hive dimension. Keep a return route and spare food before approaching the queen.", "Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "minecraft:honeycomb"
+			size: 1.3d
+		}
+		{
+			id: "6EEE4AFCADA35AB9"
+			title: "Dora the Beexplorer"
+			x: 2.0d
+			y: -7.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "6D9EA6A1DD313C32"
+					type: "advancement"
+					advancement: "the_bumblezone:tools/honey_compass_use"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6F463C5C127F686E"
+					type: "item"
+					item: "minecraft:sugar"
+					count: 8
+				}
+				{
+					id: "68A784FC23BAFD37"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Activate the Honey Compass's tracking/locating abilities!"
+			description: ["Follow the compass in short legs. A sealed wax wall can conceal a much larger chamber."]
+			icon: "the_bumblezone:honey_compass"
+			dependencies: ["6F032A4CE7033BE4"]
+		}
+		{
+			id: "679FA6A71D0B0D0F"
+			title: "Hope, Love, Dreams, and BEES!!!"
+			x: 4.0d
+			y: -7.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "60294620FB27CF8A"
+					type: "advancement"
+					advancement: "the_bumblezone:essence/bee_essence_infusion"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "63B8D8D8B7D92CE3"
+					type: "item"
+					item: "minecraft:poppy"
+					count: 6
+				}
+				{
+					id: "6643CF8AD223A929"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Consume an Essence of the Bees! Congratulations on beating Queen's Desire quest!"
+			icon: "the_bumblezone:essence_of_the_bees"
+			dependencies: ["6F032A4CE7033BE4"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6FCD52A513F21CCD"
+			title: "Unstoppable Anger"
+			x: 6.0d
+			y: -7.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6413EEDC048588DC"
+					type: "advancement"
+					advancement: "the_bumblezone:essence/essence_raging"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "661FE637F385518C"
+					type: "item"
+					item: "minecraft:honey_bottle"
+					count: 2
+				}
+				{
+					id: "6C381CF59AEF9DB9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Defeat the Red Sempiternal Sanctum special event!"
+			icon: "the_bumblezone:essence_raging"
+			dependencies: ["6F032A4CE7033BE4"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "62EA4FC37D24CEC5"
+			title: "The All-Seeing"
+			x: 8.0d
+			y: -7.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6809ADF53A427A8D"
+					type: "advancement"
+					advancement: "the_bumblezone:essence/essence_knowing"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67D6FE581B7D17D4"
+					type: "item"
+					item: "minecraft:campfire"
+					count: 2
+				}
+				{
+					id: "61F4F8986419E985"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Defeat the Purple Sempiternal Sanctum special event!"
+			icon: "the_bumblezone:essence_knowing"
+			dependencies: ["6FCD52A513F21CCD"]
+		}
+		{
+			id: "645FE03220DFCA98"
+			title: "Peace and Love"
+			x: 10.0d
+			y: -7.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "60FD7CD863D21D5F"
+					type: "advancement"
+					advancement: "the_bumblezone:essence/essence_calming"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A105156FCD4C10E"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 8
+				}
+				{
+					id: "665D58EFBE4420C3"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Defeat the Blue Sempiternal Sanctum special event!"
+			icon: "the_bumblezone:essence_calming"
+			dependencies: ["62EA4FC37D24CEC5"]
+		}
+		{
+			id: "651491E9755B66D2"
+			title: "Blessings of Life"
+			x: 12.0d
+			y: -7.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "67C6D2437AD739DB"
+					type: "advancement"
+					advancement: "the_bumblezone:essence/essence_life"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D901F3C798EA358"
+					type: "item"
+					item: "minecraft:sugar"
+					count: 8
+				}
+				{
+					id: "63CBC4E6AA5318BC"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Defeat the Green Sempiternal Sanctum special event!"
+			icon: "the_bumblezone:essence_life"
+			dependencies: ["645FE03220DFCA98"]
+		}
+		{
+			id: "6AA36BA6819E4ACA"
+			title: "Solar Powered"
+			x: 2.0d
+			y: -3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6C918034B87269DA"
+					type: "advancement"
+					advancement: "the_bumblezone:essence/essence_radiance"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6AC7D13D521405DB"
+					type: "item"
+					item: "minecraft:honey_bottle"
+					count: 2
+				}
+				{
+					id: "6A3AC6F013F73BB4"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Defeat the Yellow Sempiternal Sanctum special event!"
+			icon: "the_bumblezone:essence_radiance"
+			dependencies: ["6F032A4CE7033BE4"]
+		}
+		{
+			id: "66A7B5B754B532EF"
+			title: "Reality Glitch"
+			x: 4.0d
+			y: -3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "64690BCC841746D2"
+					type: "advancement"
+					advancement: "the_bumblezone:essence/essence_continuity"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A5078108CCF6342"
+					type: "item"
+					item: "minecraft:campfire"
+					count: 2
+				}
+				{
+					id: "68A2170ADF613809"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Defeat the White Sempiternal Sanctum special event!"
+			icon: "the_bumblezone:essence_continuity"
+			dependencies: ["6AA36BA6819E4ACA"]
+		}
+		{
+			id: "6643BEFADAD4D0C1"
+			title: "The Queen's Desire"
+			x: 6.0d
+			y: -3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6E0CC01CCA7B65BC"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/the_beginning"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B26B028D0635B9B"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 8
+				}
+				{
+					id: "62A7DE4198C98B8B"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			description: ["A quest-line bestowed upon you from meeting the Bee Queen. Complete the advancements for Royal Jelly Bottle rewards!"]
+			dependencies: ["6F032A4CE7033BE4"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6956C21BA7AD71B6"
+			title: "Too Many Legs"
+			x: 8.0d
+			y: -3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "682B669CCD33169B"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/too_many_legs"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6BDAEE979AFE61DA"
+					type: "item"
+					item: "minecraft:sugar"
+					count: 8
+				}
+				{
+					id: "6D41E35CFF52057A"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Smash and kill 32 Spiders for their icky-ness (Cave Spiders don't count)"
+			dependencies: ["6F032A4CE7033BE4"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "63004CEBB1304E47"
+			title: "Honey Drunk"
+			x: 10.0d
+			y: -3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "60F973F5316B674B"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/honey_drunk"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6376DD8A9C4540D3"
+					type: "item"
+					item: "minecraft:poppy"
+					count: 6
+				}
+				{
+					id: "6EA800F3185BDD31"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Gulp down 8 bottles of honey!"
+			dependencies: ["6956C21BA7AD71B6"]
+		}
+		{
+			id: "6B8116E2D5753A88"
+			title: "Fighting the Swarm"
+			x: 12.0d
+			y: -3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "60B8AE93A61D0CCB"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/fighting_the_swarm"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "616377B24326871D"
+					type: "item"
+					item: "minecraft:honey_bottle"
+					count: 2
+				}
+				{
+					id: "63EF7AE54625B929"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Kill 8 wriggling Silverfish crawling and burrowing everywhere"
+			dependencies: ["6F032A4CE7033BE4"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "62D1039F0A6819ED"
+			title: "Poison Warfare"
+			x: 2.0d
+			y: 0.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "6316E6BC158B3417"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/poison_warfare"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6BA4013642303574"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 8
+				}
+				{
+					id: "6C738F40FA9F58B2"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Fire 32 Bee Stingers from Bows/Crossbows"
+			description: ["Collect more than 32 stingers before heading out. Ordinary arrows do not count."]
+			dependencies: ["6F032A4CE7033BE4"]
+		}
+		{
+			id: "6C7FA6394313D58F"
+			title: "Slimy Mitosis"
+			x: 4.0d
+			y: 0.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6AA648EF09EE237F"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/slimy_mitosis"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67BCBB760818D0A0"
+					type: "item"
+					item: "minecraft:sugar"
+					count: 8
+				}
+				{
+					id: "627BAF55A7E22531"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Breed 6 Honey Slimes (They really love sugar!)"
+			dependencies: ["62D1039F0A6819ED"]
+		}
+		{
+			id: "6EDAFC16AC187406"
+			title: "Terror Fangs"
+			x: 6.0d
+			y: 0.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6CD06463CAA0AE99"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/terror_fangs"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "60519CDC8B056249"
+					type: "item"
+					item: "minecraft:poppy"
+					count: 6
+				}
+				{
+					id: "6AB1B9C4BA1F6C42"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Butcher 16 Cave Spiders from the depths"
+			dependencies: ["6C7FA6394313D58F"]
+		}
+		{
+			id: "652B1814953F2C6B"
+			title: "Back in Action"
+			x: 8.0d
+			y: 0.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6716AD6656714938"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/back_in_action"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "66D7CA26DEDBE695"
+					type: "item"
+					item: "minecraft:honey_bottle"
+					count: 2
+				}
+				{
+					id: "61AD1B7F078EC801"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Save 12 bees from certain death by putting their stingers back on"
+			dependencies: ["6EDAFC16AC187406"]
+		}
+		{
+			id: "66FC69F99A1FA3C3"
+			title: "The Crazy Florist"
+			x: 10.0d
+			y: 0.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6013288DEB507CD9"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/the_crazy_florist"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "613F30F3EFC10528"
+					type: "item"
+					item: "minecraft:campfire"
+					count: 2
+				}
+				{
+					id: "62BA887584778F30"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Spawn 8 flowers by pollinating flowers with Pollen Puff"
+			dependencies: ["652B1814953F2C6B"]
+		}
+		{
+			id: "651F61B489CF814C"
+			title: "Peak Inefficiency"
+			x: 12.0d
+			y: 0.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "659B1EEEBD7CC690"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/peak_inefficiency"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "639B2B957AA41170"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 8
+				}
+				{
+					id: "618B09DABFBE037B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Somehow managed to kill Wither with Stinger Spear..."
+			dependencies: ["66FC69F99A1FA3C3"]
+		}
+		{
+			id: "62BE52F56234AC1D"
+			title: "The Bee Warrior Rises!"
+			x: 2.0d
+			y: 3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6AB9C3C386923B2B"
+					type: "advancement"
+					advancement: "the_bumblezone:armor/warrior_bee"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69D217343CDFF632"
+					type: "item"
+					item: "minecraft:poppy"
+					count: 6
+				}
+				{
+					id: "6E3A8C2DE0B32553"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Equip yourself with the greatest weapon and armor that the bees have to offer!"
+			icon: "the_bumblezone:stingless_bee_helmet_1"
+			dependencies: ["6F032A4CE7033BE4"]
+		}
+		{
+			id: "6DB5B7F3BBF046BC"
+			title: "Grand Hive Defender"
+			x: 4.0d
+			y: 3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "69CEE5878FA09262"
+					type: "advancement"
+					advancement: "the_bumblezone:honey_crystal_shield/obtain_maxed_honey_crystal_shield"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67FF784A774F19EA"
+					type: "item"
+					item: "minecraft:honey_bottle"
+					count: 2
+				}
+				{
+					id: "676DBF95ADA654A5"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Forge the strongest Honey Crystal Shield possible at an Anvil! Takes lots of repairing!"
+			icon: "the_bumblezone:honey_crystal_shield"
+			dependencies: ["6F032A4CE7033BE4"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "61188EA43E79D244"
+			title: "Beeography"
+			x: 6.0d
+			y: 3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6DEA2D4D751FC38B"
+					type: "advancement"
+					advancement: "the_bumblezone:biomes/discover_all_biomes"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E6EF02B0CD174EF"
+					type: "item"
+					item: "minecraft:campfire"
+					count: 2
+				}
+				{
+					id: "68771EFD411B343A"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Wow! You found all biomes that Bumblezone has!"
+			icon: "minecraft:spyglass"
+			dependencies: ["6F032A4CE7033BE4"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6D43A6A000F099A8"
+			title: "Fashion Fad!"
+			x: 8.0d
+			y: 3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "626D0E5A4FF675C7"
+					type: "advancement"
+					advancement: "the_bumblezone:decor/obtain_all_banner_patterns"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "666B9C77C60E9488"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 8
+				}
+				{
+					id: "6C46BAFCDEBAEBE2"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Wow! You collected all Bumblezone's Banner Pattern items!"
+			icon: "the_bumblezone:banner_pattern_bee"
+			dependencies: ["6F032A4CE7033BE4"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "63D14BA6ACECA04C"
+			title: "Sightbee-er"
+			x: 10.0d
+			y: 3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6350748394B76F6A"
+					type: "advancement"
+					advancement: "the_bumblezone:structures/enter_all_structures"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6BC909E3C91511B0"
+					type: "item"
+					item: "minecraft:sugar"
+					count: 8
+				}
+				{
+					id: "606B29340428C591"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Incredible! You discovered all structures that Bumblezone has!"
+			icon: "minecraft:filled_map"
+			dependencies: ["6F032A4CE7033BE4"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "675290DA9FDDAC16"
+			title: "Regal Friends Till The Very End!"
+			x: 12.0d
+			y: 3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6324764680A73E3A"
+					type: "advancement"
+					advancement: "the_bumblezone:beehemoth/queen_beehemoth"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D6D7C19EFA44E0B"
+					type: "item"
+					item: "minecraft:poppy"
+					count: 6
+				}
+				{
+					id: "658D4164560E7100"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Befriend a Beehemoth to maximum friendship!"
+			dependencies: ["6F032A4CE7033BE4"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6C8C3274F7B5E813"
+			title: "Beesistent Fishing"
+			x: 2.0d
+			y: 7.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "60157A919D55A116"
+					type: "advancement"
+					advancement: "the_bumblezone:tools/fish_rare_loot"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6F34275B9DCA0EC3"
+					type: "item"
+					item: "minecraft:campfire"
+					count: 2
+				}
+				{
+					id: "6955ED5EA0B3538C"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Fish out rare loot while in Bumblezone dimension!"
+			icon: "minecraft:fishing_rod"
+			dependencies: ["6F032A4CE7033BE4"]
+		}
+		{
+			id: "6DD9AB699176A784"
+			title: "Smokeless Exit"
+			x: 2.0d
+			y: -8.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "60A63F264EE629C6"
+					type: "item"
+					item: "minecraft:honey_block"
+					count: 4
+				}
+				{
+					id: "67DEC109619C5E86"
+					type: "item"
+					item: "minecraft:honeycomb_block"
+					count: 4
+				}
+				{
+					id: "6EAC49E5E1D40D4B"
+					type: "item"
+					item: "minecraft:ender_pearl"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "65B17671FF7420E2"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+				{
+					id: "64D6025BBF0C068F"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 3
+				}
+			]
+			subtitle: "Stock a return cache at the arrival point. Keep the pearls separate from the food chest."
+			description: ["Milestone: Dora the Beexplorer. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:honeycomb"
+			dependencies: ["6EEE4AFCADA35AB9"]
+		}
+		{
+			id: "65DE39938D21F86D"
+			title: "Royal Courier"
+			x: 2.0d
+			y: 1.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "68279D1DF11E8A55"
+					type: "item"
+					item: "productivebees:advanced_oak_beehive"
+				}
+				{
+					id: "6127CB8A7E84D005"
+					type: "item"
+					item: "minecraft:honeycomb"
+					count: 32
+				}
+				{
+					id: "6C13C691E2AE83B8"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "649C5E175E212E15"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 3
+				}
+				{
+					id: "6B4C97318FCFB7A8"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Bring home material for a new apiary. Reserve enough honeycomb to expand it."
+			description: ["Milestone: Poison Warfare. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:honeycomb"
+			dependencies: ["62D1039F0A6819ED"]
+		}
+	]
+}

@@ -1,0 +1,22 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nether"
+	group: ""
+	id: "664E4DB05000A0AB"
+	order_index: 6
+	quest_links: [ ]
+	quests: [{
+		id: "294635DC48BBC9A8"
+		shape: "pentagon"
+		size: 2.0d
+		tasks: [{
+			dimension: "minecraft:the_nether"
+			id: "0DF8D862AF47DC00"
+			type: "dimension"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+	title: "Nether"
+}

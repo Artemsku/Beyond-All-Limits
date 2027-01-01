@@ -1,0 +1,692 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ars_nouveau"
+	group: ""
+	icon: "ars_nouveau:worn_notebook"
+	id: "765A449C93F8858B"
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["78A5634158EFFC99"]
+			id: "0B1D432573EFE19A"
+			rewards: [{
+				id: "0A3C0AC35964FDFA"
+				item: "minecraft:book"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.3d
+			subtitle: "The Worn Notebook is your guide to magic. Read it - Ars Nouveau explains very little on its own."
+			tasks: [{
+				id: "7EFFE3A0F22A5CD6"
+				item: "ars_nouveau:worn_notebook"
+				type: "item"
+			}]
+			title: "Worn Notebook"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B1D432573EFE19A"]
+			id: "12555A62B2DBE9AA"
+			rewards: [{
+				count: 2
+				id: "1ABF740BA8596F22"
+				item: "ars_nouveau:blank_parchment"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Novice Spell Book holds your first spells. Craft glyphs at the Scribe's Table and combine them."
+			tasks: [{
+				id: "7B12DEFAD42B066B"
+				item: "ars_nouveau:novice_spell_book"
+				type: "item"
+			}]
+			title: "Novice Spell Book"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "5836A258CA90CF3A"
+			rewards: [{
+				count: 4
+				id: "4542007BE4CD4100"
+				item: "ars_nouveau:magebloom_fiber"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Imbuement Chamber turns items into magical components. Drop an item in and supply Source."
+			tasks: [{
+				id: "6A5C05418C11393E"
+				item: "ars_nouveau:imbuement_chamber"
+				type: "item"
+			}]
+			title: "Imbuement Chamber"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "22B825D599988F1B"
+			rewards: [{
+				count: 4
+				id: "5DE64F19D3E26A52"
+				item: "minecraft:gold_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Arcane Pedestals hold ingredients for the Enchanting Apparatus. Place them in a ring around it."
+			tasks: [{
+				id: "096AB86E4E24EE57"
+				item: "ars_nouveau:arcane_pedestal"
+				type: "item"
+			}]
+			title: "Arcane Pedestal"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "2822466347E3D48D"
+			rewards: [{
+				id: "7835B74A51DAE91F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "The Enchanting Apparatus is the crafting core of Ars Nouveau. Surround it with pedestals and drop a reagent on top."
+			tasks: [{
+				id: "064635B0E1B8228A"
+				item: "ars_nouveau:enchanting_apparatus"
+				type: "item"
+			}]
+			title: "Enchanting Apparatus"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2822466347E3D48D"]
+			id: "3CF580004F5D6FE4"
+			rewards: [{
+				id: "37483019121444E6"
+				item: "ars_nouveau:jar_of_light"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Source Jars store magical Source. Machines and spells draw from them."
+			tasks: [{
+				id: "1D34964E1E6E9DF6"
+				item: "ars_nouveau:source_jar"
+				type: "item"
+			}]
+			title: "Source Jar"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3CF580004F5D6FE4"]
+			id: "2C6E73F8700CB46E"
+			rewards: [{
+				count: 8
+				id: "6FC4ADAB90D18695"
+				item: "minecraft:wheat"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Sourcelinks generate Source from the world. The Agronomic one feeds on nearby crop growth."
+			tasks: [{
+				id: "05DE26E0044877F2"
+				item: "ars_nouveau:agronomic_sourcelink"
+				type: "item"
+			}]
+			title: "Agronomic Sourcelink"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C6E73F8700CB46E"]
+			id: "4295EDD3259E9F20"
+			rewards: [{
+				id: "1463B4862007E2C5"
+				item: "ars_nouveau:ritual_flowering"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Ritual Brazier performs rituals. Drop a ritual tablet on it and supply Source."
+			tasks: [{
+				id: "3B9D3E1CBA9090C2"
+				item: "ars_nouveau:ritual_brazier"
+				type: "item"
+			}]
+			title: "Ritual Brazier"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			id: "4811D68C160A7B08"
+			rewards: [{
+				count: 4
+				id: "4DC53F03223A5D8F"
+				item: "ars_nouveau:magebloom_fiber"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Magebloom is the basic magical crop. Its fiber is used in spell books, robes and charms."
+			tasks: [{
+				id: "0F0B475E1565ACE2"
+				item: "ars_nouveau:magebloom"
+				type: "item"
+			}]
+			title: "Magebloom"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4811D68C160A7B08"]
+			id: "680340810870EB97"
+			rewards: [{
+				id: "4BB97C8857A3A306"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "The Apprentice Spell Book unlocks tier 2 glyphs and more spell slots."
+			tasks: [{
+				id: "3A4219A128BD8F39"
+				item: "ars_nouveau:apprentice_spell_book"
+				type: "item"
+			}]
+			title: "Apprentice Spell Book"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			id: "49B91B112CCEA997"
+			rewards: [{
+				id: "660ACF894F1DD61D"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "The Archmage Spell Book is the ultimate spell book. It needs rare materials and a lot of Source."
+			tasks: [{
+				id: "1444586F2FFBD4B8"
+				item: "ars_nouveau:archmage_spell_book"
+				type: "item"
+			}]
+			title: "Archmage Spell Book"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3CF580004F5D6FE4"]
+			id: "7751E3DB025B5CC9"
+			rewards: [{
+				count: 8
+				id: "22AC31610DA79536"
+				item: "minecraft:gold_nugget"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Starbuncles pick up items and bring them to you. Charming one makes a very cute courier."
+			tasks: [{
+				id: "2A01715687F37893"
+				item: "ars_nouveau:starbuncle_charm"
+				type: "item"
+			}]
+			title: "Starbuncle Charm"
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7751E3DB025B5CC9"]
+			id: "2AF76A27B65C6261"
+			shape: "square"
+			subtitle: "Whirlisprigs tend plants and generate Source from nature. Build them a little garden."
+			tasks: [{
+				id: "2448455A68DC27D1"
+				item: "ars_nouveau:whirlisprig_charm"
+				type: "item"
+			}]
+			title: "Whirlisprig Charm"
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2AF76A27B65C6261"]
+			id: "477360C47547C0F2"
+			shape: "square"
+			subtitle: "Drygmies produce items from nearby mobs without killing them. Ethical farming, sort of."
+			tasks: [{
+				id: "27074738CDCDF121"
+				item: "ars_nouveau:drygmy_charm"
+				type: "item"
+			}]
+			title: "Drygmy Charm"
+			x: 14.0d
+			y: 1.5d
+		}
+		{
+			id: "31037B72C9D85CF6"
+			shape: "square"
+			subtitle: "Wixies brew potions in a cauldron. Give them ingredients and they will keep you supplied."
+			tasks: [{
+				id: "2D7491D80FC70DF9"
+				item: "ars_nouveau:wixie_charm"
+				type: "item"
+			}]
+			title: "Wixie Charm"
+			x: 16.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4811D68C160A7B08"]
+			id: "5C4F17251F9426EE"
+			rewards: [{
+				id: "2FACBCD84695BCC3"
+				item: "ars_nouveau:source_jar"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Spell Turrets cast a spell for you. Load one with a spell and keep it supplied with Source."
+			tasks: [{
+				id: "332CC0EBB530CBF8"
+				item: "ars_nouveau:basic_spell_turret"
+				type: "item"
+			}]
+			title: "Spell Turret"
+			x: 18.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5C4F17251F9426EE"]
+			id: "023C8C5C8CE221DD"
+			shape: "square"
+			subtitle: "A Warp Scroll teleports you to a stored location. One use only - so make it count."
+			tasks: [{
+				id: "30C50B56FE29FFF3"
+				item: "ars_nouveau:warp_scroll"
+				type: "item"
+			}]
+			title: "Warp Scroll"
+			x: 20.0d
+			y: 1.5d
+		}
+		{
+			id: "02CC46373B9DDDA5"
+			rewards: [{
+				id: "5302BE52F7E574F5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "A Stable Warp Scroll can be reused. The ultimate convenience for a mage with several bases."
+			tasks: [{
+				id: "45D7F56822FF01EE"
+				item: "ars_nouveau:stable_warp_scroll"
+				type: "item"
+			}]
+			title: "Stable Warp Scroll"
+			x: 22.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2822466347E3D48D"]
+			id: "2B62A09041FCE3B2"
+			shape: "square"
+			subtitle: "Rings add passive bonuses. The Ring of Potential boosts your maximum mana."
+			tasks: [{
+				id: "3C3094D066C59EDE"
+				item: "ars_nouveau:ring_of_potential"
+				type: "item"
+			}]
+			title: "Ring of Potential"
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			id: "4AD2CED5094356EF"
+			shape: "square"
+			subtitle: "The Amulet of Mana Boost increases spell power. Wear it with a ring for a serious upgrade."
+			tasks: [{
+				id: "0F1F175D647E3E7F"
+				item: "ars_nouveau:amulet_of_mana_boost"
+				type: "item"
+			}]
+			title: "Amulet of Mana Boost"
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4AD2CED5094356EF"]
+			id: "020D8ED78CC4E76B"
+			shape: "square"
+			subtitle: "The Belt of Levitation lets you float. A soft landing is included."
+			tasks: [{
+				id: "382BD3B176CE47D2"
+				item: "ars_nouveau:belt_of_levitation"
+				type: "item"
+			}]
+			title: "Belt of Levitation"
+			x: 14.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["020D8ED78CC4E76B"]
+			id: "604678A8E95FFB79"
+			rewards: [{
+				count: 4
+				id: "154550B6849048E2"
+				item: "minecraft:glass_bottle"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Potion Flasks hold multiple doses of a potion. Refill them at a Potion Jar."
+			tasks: [{
+				id: "3A7E0C60456A416D"
+				item: {
+					Count: 1
+					id: "ars_nouveau:potion_flask"
+					tag: {
+						Damage: 8
+					}
+				}
+				type: "item"
+			}]
+			title: "Potion Flask"
+			x: 16.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["604678A8E95FFB79"]
+			id: "1C79D1253FD5EFD9"
+			shape: "square"
+			subtitle: "An Experience Gem stores XP. Fill it, then break it when you need the levels."
+			tasks: [{
+				id: "79E23FBE7AB862AF"
+				item: "ars_nouveau:experience_gem"
+				type: "item"
+			}]
+			title: "Experience Gem"
+			x: 18.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1C79D1253FD5EFD9"]
+			id: "7B6D7D296FE0E2C0"
+			rewards: [{
+				count: 2
+				id: "64E12DC33706D261"
+				item: "ars_nouveau:source_jar"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "The Arcane Core is the heart of an Ars Nouveau base. It anchors Source networks and rituals."
+			tasks: [{
+				id: "033AB8B7CD90D1CA"
+				item: "ars_nouveau:arcane_core"
+				type: "item"
+			}]
+			title: "Arcane Core"
+			x: 20.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2C6E73F8700CB46E"]
+			id: "6A7B4893462566F5"
+			shape: "square"
+			subtitle: "The Mycelial Sourcelink generates Source from nearby mushrooms and fungi."
+			tasks: [{
+				id: "2BE88B038C7ECFF6"
+				item: "ars_nouveau:mycelial_sourcelink"
+				type: "item"
+			}]
+			title: "Mycelial Sourcelink"
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			id: "41A058C71859BA92"
+			shape: "square"
+			subtitle: "The Vitalic Sourcelink feeds on nearby living creatures. It works best around animals."
+			tasks: [{
+				id: "4A827A301843F318"
+				item: "ars_nouveau:vitalic_sourcelink"
+				type: "item"
+			}]
+			title: "Vitalic Sourcelink"
+			x: 14.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["41A058C71859BA92"]
+			id: "31A9059B3AB0ABE9"
+			shape: "square"
+			subtitle: "The Volcanic Sourcelink generates Source from heat and lava. Build it near a lava pool."
+			tasks: [{
+				id: "1DAD56A7D3E713D9"
+				item: "ars_nouveau:volcanic_sourcelink"
+				type: "item"
+			}]
+			title: "Volcanic Sourcelink"
+			x: 16.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["31A9059B3AB0ABE9"]
+			id: "023AF2415906C29D"
+			rewards: [{
+				id: "0474D23391BD3B2C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "The Alchemical Sourcelink turns brewing into Source. The strongest passive generator in the mod."
+			tasks: [{
+				id: "44C7EF7394B20D94"
+				item: "ars_nouveau:alchemical_sourcelink"
+				type: "item"
+			}]
+			title: "Alchemical Sourcelink"
+			x: 18.0d
+			y: -3.0d
+		}
+		{
+			id: "6B9B7C40E45611D4"
+			rewards: [{
+				count: 2
+				id: "727370DCDC50C230"
+				item: "ars_nouveau:blank_parchment"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Projectile is the backbone of offensive spells. Combine it with Harm, Ignite or Freeze."
+			tasks: [{
+				id: "0341992BAA68EF9D"
+				item: "ars_nouveau:glyph_projectile"
+				type: "item"
+			}]
+			title: "Glyph: Projectile"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			id: "0BA67E4394B57880"
+			subtitle: "Break turns a spell into a mining tool. Pair it with Amplify for faster digging."
+			tasks: [{
+				id: "18C062E3A9DD9B10"
+				item: "ars_nouveau:glyph_break"
+				type: "item"
+			}]
+			title: "Glyph: Break"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			id: "3E3ACA1E81E7FD4C"
+			subtitle: "Harvest gathers mature crops in an area. A farmer's spell if there ever was one."
+			tasks: [{
+				id: "0A6CB67FBA9C4CC8"
+				item: "ars_nouveau:glyph_harvest"
+				type: "item"
+			}]
+			title: "Glyph: Harvest"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			id: "6C6A3A549A9D1B63"
+			subtitle: "Light creates a glowing block wherever it lands. Practical and pretty."
+			tasks: [{
+				id: "3C3A9206762F89AA"
+				item: "ars_nouveau:glyph_light"
+				type: "item"
+			}]
+			title: "Glyph: Light"
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6C6A3A549A9D1B63"]
+			id: "6809AB945D918D27"
+			rewards: [{
+				id: "250D937373AC74B8"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			shape: "diamond"
+			size: 1.2d
+			subtitle: "Smelt turns a spell into a portable furnace. Combine it with Break to mine and smelt in one cast."
+			tasks: [{
+				id: "5F4C5C86F7FC42DE"
+				item: "ars_nouveau:glyph_smelt"
+				type: "item"
+			}]
+			title: "Glyph: Smelt"
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			id: "7180436D27E967D1"
+			title: "A Library Assistant"
+			subtitle: "Prepare a Bookwyrm Charm for your storage lectern."
+			x: 12.0d
+			y: 4.5d
+			dependencies: ["3CF580004F5D6FE4"]
+			shape: "square"
+			tasks: [
+				{
+					id: "235101933F7E547C"
+					type: "item"
+					item: "ars_nouveau:bookwyrm_charm"
+				}
+			]
+			rewards: [
+				{
+					id: "46FBE2C018EDF826"
+					type: "item"
+					item: "minecraft:book"
+					count: 3
+				}
+				{
+					id: "686C09D114693751"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			dependencies: ["7180436D27E967D1"]
+			id: "0BF3DEE9DD58EF9A"
+			rewards: [{
+				count: 4
+				id: "444CF3D8187C392A"
+				item: "ars_nouveau:magebloom_fiber"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "A Summon Focus makes your summons stronger and longer lasting. Essential for a summoner build."
+			tasks: [{
+				id: "3F50C1680F53722A"
+				item: "ars_nouveau:summon_focus"
+				type: "item"
+			}]
+			title: "Summon Focus"
+			x: 14.0d
+			y: 4.5d
+		}
+		{
+			id: "5FE6065149F025EF"
+			shape: "square"
+			subtitle: "Harm adds direct damage to a projectile. The simplest and most reliable attack glyph."
+			tasks: [{
+				id: "79A2C1EFB417BAA0"
+				item: "ars_nouveau:glyph_harm"
+				type: "item"
+			}]
+			title: "Glyph: Harm"
+			x: 16.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5FE6065149F025EF"]
+			id: "02C01763CB53F622"
+			shape: "square"
+			subtitle: "Ignite sets the target on fire. Excellent against groups and anything that dislikes flames."
+			tasks: [{
+				id: "0574E79027AE136E"
+				item: "ars_nouveau:glyph_ignite"
+				type: "item"
+			}]
+			title: "Glyph: Ignite"
+			x: 18.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["02C01763CB53F622"]
+			id: "038BFA95198EE015"
+			shape: "square"
+			subtitle: "Freeze slows and damages. Combine it with Harm for a spell that controls the fight."
+			tasks: [{
+				id: "129C11AAF95E87E6"
+				item: "ars_nouveau:glyph_freeze"
+				type: "item"
+			}]
+			title: "Glyph: Freeze"
+			x: 20.0d
+			y: 4.5d
+		}
+		{
+			id: "1CC09FA44190DF9B"
+			rewards: [{
+				id: "1EA28476253520E0"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			shape: "diamond"
+			size: 1.2d
+			subtitle: "Heal restores health to you or your allies. A support spell that every mage should know."
+			tasks: [{
+				id: "047A507D974B5475"
+				item: "ars_nouveau:glyph_heal"
+				type: "item"
+			}]
+			title: "Glyph: Heal"
+			x: 22.0d
+			y: 4.5d
+		}
+	]
+	title: "Ars Nouveau"
+}

@@ -1,0 +1,808 @@
+{
+	filename: "bal_civic_works"
+	id: "6EDFB9C9178E7A64"
+	title: "Civic Works"
+	icon: "minecraft:bell"
+	group: "61801EAF7A062C1F"
+	order_index: 46
+	quest_links: []
+	quests: [
+		{
+			id: "66A6ADF5651257E9"
+			title: "Civic Works • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "636B3ED9FF57B0DE"
+					type: "item"
+					item: "minecraft:bell"
+				}
+				{
+					id: "6BF92967AD63934E"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "6072DE4C1CBB8E86"
+					type: "item"
+					item: "minecraft:leather"
+					count: 3
+				}
+			]
+			subtitle: "Survey the roads before upgrading a district. Workers need a clear route between homes and jobs."
+			description: ["Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "minecraft:bell"
+			size: 1.3d
+		}
+		{
+			id: "6561A6EE66968A14"
+			title: "&oDecanus"
+			x: 2.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6488F632C156E2C5"
+					type: "advancement"
+					advancement: "minecolonies:military/army_8"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65F0937604A22514"
+					type: "item"
+					item: "minecraft:oak_log"
+					count: 12
+				}
+			]
+			subtitle: "It's only 8 guards, but your army must start somewhere"
+			icon: "minecraft:stone_sword"
+			dependencies: ["66A6ADF5651257E9"]
+		}
+		{
+			id: "6E0AF417924D988E"
+			title: "Lieutenant"
+			x: 4.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "65446820D72DCDE9"
+					type: "advancement"
+					advancement: "minecolonies:military/army_30"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6827CCB7EA2D2C16"
+					type: "item"
+					item: "minecraft:brick"
+					count: 12
+				}
+			]
+			subtitle: "30 soldiers makes for a prestigious colony"
+			icon: "minecraft:iron_sword"
+			dependencies: ["6561A6EE66968A14"]
+		}
+		{
+			id: "68B3A1E08F059B60"
+			title: "Centurion"
+			x: 6.0d
+			y: -5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "659E047D765AB859"
+					type: "advancement"
+					advancement: "minecolonies:military/army_80"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "68AFEA1ED45077DB"
+					type: "item"
+					item: "minecraft:lantern"
+					count: 4
+				}
+				{
+					id: "69B44CB4AB069D0C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "An army of 80 is not a small obstacle"
+			icon: "minecraft:diamond_sword"
+			dependencies: ["6E0AF417924D988E"]
+		}
+		{
+			id: "6713130F31A81AA2"
+			title: "Higher Learning"
+			x: 8.0d
+			y: -5.25d
+			shape: "square"
+			tasks: [
+				{
+					id: "69AC9C66993E0C9A"
+					type: "advancement"
+					advancement: "minecolonies:production/build_library"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D011C7D68E6FEB3"
+					type: "item"
+					item: "minecraft:bread"
+					count: 6
+				}
+				{
+					id: "64F558FC69CC2C3B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "If you want more skilled labor, you'd best build a Library to educate your citizens!"
+			description: ["Check builder access to the upper floor and stock books before requesting the build."]
+			icon: "minecolonies:blockhutlibrary"
+			dependencies: ["66A6ADF5651257E9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "680D216F81AE5799"
+			title: "Enchanting Experience"
+			x: 10.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6AB1C2B5B17A2A7E"
+					type: "advancement"
+					advancement: "minecolonies:production/build_enchanter"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "64978A469B22DB8A"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 2
+				}
+			]
+			subtitle: "The Enchanter's Tower will consume ancient tomes and other workers' experience to produce enchanted books"
+			icon: "minecolonies:blockhutenchanter"
+			dependencies: ["6713130F31A81AA2"]
+		}
+		{
+			id: "61A40BB7381F76DE"
+			title: "Bullseye"
+			x: 12.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6C846E7E2875B7EC"
+					type: "advancement"
+					advancement: "minecolonies:military/build_archery"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6359C4C03C73C56A"
+					type: "item"
+					item: "minecraft:oak_log"
+					count: 12
+				}
+			]
+			subtitle: "Give your Knights some backup. Build an Archery to train Archers."
+			icon: "minecolonies:blockhutarchery"
+			dependencies: ["66A6ADF5651257E9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "69D8267E06474303"
+			title: "First Village"
+			x: 2.0d
+			y: -1.75d
+			shape: "square"
+			tasks: [
+				{
+					id: "682457E0BCEE4B66"
+					type: "advancement"
+					advancement: "morevillagers:first_village"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "664106E8127A3E87"
+					type: "item"
+					item: "minecraft:lantern"
+					count: 4
+				}
+				{
+					id: "6D9D4B59799E7975"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Find a village."
+			description: ["Ring the village bell and mark a safe road back to your colony."]
+			icon: "minecraft:map"
+			dependencies: ["66A6ADF5651257E9"]
+		}
+		{
+			id: "688B238470E9DB4C"
+			title: "Town Tourist"
+			x: 4.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6E51D939D979D207"
+					type: "advancement"
+					advancement: "morevillagers:all_villages"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6BEFF5433536F25F"
+					type: "item"
+					item: "minecraft:bread"
+					count: 6
+				}
+				{
+					id: "6A66DFABA2967DF9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Visit all 5 village types!"
+			icon: "minecraft:filled_map"
+			dependencies: ["69D8267E06474303"]
+		}
+		{
+			id: "6948B2E60247F8A6"
+			title: "Bad Deal"
+			x: 6.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6617BED2AA82D8AB"
+					type: "advancement"
+					advancement: "morevillagers:kill_villager"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6CFA7991D5FB7872"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 2
+				}
+			]
+			subtitle: "Kill a villager..."
+			icon: "minecraft:iron_sword"
+			dependencies: ["66A6ADF5651257E9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "650BBFC22BE131B4"
+			title: "Even Badder Deal"
+			x: 8.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "65B86328E93D1CD4"
+					type: "advancement"
+					advancement: "morevillagers:kill_babyvillager"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6184E86048B5535B"
+					type: "item"
+					item: "minecraft:oak_log"
+					count: 12
+				}
+			]
+			subtitle: "Kill a baby villager..."
+			icon: "minecraft:iron_axe"
+			dependencies: ["6948B2E60247F8A6"]
+		}
+		{
+			id: "6E20A44301AEED4C"
+			title: "Take Arms!"
+			x: 10.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6709130A0C4F8ADD"
+					type: "advancement"
+					advancement: "minecolonies:military/build_barracks"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "66178EDF49027A2F"
+					type: "item"
+					item: "minecraft:brick"
+					count: 12
+				}
+			]
+			subtitle: "You're going to need many more Guards. Build a Barracks to hire a lot more in a much smaller space!"
+			icon: "minecolonies:blockhutbarracks"
+			dependencies: ["66A6ADF5651257E9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6CD2692551876E99"
+			title: "Chivalry's Not Dead"
+			x: 12.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6425C2E81E76F7E9"
+					type: "advancement"
+					advancement: "minecolonies:military/build_combat_academy"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "64B739206ED56F21"
+					type: "item"
+					item: "minecraft:lantern"
+					count: 4
+				}
+			]
+			description: ["Battle is dangerous. Build a Combat Academy and assign a citizen to train there without the risk of losing their life!"]
+			icon: "minecolonies:blockhutcombatacademy"
+			dependencies: ["66A6ADF5651257E9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "61D33448DC5A2E46"
+			title: "Let's Get To Work"
+			x: 2.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6864F2C22CD3878D"
+					type: "advancement"
+					advancement: "morevillagers:first_workstation_get"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "614129D914E04B9A"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 2
+				}
+			]
+			subtitle: "Find or craft a villager workstation."
+			icon: "minecraft:stonecutter"
+			dependencies: ["66A6ADF5651257E9"]
+		}
+		{
+			id: "663F6AD31240A402"
+			title: "Check Out the Guide"
+			x: 4.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6F147BCADE260093"
+					type: "advancement"
+					advancement: "minecolonies:minecolonies/check_out_guide"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D3A41EAB47818F6"
+					type: "item"
+					item: "minecraft:oak_log"
+					count: 12
+				}
+			]
+			subtitle: "Right-click the Builder's Hut to see how things work"
+			icon: "minecolonies:blockhutbuilder"
+			dependencies: ["66A6ADF5651257E9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "60935BE0A848A29F"
+			title: "Another Mouth to Feed"
+			x: 6.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6D429BE9DBA421DD"
+					type: "advancement"
+					advancement: "minecolonies:minecolonies/citizen_eat_food_first"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "629F2E8B39380423"
+					type: "item"
+					item: "minecraft:brick"
+					count: 12
+				}
+			]
+			description: ["Citizens need to eat to be able to work. Put some food in your citizens' inventories so they can eat it when they need to!"]
+			icon: "minecraft:cooked_beef"
+			dependencies: ["66A6ADF5651257E9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6D9BB03F56598824"
+			title: "A Legend in the Baking"
+			x: 8.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6081754FDE689827"
+					type: "advancement"
+					advancement: "minecolonies:production/build_baker"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6177902480A08521"
+					type: "item"
+					item: "minecraft:lantern"
+					count: 4
+				}
+			]
+			subtitle: "Your citizens need some grains in their diet. Build a Bakery so the Baker can craft baked goods for them!"
+			icon: "minecolonies:blockhutbaker"
+			dependencies: ["66A6ADF5651257E9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6E7A70E96F195716"
+			title: "Fertile Lands"
+			x: 10.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6517D685233BF797"
+					type: "advancement"
+					advancement: "minecolonies:production/build_composter"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6F755BB91BC9D383"
+					type: "item"
+					item: "minecraft:bread"
+					count: 6
+				}
+			]
+			description: ["A Composter will take your leftover saplings, leaves, and like items and expose them to the elements to make fertilizer."]
+			icon: "minecolonies:blockhutcomposter"
+			dependencies: ["66A6ADF5651257E9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "63FE2CF7AE6C16E4"
+			title: "Green Thumbs"
+			x: 12.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "663B3F0587AD0CBF"
+					type: "advancement"
+					advancement: "minecolonies:production/max_fields"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "638162CAAD9CDDA7"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 2
+				}
+			]
+			subtitle: "Assign the maximum number of fields to a single Farmer"
+			icon: "minecolonies:blockhutfield"
+			dependencies: ["66A6ADF5651257E9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6E127694042AE51D"
+			title: "Frequent Customer"
+			x: 2.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "65D188EAFB69CF99"
+					type: "advancement"
+					advancement: "morevillagers:all_professions_traded"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6BFD18D1DF60BA6A"
+					type: "item"
+					item: "minecraft:brick"
+					count: 12
+				}
+				{
+					id: "6639DB624C4EA776"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Trade with every villager profession"
+			icon: "minecraft:experience_bottle"
+			dependencies: ["66A6ADF5651257E9"]
+		}
+		{
+			id: "6D5C6BACC712DBB0"
+			title: "Sponsored Voyage"
+			x: 4.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6C9D782F373CB9D8"
+					type: "advancement"
+					advancement: "morevillagers:buy_map"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6238D4E83A5BB30C"
+					type: "item"
+					item: "minecraft:lantern"
+					count: 4
+				}
+			]
+			subtitle: "Buy an Explorer Map from a villager."
+			icon: "minecraft:compass"
+			dependencies: ["66A6ADF5651257E9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6E0BD91FC031C5A4"
+			title: "Emeralds to the Moon!"
+			x: 6.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6EFBDF5CF631778A"
+					type: "advancement"
+					advancement: "morevillagers:end_trade"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6415B490FEA1C724"
+					type: "item"
+					item: "minecraft:bread"
+					count: 6
+				}
+			]
+			subtitle: "Trade with the Enderologist in the End dimension."
+			icon: "minecraft:end_stone"
+			dependencies: ["66A6ADF5651257E9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "61D0661C425AD4FE"
+			title: "Ace Trainer"
+			x: 8.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "698A414C82065E17"
+					type: "advancement"
+					advancement: "morevillagers:master_trade"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A25D9625441DE9E"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 2
+				}
+			]
+			subtitle: "Level up a villager to Master and make a grand purchase."
+			icon: "minecraft:diamond"
+			dependencies: ["66A6ADF5651257E9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "64CD5CD670A6BA70"
+			title: "I can see my house from here!"
+			x: 10.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "61698E32BA7BFA28"
+					type: "advancement"
+					advancement: "minecolonies:minecolonies/build_mysticalsite_5"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "631B3E6808F7ECFD"
+					type: "item"
+					item: "minecraft:oak_log"
+					count: 12
+				}
+				{
+					id: "64062783253DE815"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Upgrade your Mystical Site to level 5. Become the envy of the whole world!"
+			icon: "minecolonies:blockhutmysticalsite"
+			dependencies: ["66A6ADF5651257E9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "672AFD0F9EE74820"
+			title: "Town"
+			x: 12.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "633E1181A9E27258"
+					type: "advancement"
+					advancement: "minecolonies:minecolonies/colony_population_75"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65EA4041A94C3393"
+					type: "item"
+					item: "minecraft:brick"
+					count: 12
+				}
+				{
+					id: "6596EC708807C1F8"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "You settled. You survived. You thrived."
+			icon: "minecraft:emerald"
+			dependencies: ["66A6ADF5651257E9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6B18C47844FAB2DA"
+			title: "Night Watch"
+			x: 8.0d
+			y: -6.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6ECF1C0BDD2B234D"
+					type: "item"
+					item: "minecraft:lantern"
+					count: 16
+				}
+				{
+					id: "604C7C8883653035"
+					type: "item"
+					item: "minecraft:bell"
+				}
+				{
+					id: "6D45BADBD3024DA8"
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 12
+				}
+			]
+			rewards: [
+				{
+					id: "6DCE32A44C9D1144"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+				{
+					id: "6D93666ACDE3BD30"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 3
+				}
+			]
+			subtitle: "Clear a night patrol and bring lighting for the roads. Keep a bell near the central shelter."
+			description: ["Milestone: Higher Learning. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:bell"
+			dependencies: ["6713130F31A81AA2"]
+		}
+		{
+			id: "60AA8DBDE177F8A9"
+			title: "The Public Library"
+			x: 2.0d
+			y: -0.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6A625ADA389DDD30"
+					type: "item"
+					item: "minecraft:lectern"
+					count: 6
+				}
+				{
+					id: "6BBE2DA8EB22DC03"
+					type: "item"
+					item: "minecraft:bookshelf"
+					count: 24
+				}
+				{
+					id: "6D640ABC10B4CCD4"
+					type: "item"
+					item: "minecraft:writable_book"
+					count: 3
+				}
+			]
+			rewards: [
+				{
+					id: "6E5A05533E8B50B4"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 3
+				}
+				{
+					id: "6567AB37C2133249"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Outfit a reading hall with six desks. Leave three blank journals for colony records."
+			description: ["Milestone: First Village. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:bell"
+			dependencies: ["69D8267E06474303"]
+		}
+	]
+}

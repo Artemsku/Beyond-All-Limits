@@ -1,0 +1,24 @@
+{
+	chapter_groups: [
+		{
+			id: "61FFF69D318A78C6"
+			title: "Industry and Infrastructure"
+		}
+		{
+			id: "6D5C82B7CE72CAFA"
+			title: "Wildlife and Expeditions"
+		}
+		{
+			id: "6616EB3BF5141AC7"
+			title: "Arcana and Relics"
+		}
+		{
+			id: "61801EAF7A062C1F"
+			title: "Food and Settlements"
+		}
+		{
+			id: "66D85CEF84069812"
+			title: "Engineering Trials"
+		}
+	]
+}

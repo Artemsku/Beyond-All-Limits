@@ -1,0 +1,778 @@
+{
+	filename: "bal_mission_control"
+	id: "666EBB971481A3A9"
+	title: "Mission Control"
+	icon: "ad_astra:steel_plate"
+	group: "66D85CEF84069812"
+	order_index: 48
+	quest_links: []
+	quests: [
+		{
+			id: "66A660AE50C58FE3"
+			title: "Mission Control • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6570131BE3244F8E"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 8
+				}
+				{
+					id: "658AFBD2E0737D84"
+					type: "item"
+					item: "minecraft:compass"
+				}
+			]
+			rewards: [
+				{
+					id: "63D4DB057B4FB296"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 4
+				}
+			]
+			subtitle: "Do a dry run on the launch pad. Keep fuel, oxygen and the return vehicle in separate marked containers."
+			description: ["Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "ad_astra:steel_plate"
+			size: 1.3d
+		}
+		{
+			id: "69D20BBE4DC318FC"
+			title: "Ad Astra"
+			x: 2.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6E8F8EF5929783D9"
+					type: "advancement"
+					advancement: "ad_astra:ad_astra"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C1EF4EF8C505177"
+					type: "item"
+					item: "minecraft:coal"
+					count: 12
+				}
+			]
+			subtitle: "Welcome to Ad Astra!"
+			icon: "ad_astra:earth_globe"
+			dependencies: ["66A660AE50C58FE3"]
+		}
+		{
+			id: "6A385757AF30F4B3"
+			title: "Under Pressure"
+			x: 4.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6C795022B91BFA45"
+					type: "advancement"
+					advancement: "ad_astra:under_pressure"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "642EB903B14167F9"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 6
+				}
+			]
+			subtitle: "Construct a Compressor, making it possible to press ingots into plates"
+			icon: "ad_astra:compressor"
+			dependencies: ["66A660AE50C58FE3"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "67A14C2215C58519"
+			title: "Ocean Cleanup"
+			x: 6.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "62A2884CB98E1B14"
+					type: "advancement"
+					advancement: "ad_astra:ocean_cleanup"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "68EC02E47C816E97"
+					type: "item"
+					item: "minecraft:glass"
+					count: 10
+				}
+			]
+			subtitle: "Fill a bucket with oil from the ocean"
+			icon: "ad_astra:oil_bucket"
+			dependencies: ["66A660AE50C58FE3"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6173E1D3FDB433F5"
+			title: "Astronaut"
+			x: 8.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "69DF52ED8A096DD2"
+					type: "advancement"
+					advancement: "ad_astra:astronaut"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "63E079266CF806AB"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			subtitle: "Create a space suit"
+			icon: "ad_astra:space_helmet"
+			dependencies: ["67A14C2215C58519"]
+		}
+		{
+			id: "6FF30CE3093A57EB"
+			title: "DJ"
+			x: 10.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "633E23037C2B8BD5"
+					type: "advancement"
+					advancement: "ad_astra:dj"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A40DB62DDD8A014"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 8
+				}
+			]
+			subtitle: "Craft a radio"
+			icon: "ad_astra:radio"
+			dependencies: ["6173E1D3FDB433F5"]
+		}
+		{
+			id: "63397361BD402F7D"
+			title: "Green Energy"
+			x: 12.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "649053CCE4855501"
+					type: "advancement"
+					advancement: "ad_astra:solar_panel"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6F5CF2E3DDD6E433"
+					type: "item"
+					item: "minecraft:coal"
+					count: 12
+				}
+			]
+			subtitle: "Construct a Solar Panel, allowing you to generate energy from the sun"
+			icon: "ad_astra:solar_panel"
+			dependencies: ["66A660AE50C58FE3"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6B59AF9023D43A0F"
+			title: "Cosmic Preparations"
+			x: 2.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "61AEA3298D1722B5"
+					type: "advancement"
+					advancement: "agape_space:start"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A96F580108FBB8B"
+					type: "item"
+					item: "minecraft:glass"
+					count: 10
+				}
+			]
+			subtitle: "Firework rockets have inspired you to travel to the moon."
+			icon: "minecraft:firework_rocket"
+			dependencies: ["66A660AE50C58FE3"]
+		}
+		{
+			id: "6B749E80AAC54DD3"
+			title: "Helpful Colonist"
+			x: 4.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "62634EF927265B7C"
+					type: "advancement"
+					advancement: "agape_space:machinist"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A0DBA076FAB88BF"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			subtitle: "Craft a Machinist Station to train a machinist villager."
+			icon: "agape_space:machinist_station"
+			dependencies: ["6B59AF9023D43A0F"]
+		}
+		{
+			id: "63612AE73D34AB85"
+			title: "Arrival!"
+			x: 6.0d
+			y: -1.75d
+			shape: "square"
+			tasks: [
+				{
+					id: "630BAA161C258220"
+					type: "advancement"
+					advancement: "agape_space:moon_landing"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6AA6E863CE85B304"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 8
+				}
+				{
+					id: "62AC169AA915A650"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Travel to the moon, hopefully in one piece."
+			description: ["Check which space program issued the mission. Bring its own suit and reserve fuel for departure."]
+			icon: "agape_space:enviro_helmet"
+			dependencies: ["6B59AF9023D43A0F"]
+		}
+		{
+			id: "623220243A60A012"
+			title: "Extra Power"
+			x: 8.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "60B0BA257A97998B"
+					type: "advancement"
+					advancement: "agape_space:booster"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D1C78EB4ECC0D43"
+					type: "item"
+					item: "minecraft:coal"
+					count: 12
+				}
+			]
+			subtitle: "Acquire a rocket booster from the Rocket Scientist station."
+			icon: "agape_space:part_booster"
+			dependencies: ["63612AE73D34AB85"]
+		}
+		{
+			id: "668725C2486A4CCF"
+			title: "Next Destination"
+			x: 10.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "661637016E6D428C"
+					type: "advancement"
+					advancement: "agape_space:mars_plot"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69307D9904D90327"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 6
+				}
+			]
+			subtitle: "Acquire trajectory plot to reach Mars at the Plotting Station."
+			icon: "agape_space:launch_solution_mars"
+			dependencies: ["63612AE73D34AB85"]
+		}
+		{
+			id: "623F6DAC0B28347B"
+			title: "Long Shot"
+			x: 12.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "68549A1DD0135426"
+					type: "advancement"
+					advancement: "agape_space:mars_landing"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E554DF2827FCD4F"
+					type: "item"
+					item: "minecraft:glass"
+					count: 10
+				}
+				{
+					id: "6C77BFADC7A98458"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Launch to the Red Planet."
+			icon: "agape_space:red_soil"
+			dependencies: ["668725C2486A4CCF"]
+		}
+		{
+			id: "67E2F1940D06DCF7"
+			title: "Further Research"
+			x: 2.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "693A32AE08333E64"
+					type: "advancement"
+					advancement: "agape_space:researcher"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A074D942742DCCF"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 8
+				}
+			]
+			subtitle: "Find or craft a Research Station from resources in Mars structures."
+			icon: "agape_space:deco_table"
+			dependencies: ["66A660AE50C58FE3"]
+		}
+		{
+			id: "6D63C0D91BA0DEE6"
+			title: "Rare Elements"
+			x: 4.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "60F5D086CC039544"
+					type: "advancement"
+					advancement: "agape_space:rare_element"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "63A3D703A95810CC"
+					type: "item"
+					item: "minecraft:coal"
+					count: 12
+				}
+			]
+			subtitle: "Find a rare element on the moon."
+			icon: "agape_space:shard_power"
+			dependencies: ["66A660AE50C58FE3"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6A0382DAC4197135"
+			title: "Rocket Science"
+			x: 6.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6E10E4022894C86F"
+					type: "advancement"
+					advancement: "agape_space:rocket_scientist"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6110F7167FCD5ACC"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 6
+				}
+			]
+			subtitle: "Craft a Plotting Station for use by a Rocket Scientist villager."
+			icon: "agape_space:plotter_station"
+			dependencies: ["66A660AE50C58FE3"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "67F2B8DD03EE9D45"
+			title: "Outsourcing"
+			x: 8.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "676AD52631D350F7"
+					type: "advancement"
+					advancement: "agape_space:navigator"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6F44A40DBE99D61F"
+					type: "item"
+					item: "minecraft:glass"
+					count: 10
+				}
+			]
+			subtitle: "Let the Rocket Scientist build a part for you with an amethyst shard and compass in his station."
+			icon: "agape_space:navigator_crude"
+			dependencies: ["6A0382DAC4197135"]
+		}
+		{
+			id: "6557E84128D431F1"
+			title: "Ship in a Box"
+			x: 10.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6054C5ACAECAB871"
+					type: "advancement"
+					advancement: "agape_space:ship_in_a_box"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "63C8F4CAAFDC673D"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			subtitle: "Craft a rocket ship box and right click to deploy it."
+			icon: "agape_space:rocket_ship_box"
+			dependencies: ["6A0382DAC4197135"]
+		}
+		{
+			id: "63C4772CADA20F5D"
+			title: "Harsh Environments"
+			x: 12.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6E552706CBCD01D8"
+					type: "advancement"
+					advancement: "agape_space:suit"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6351FEFADD52A10B"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 8
+				}
+			]
+			subtitle: "Properly equip before going to space."
+			icon: "agape_space:enviro_helmet"
+			dependencies: ["66A660AE50C58FE3"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6A0A977ED6C38F02"
+			title: "Make Newton Proud"
+			x: 2.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6AE41F2F376141D5"
+					type: "advancement"
+					advancement: "ad_astra:gravity_normalizer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "629F93B6AC4F6890"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 6
+				}
+			]
+			subtitle: "Construct a Gravity Normalizer, allowing you to control gravity in the local area"
+			icon: "ad_astra:gravity_normalizer"
+			dependencies: ["66A660AE50C58FE3"]
+		}
+		{
+			id: "6EC02640097AA0F8"
+			title: "Ice Ice Baby"
+			x: 4.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6BE15E1B82AAF116"
+					type: "advancement"
+					advancement: "ad_astra:cryo_freezer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6186E72CF2E86AEF"
+					type: "item"
+					item: "minecraft:glass"
+					count: 10
+				}
+			]
+			subtitle: "Construct a Cryo Freezer, allowing you to create cryo fuel"
+			icon: "ad_astra:cryo_freezer"
+			dependencies: ["66A660AE50C58FE3"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6ED5A936B1DD0C95"
+			title: "Electric Boogaloo"
+			x: 6.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6BE8CDDEF19B44D0"
+					type: "advancement"
+					advancement: "ad_astra:energizer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6841613CFD29123B"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			subtitle: "Construct an Energizer, a block capable of storing a large amount of energy"
+			icon: "ad_astra:energizer"
+			dependencies: ["66A660AE50C58FE3"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6D1FBBC7877CD678"
+			title: "Rocket Man"
+			x: 8.0d
+			y: 5.25d
+			shape: "square"
+			tasks: [
+				{
+					id: "61E47420B6E66FD7"
+					type: "advancement"
+					advancement: "ad_astra:rocket_man"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "663AC219B9BC1B77"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 8
+				}
+				{
+					id: "6BDEA2E08BEA69E3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Craft a jet suit, allowing you to propel yourself forward with extreme force"
+			description: ["Reserve a complete set of parts before assembling the suit. Test takeoff close to the ground."]
+			icon: "ad_astra:jet_suit_helmet"
+			dependencies: ["66A660AE50C58FE3"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "663A623CA515E519"
+			title: "Oxygen supply"
+			x: 10.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6E6353C580DAA558"
+					type: "advancement"
+					advancement: "agape_space:life_support"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6AE80F3AC2199B5A"
+					type: "item"
+					item: "minecraft:coal"
+					count: 12
+				}
+			]
+			subtitle: "Craft a life support block to fill your helmet or spare tanks with oxygen."
+			icon: "agape_space:life_support"
+			dependencies: ["66A660AE50C58FE3"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6CC55A52A68E1356"
+			title: "Oxide Powder"
+			x: 12.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "679995113111C8CD"
+					type: "advancement"
+					advancement: "agape_space:oxide"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D5FDEF3BE7CB107"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 6
+				}
+			]
+			subtitle: "Make oxide powder by smelting dirt or extraterrestrial soil."
+			icon: "agape_space:life_support_o2"
+			dependencies: ["663A623CA515E519"]
+		}
+		{
+			id: "6306F23097D4B02E"
+			title: "Solar Outpost"
+			x: 6.0d
+			y: -3.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6D63AFF0C67CA25E"
+					type: "item"
+					item: "ad_astra:solar_panel"
+					count: 2
+				}
+				{
+					id: "604C7A68608F3DAD"
+					type: "item"
+					item: "ad_astra:steel_plate"
+					count: 12
+				}
+			]
+			rewards: [
+				{
+					id: "66731F08117AFE54"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 2
+				}
+				{
+					id: "66120D36489A5DA9"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 8
+				}
+			]
+			subtitle: "Prepare two panels and spare steel for an outpost. Choose an unobstructed roof."
+			description: ["Milestone: Arrival!. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "ad_astra:steel_plate"
+			dependencies: ["63612AE73D34AB85"]
+		}
+		{
+			id: "621BDEFD2BDAA0B7"
+			title: "Samples from Mars"
+			x: 8.0d
+			y: 6.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "60661D0D35F66A82"
+					type: "advancement"
+					advancement: "ad_astra:mars"
+					criterion: ""
+				}
+				{
+					id: "62373F0B2E2F9A3D"
+					type: "item"
+					item: "ad_astra:ostrum_ingot"
+					count: 12
+				}
+				{
+					id: "6218BA1C11043722"
+					type: "item"
+					item: "ad_astra:desh_ingot"
+					count: 12
+				}
+			]
+			rewards: [
+				{
+					id: "60F727FD89F833C3"
+					type: "item"
+					item: "minecraft:emerald_block"
+				}
+				{
+					id: "6BA6BD7283A2D2A0"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			subtitle: "Return a matched sample from the first two destinations. The Mars landing must be recorded."
+			description: ["Milestone: Rocket Man. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "ad_astra:steel_plate"
+			dependencies: ["6D1FBBC7877CD678"]
+		}
+	]
+}

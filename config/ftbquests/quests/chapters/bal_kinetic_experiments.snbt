@@ -1,0 +1,822 @@
+{
+	filename: "bal_kinetic_experiments"
+	id: "667C4B90833F66DE"
+	title: "Kinetic Experiments"
+	icon: "create:cogwheel"
+	group: "66D85CEF84069812"
+	order_index: 42
+	quest_links: []
+	quests: [
+		{
+			id: "6FF2CFB33FB41DA8"
+			title: "Kinetic Experiments • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6A2E942CC151A8AE"
+					type: "item"
+					item: "create:andesite_alloy"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "6AAD1FB6B542E789"
+					type: "item"
+					item: "minecraft:lantern"
+					count: 2
+				}
+			]
+			subtitle: "Run these experiments on a workshop floor with a clutch at the entrance. Leave space around moving parts."
+			description: ["Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "create:cogwheel"
+			size: 1.3d
+		}
+		{
+			id: "6AEF99DC09B61578"
+			title: "The Andesite Age"
+			x: 2.0d
+			y: -7.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6C5D0C9412313704"
+					type: "advancement"
+					advancement: "create:andesite_casing"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6BA6CC2EB297BA39"
+					type: "item"
+					item: "create:shaft"
+					count: 6
+				}
+			]
+			subtitle: "Apply Andesite Alloy to stripped wood, creating a basic casing for your machines"
+			icon: "create:andesite_casing"
+			dependencies: ["6FF2CFB33FB41DA8"]
+		}
+		{
+			id: "67F55A988C50015A"
+			title: "Wind Maker"
+			x: 4.0d
+			y: -7.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "65F92DC91C5C9165"
+					type: "advancement"
+					advancement: "create:encased_fan"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "63B4127E9D5E3620"
+					type: "item"
+					item: "minecraft:andesite"
+					count: 16
+				}
+			]
+			subtitle: "Place and power an Encased Fan"
+			icon: "create:encased_fan"
+			dependencies: ["6FF2CFB33FB41DA8"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6A6B744E49112854"
+			title: "Processing by Particle"
+			x: 6.0d
+			y: -7.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6EC7B6F1F82EA336"
+					type: "advancement"
+					advancement: "create:fan_processing"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6036F80B23753D86"
+					type: "item"
+					item: "minecraft:slime_ball"
+					count: 3
+				}
+			]
+			subtitle: "Use an Encased Fan to process materials"
+			icon: "create:propeller"
+			dependencies: ["67F55A988C50015A"]
+		}
+		{
+			id: "636F86033471984D"
+			title: "Workshop's Most Feared"
+			x: 8.0d
+			y: -7.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "68566892056F30C0"
+					type: "advancement"
+					advancement: "create:saw_processing"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69B47EF1EF4FAC0E"
+					type: "item"
+					item: "minecraft:kelp"
+					count: 10
+				}
+				{
+					id: "688E24A79155CDE6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Use an upright Mechanical Saw to process materials"
+			description: ["Keep the blade upright and try one log. An empty output chest makes the result easy to spot."]
+			icon: "create:mechanical_saw"
+			dependencies: ["6A6B744E49112854"]
+		}
+		{
+			id: "6DC240011687C83A"
+			title: "Compactification"
+			x: 10.0d
+			y: -7.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6BB8A7E4333AE74F"
+					type: "advancement"
+					advancement: "create:compacting"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65761099D1CC56F0"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 6
+				}
+			]
+			subtitle: "Use a Mechanical Press and a Basin to create fewer items from more"
+			icon: "minecraft:iron_block"
+			dependencies: ["636F86033471984D"]
+		}
+		{
+			id: "60F20D46AE38D029"
+			title: "Kelp Drive"
+			x: 12.0d
+			y: -7.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "68C011938C523E01"
+					type: "advancement"
+					advancement: "create:belt"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "668071F74E79444B"
+					type: "item"
+					item: "create:shaft"
+					count: 6
+				}
+			]
+			subtitle: "Connect two Shafts with a Mechanical Belt"
+			icon: "create:belt_connector"
+			dependencies: ["6DC240011687C83A"]
+		}
+		{
+			id: "69C3B5D3C0B7BA95"
+			title: "Airport Aesthetic"
+			x: 2.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "631AFDBB8A0EC53D"
+					type: "advancement"
+					advancement: "create:funnel"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "659885BC5ADBDD0B"
+					type: "item"
+					item: "minecraft:slime_ball"
+					count: 3
+				}
+			]
+			subtitle: "Extract or insert items into a container using a Funnel"
+			icon: "create:andesite_funnel"
+			dependencies: ["6FF2CFB33FB41DA8"]
+		}
+		{
+			id: "6B37A64C514FC328"
+			title: "Vertical Logistics"
+			x: 4.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "607A30C42A5DB3EA"
+					type: "advancement"
+					advancement: "create:chute"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65BBAF2813C24294"
+					type: "item"
+					item: "minecraft:kelp"
+					count: 10
+				}
+			]
+			subtitle: "Transport some items by Chute"
+			icon: "create:chute"
+			dependencies: ["69C3B5D3C0B7BA95"]
+		}
+		{
+			id: "62EC5774F1F89898"
+			title: "Mixing It Up"
+			x: 6.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "69CD9F161EC54889"
+					type: "advancement"
+					advancement: "create:mechanical_mixer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A565E120A143F88"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 6
+				}
+			]
+			subtitle: "Combine ingredients in a Mechanical Mixer"
+			icon: "create:mechanical_mixer"
+			dependencies: ["6B37A64C514FC328"]
+		}
+		{
+			id: "6DF4CD32A964373E"
+			title: "Part and Parcel"
+			x: 8.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6A21C2F08DAFB845"
+					type: "advancement"
+					advancement: "create:cardboard"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D6ED189668FE994"
+					type: "item"
+					item: "create:shaft"
+					count: 6
+				}
+			]
+			subtitle: "Produce or obtain your first Cardboard"
+			icon: "create:cardboard"
+			dependencies: ["62EC5774F1F89898"]
+		}
+		{
+			id: "604A2D1A38A557CA"
+			title: "Workout Session"
+			x: 10.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "628203AE5F0F0D8F"
+					type: "advancement"
+					advancement: "create:hand_crank_000"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6DF7CF8FBF166A15"
+					type: "item"
+					item: "minecraft:andesite"
+					count: 16
+				}
+				{
+					id: "647FE6D8076D6A6B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Use a Hand Crank until fully exhausted"
+			icon: "create:hand_crank"
+			dependencies: ["62EC5774F1F89898"]
+		}
+		{
+			id: "60F4F8997F222B7A"
+			title: "Magma Wheel"
+			x: 12.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6C1F2066C4989C47"
+					type: "advancement"
+					advancement: "create:lava_wheel_00000"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "62E9D383FF5C69EE"
+					type: "item"
+					item: "minecraft:slime_ball"
+					count: 3
+				}
+				{
+					id: "6E5FFED82E453446"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "This shouldn't have worked"
+			icon: "create:water_wheel"
+			dependencies: ["62EC5774F1F89898"]
+		}
+		{
+			id: "6F56EDA5A4209440"
+			title: "Harnessed Hydraulics"
+			x: 2.0d
+			y: 0.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6B82D2386886467E"
+					type: "advancement"
+					advancement: "create:water_wheel"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "632456064FA55B31"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 6
+				}
+			]
+			subtitle: "Place a Water Wheel and use it to generate torque"
+			icon: "create:water_wheel"
+			dependencies: ["6FF2CFB33FB41DA8"]
+		}
+		{
+			id: "67A338ED385DB147"
+			title: "A mild Breeze"
+			x: 4.0d
+			y: 0.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "69DC84137A4873CA"
+					type: "advancement"
+					advancement: "create:windmill"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6F84573E41A6AF00"
+					type: "item"
+					item: "create:shaft"
+					count: 6
+				}
+			]
+			subtitle: "Assemble a windmill and use it to generate torque"
+			icon: "create:sail_frame"
+			dependencies: ["6F56EDA5A4209440"]
+		}
+		{
+			id: "6A7517AEF8A51D9D"
+			title: "Shifting Gears"
+			x: 6.0d
+			y: 0.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "65CC924302F1309B"
+					type: "advancement"
+					advancement: "create:shifting_gears"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "63EB3D9E8EDD1E4B"
+					type: "item"
+					item: "minecraft:andesite"
+					count: 16
+				}
+			]
+			subtitle: "Connect a Large Cogwheel to a Small Cogwheel, allowing you to change the speed of your Contraption"
+			icon: "create:cogwheel"
+			dependencies: ["67A338ED385DB147"]
+		}
+		{
+			id: "620A8C7A00195F9C"
+			title: "Embrace the Grind"
+			x: 8.0d
+			y: 0.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6C678618952182BF"
+					type: "advancement"
+					advancement: "create:millstone"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E71C934E645128B"
+					type: "item"
+					item: "minecraft:slime_ball"
+					count: 3
+				}
+			]
+			subtitle: "Use a Millstone to pulverise materials"
+			icon: "create:millstone"
+			dependencies: ["6A7517AEF8A51D9D"]
+		}
+		{
+			id: "6E8FE99DC6257612"
+			title: "Area of Connect"
+			x: 10.0d
+			y: 0.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6858E85FB7AED534"
+					type: "advancement"
+					advancement: "create:super_glue"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65106315FDEA444F"
+					type: "item"
+					item: "minecraft:kelp"
+					count: 10
+				}
+			]
+			subtitle: "Super Glue some blocks into a group"
+			icon: "create:super_glue"
+			dependencies: ["620A8C7A00195F9C"]
+		}
+		{
+			id: "6F7AD06AD2AEB4E3"
+			title: "Drive-by Exchange"
+			x: 12.0d
+			y: 0.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6714A2A24F4FD3BF"
+					type: "advancement"
+					advancement: "create:portable_storage_interface"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C1C79B4366749A6"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 6
+				}
+			]
+			subtitle: "Use a Portable Storage Interface to take or insert items into a Contraption"
+			icon: "create:portable_storage_interface"
+			dependencies: ["6FF2CFB33FB41DA8"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6A2A36325137CF88"
+			title: "A strong Breeze"
+			x: 2.0d
+			y: 3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "624574CD0DC3B60C"
+					type: "advancement"
+					advancement: "create:windmill_maxed"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "66F4B590052C5D17"
+					type: "item"
+					item: "minecraft:andesite"
+					count: 16
+				}
+				{
+					id: "6C288C2F02F60140"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Assemble a windmill of maximum strength"
+			icon: "create:white_sail"
+			dependencies: ["6FF2CFB33FB41DA8"]
+		}
+		{
+			id: "63A7761E6BC898EB"
+			title: "Rope to Nowhere"
+			x: 4.0d
+			y: 3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "624F0575E1F8C565"
+					type: "advancement"
+					advancement: "create:pulley_maxed"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6FF33EE294964408"
+					type: "item"
+					item: "minecraft:slime_ball"
+					count: 3
+				}
+				{
+					id: "68EBCDDACC50172C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Extend a Rope Pulley over 200 blocks deep"
+			icon: "create:rope_pulley"
+			dependencies: ["6FF2CFB33FB41DA8"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "63A49661DAA233B4"
+			title: "Strong Arms"
+			x: 6.0d
+			y: 3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6C90C34D373A1BD8"
+					type: "advancement"
+					advancement: "create:cart_pickup"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6F08428DF1D0DD2E"
+					type: "item"
+					item: "minecraft:kelp"
+					count: 10
+				}
+				{
+					id: "637CF0042A7D2969"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Pick up a Minecart Contraption with at least 200 attached blocks"
+			icon: "create:chest_minecart_contraption"
+			dependencies: ["63A7761E6BC898EB"]
+		}
+		{
+			id: "6FE54DC2602B1E31"
+			title: "Blacksmith Artillery"
+			x: 8.0d
+			y: 3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "67BF686907CED679"
+					type: "advancement"
+					advancement: "create:anvil_plough"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6ECAB1D57B6B6B72"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 6
+				}
+				{
+					id: "656F718D69E8ABBB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Launch an Anvil with Mechanical Ploughs"
+			icon: "minecraft:chipped_anvil"
+			dependencies: ["63A49661DAA233B4"]
+		}
+		{
+			id: "66D8F5672057CF93"
+			title: "Kitted Out"
+			x: 10.0d
+			y: 3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "657F7E10F41EC519"
+					type: "advancement"
+					advancement: "create:wrench_goggles"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E1B08A0A54047FC"
+					type: "item"
+					item: "create:shaft"
+					count: 6
+				}
+			]
+			subtitle: "Equip Engineer's Goggles and a Wrench"
+			icon: "create:wrench"
+			dependencies: ["6FF2CFB33FB41DA8"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "65415C2D41CEC1CB"
+			title: "Is it Time?"
+			x: 12.0d
+			y: 3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6051EC3AFF5D1AF4"
+					type: "advancement"
+					advancement: "create:cuckoo_clock"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6AEC023348462A5C"
+					type: "item"
+					item: "minecraft:andesite"
+					count: 16
+				}
+			]
+			subtitle: "Witness your Cuckoo Clock announce bedtime"
+			icon: "create:cuckoo_clock"
+			dependencies: ["6FF2CFB33FB41DA8"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "678ED49B41915F76"
+			title: "Puddle Collector"
+			x: 2.0d
+			y: 7.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "6E8112AAB80716EE"
+					type: "advancement"
+					advancement: "create:water_supply"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "60CD77A461F6DF38"
+					type: "item"
+					item: "minecraft:kelp"
+					count: 10
+				}
+				{
+					id: "6D7E6F384D467B00"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Use the pulling end of a Fluid Pipe or Mechanical Pump to collect water"
+			description: ["Use a shallow pool and watch the pump arrows. Reverse the shaft if water flows the wrong way."]
+			icon: "minecraft:water_bucket"
+			dependencies: ["6FF2CFB33FB41DA8"]
+		}
+		{
+			id: "6BD7418D6E5F537C"
+			title: "Keep It Moving"
+			x: 8.0d
+			y: -8.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "68542337CCF3D2E1"
+					type: "item"
+					item: "create:belt_connector"
+					count: 4
+				}
+				{
+					id: "6D78E73BF3967EDF"
+					type: "item"
+					item: "create:depot"
+					count: 2
+				}
+				{
+					id: "672A1C5319A9FA15"
+					type: "item"
+					item: "create:mechanical_press"
+				}
+			]
+			rewards: [
+				{
+					id: "6315477139AE8FC1"
+					type: "item"
+					item: "minecraft:name_tag"
+				}
+				{
+					id: "6F10757F2979CFCF"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 2
+				}
+			]
+			subtitle: "Plan a pressing line with separate input and output buffers. Fit the belt before engaging the press."
+			description: ["Milestone: Workshop's Most Feared. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "create:cogwheel"
+			dependencies: ["636F86033471984D"]
+		}
+		{
+			id: "6505D273E6A1C489"
+			title: "A Factory in a Chest"
+			x: 2.0d
+			y: 8.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "60B61B1D37D3AD6D"
+					type: "item"
+					item: "create:precision_mechanism"
+					count: 12
+				}
+				{
+					id: "66306FCE69FD7A46"
+					type: "item"
+					item: "create:brass_funnel"
+					count: 4
+				}
+				{
+					id: "635A5E98F8E70CCF"
+					type: "item"
+					item: "create:deployer"
+					count: 3
+				}
+			]
+			rewards: [
+				{
+					id: "67DC21CCEC51189D"
+					type: "item"
+					item: "minecraft:gold_block"
+					count: 2
+				}
+				{
+					id: "6FED6996BDAA06CD"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Prepare a portable assembly line. Keep each deployer supplied with just one component."
+			description: ["Milestone: Puddle Collector. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "create:cogwheel"
+			dependencies: ["678ED49B41915F76"]
+		}
+	]
+}

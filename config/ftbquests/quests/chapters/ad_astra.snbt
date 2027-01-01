@@ -1,0 +1,696 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ad_astra"
+	group: ""
+	icon: "ad_astra:tier_1_rocket"
+	id: "1DED71AD2C3F7A17"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3B67D4F7E7B4BF49"
+			rewards: [{
+				count: 2
+				id: "64B8B38245270DD9"
+				item: "ad_astra:iron_plate"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.4d
+			subtitle: "The Compressor presses ingots into plates. Everything that follows is built from them."
+			tasks: [{
+				id: "68187434DC3F5D7B"
+				item: "ad_astra:compressor"
+				type: "item"
+			}]
+			title: "The Space Program"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B67D4F7E7B4BF49"]
+			id: "19131F4AA5FD3A06"
+			rewards: [{
+				count: 16
+				id: "2BBCE91EAE0B89A4"
+				item: "minecraft:coal"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Coal Generator is the simplest way to power Ad Astra machines."
+			tasks: [{
+				advancement: "ad_astra:carbon_footprint"
+				criterion: ""
+				id: "7C0710A0B2286669"
+				type: "advancement"
+			}]
+			title: "Carbon Footprint"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["19131F4AA5FD3A06"]
+			id: "05777D33CFDA6B8B"
+			rewards: [{
+				count: 8
+				id: "0223C1582FCE9D77"
+				item: "minecraft:coal"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Etrionic Blast Furnace smelts with energy and alloys Iron with Coal into Steel."
+			tasks: [{
+				advancement: "ad_astra:smart_blasting"
+				criterion: ""
+				id: "3186A0DDED17AEFF"
+				type: "advancement"
+			}]
+			title: "Smart Blasting"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["05777D33CFDA6B8B"]
+			id: "6383A187D88B3CAB"
+			rewards: [{
+				count: 2
+				id: "15589D12585795C9"
+				item: "ad_astra:steel_plate"
+				type: "item"
+			}]
+			subtitle: "Steel is the foundation of the space program: plates, rods, tanks and engines."
+			tasks: [{
+				count: 8L
+				id: "439662626E970F9E"
+				item: { Count: 8, id: "ad_astra:steel_ingot" }
+				type: "item"
+			}]
+			title: "Steel"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6383A187D88B3CAB"]
+			id: "102C18798DADFBE7"
+			rewards: [{
+				count: 8
+				id: "3ED52C48245709F9"
+				item: "ad_astra:steel_rod"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				count: 8L
+				id: "61F880AFC9D8A434"
+				item: { Count: 8, id: "ad_astra:steel_plate" }
+				type: "item"
+			}]
+			title: "Steel Plates"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["102C18798DADFBE7"]
+			id: "19448E032422ACC0"
+			rewards: [{
+				count: 8
+				id: "247A4F197E7ABC2A"
+				item: "ad_astra:steel_plate"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The NASA Workbench is where rockets are assembled from parts."
+			tasks: [{
+				advancement: "ad_astra:rocket_science"
+				criterion: ""
+				id: "7BF60E0D53215AE7"
+				type: "advancement"
+			}]
+			title: "Rocket Science"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["19448E032422ACC0"]
+			id: "16F4EE90AD6EFE12"
+			rewards: [{
+				id: "2EB982382A9F03A2"
+				item: "ad_astra:launch_pad"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "Build the Tier 1 Rocket in the NASA Workbench, place it on a Launch Pad and fuel it."
+			tasks: [{
+				advancement: "ad_astra:tier_1_rocket"
+				criterion: ""
+				id: "4D8E01C735B6E8D8"
+				type: "advancement"
+			}]
+			title: "Baby's First Rocket"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["16F4EE90AD6EFE12"]
+			id: "3A8439B34723E232"
+			rewards: [{
+				count: 2
+				id: "7BBE21FEE58F9B33"
+				item: "ad_astra:fuel_bucket"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Fuel Refinery turns Oil into Rocket Fuel. Oil is found in ocean wells and underground pockets."
+			tasks: [{
+				id: "31DE4F0961F5F133"
+				item: "ad_astra:fuel_refinery"
+				type: "item"
+			}]
+			title: "Fill 'er Up"
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["102C18798DADFBE7"]
+			id: "5F42EE56E5D85607"
+			rewards: [{
+				count: 8
+				id: "086BB12F980AB038"
+				item: "ad_astra:steel_plate"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "A full Space Suit is mandatory outside of Earth. Without it you will freeze, burn or suffocate."
+			tasks: [
+				{
+					id: "7F0AEB435EFE089C"
+					item: {
+						Count: 1
+						id: "ad_astra:space_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "06DA88C649C91E86"
+					item: {
+						Count: 1
+						id: "ad_astra:space_suit"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7954CB2202FFF5E7"
+					item: {
+						Count: 1
+						id: "ad_astra:space_pants"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1F9D5B9778C1F6F4"
+					item: {
+						Count: 1
+						id: "ad_astra:space_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Suit Up"
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5F42EE56E5D85607"]
+			id: "4FAC8EEC6C9DF9D1"
+			rewards: [{
+				id: "343ADD221A966DE5"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			shape: "square"
+			subtitle: "The Oxygen Loader fills your tanks. Keep spare Gas Tanks in the inventory for long trips."
+			tasks: [
+				{
+					id: "5C817ABD9E69082B"
+					item: "ad_astra:oxygen_gear"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2DAAF847D55A3FCD"
+					item: { Count: 2, id: "ad_astra:gas_tank" }
+					type: "item"
+				}
+				{
+					id: "7BD6AD200F374DB1"
+					item: "ad_astra:oxygen_loader"
+					type: "item"
+				}
+			]
+			title: "Life Support"
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3A8439B34723E232"]
+			id: "2F12205028754B8D"
+			rewards: [
+				{
+					count: 4
+					id: "515EF7C25619C36B"
+					item: "ad_astra:cheese"
+					type: "item"
+				}
+				{
+					id: "4DB49C360BE46C9F"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Land on the Moon. Bring fuel for the return trip, oxygen and a lot of patience."
+			tasks: [{
+				advancement: "ad_astra:moon"
+				criterion: ""
+				id: "7245D8DBA60EF54A"
+				type: "advancement"
+			}]
+			title: "One Small Step"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2F12205028754B8D"]
+			id: "5C4EDB5EDA3B3FCF"
+			rewards: [{
+				count: 4
+				id: "49299AB58C981FBE"
+				item: "ad_astra:steel_plate"
+				type: "item"
+			}]
+			subtitle: "Desh Ore is found on the Moon. It is the next tier of metal."
+			tasks: [{
+				count: 8L
+				id: "31CB98030CA78138"
+				item: { Count: 8, id: "ad_astra:desh_ingot" }
+				type: "item"
+			}]
+			title: "Desh"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C4EDB5EDA3B3FCF"]
+			id: "7BE6369C5D1134B6"
+			rewards: [{
+				count: 4
+				id: "5688576241352853"
+				item: "ad_astra:desh_plate"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				advancement: "ad_astra:tier_2_rocket"
+				criterion: ""
+				id: "0CD22BF292E0E785"
+				type: "advancement"
+			}]
+			title: "The Next Step"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7BE6369C5D1134B6"]
+			id: "1E31553836658D48"
+			rewards: [{
+				id: "3823FE9797475C0A"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Mars is hot, but survivable in a Space Suit. Ostrum waits in its caves."
+			tasks: [{
+				advancement: "ad_astra:mars"
+				criterion: ""
+				id: "24A25FB77A11A607"
+				type: "advancement"
+			}]
+			title: "The Martian"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C4EDB5EDA3B3FCF"]
+			id: "35536A8E169555A4"
+			rewards: [{
+				id: "412A101F4488D983"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "square"
+			subtitle: "A rover makes exploring planets far less painful. It runs on fuel."
+			tasks: [{
+				advancement: "ad_astra:rover"
+				criterion: ""
+				id: "59F8F4F6E39F05CB"
+				type: "advancement"
+			}]
+			title: "New Whip"
+			x: 22.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1E31553836658D48"]
+			id: "37A561DDFCD1DC4B"
+			rewards: [{
+				count: 4
+				id: "55881D8013DCD638"
+				item: "ad_astra:ostrum_plate"
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "06F888B08A5CEB7F"
+				item: { Count: 8, id: "ad_astra:ostrum_ingot" }
+				type: "item"
+			}]
+			title: "Ostrum"
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37A561DDFCD1DC4B"]
+			id: "1323FEAB3D0D77B5"
+			rewards: [{
+				id: "258973C2322372BB"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				advancement: "ad_astra:tier_3_rocket"
+				criterion: ""
+				id: "52D5CAC216FC9DDD"
+				type: "advancement"
+			}]
+			title: "The Final Frontier"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1323FEAB3D0D77B5"]
+			id: "60F79A4A14A6DE88"
+			rewards: [{
+				id: "755E7BA231CA794E"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Venus is brutally hot. A Netherite Space Suit is strongly recommended."
+			tasks: [{
+				advancement: "ad_astra:venus"
+				criterion: ""
+				id: "5CC4C84134BEC097"
+				type: "advancement"
+			}]
+			title: "Venusian"
+			x: 26.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["60F79A4A14A6DE88"]
+			id: "3F5E57FAD41F96C8"
+			rewards: [{
+				count: 4
+				id: "368E36F1E83C89B7"
+				item: "ad_astra:ostrum_ingot"
+				type: "item"
+			}]
+			subtitle: "Calorite Ore spawns on Venus. It is the strongest metal in the mod."
+			tasks: [{
+				count: 4L
+				id: "65F147BD96B07439"
+				item: { Count: 4, id: "ad_astra:calorite_ingot" }
+				type: "item"
+			}]
+			title: "Calorite"
+			x: 26.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1323FEAB3D0D77B5"]
+			id: "2F60A162F045F514"
+			rewards: [{
+				id: "34A5F737DE57A8DF"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				advancement: "ad_astra:mercury"
+				criterion: ""
+				id: "7A96B6E564DB0497"
+				type: "advancement"
+			}]
+			title: "Quite the Sun Tan"
+			x: 26.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4FAC8EEC6C9DF9D1"]
+			id: "65F7BFA2DE1D915D"
+			rewards: [{
+				id: "1E29A0AC82DAED3F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Oxygen Distributor creates a breathable area around your base - no suit needed inside."
+			tasks: [{
+				advancement: "ad_astra:oxygen_distributor"
+				criterion: ""
+				id: "5251B27A7A688BA3"
+				type: "advancement"
+			}]
+			title: "Take a Deep Breath"
+			x: 24.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3F5E57FAD41F96C8"]
+			id: "13846177F392503C"
+			rewards: [{
+				id: "66DD4506067C6337"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				advancement: "ad_astra:tier_4_rocket"
+				criterion: ""
+				id: "7BF5C01E23CCB30B"
+				type: "advancement"
+			}]
+			title: "To Infinity and Beyond"
+			x: 28.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["13846177F392503C"]
+			id: "47EC7889932008B9"
+			rewards: [{
+				id: "249FB028AEEAC887"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "hexagon"
+			size: 1.6d
+			subtitle: "Glacio orbits another star. A completely new solar system is waiting."
+			tasks: [{
+				advancement: "ad_astra:interstellar"
+				criterion: ""
+				id: "5B2E11C9A4B1D7EF"
+				type: "advancement"
+			}]
+			title: "Interstellar"
+			x: 30.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["47EC7889932008B9"]
+			id: "01AE10D8C4BC508E"
+			rewards: [
+				{
+					count: 2
+					id: "26B039B2515346C6"
+					item: "ad_astra:cryo_fuel_bucket"
+					type: "item"
+				}
+				{
+					id: "12E816D82E113B4B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Cryo Fuel is three times more efficient than Rocket Fuel. Freeze Ice Shards in a Cryo Freezer."
+			tasks: [{
+				advancement: "ad_astra:cryo_fuel"
+				criterion: ""
+				id: "1D5BC01357D5B2BA"
+				type: "advancement"
+			}]
+			title: "Cold Stuff"
+			x: 30.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["19131F4AA5FD3A06"]
+			id: "0DC7124C3B762047"
+			rewards: [{
+				count: 2
+				id: "3947258E522CC722"
+				item: "ad_astra:steel_plate"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Solar Panels generate power from sunlight. They are weak on Earth but excellent in space."
+			tasks: [{
+				id: "092C6475B160E637"
+				item: "ad_astra:solar_panel"
+				type: "item"
+			}]
+			title: "Solar Power"
+			x: 16.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0DC7124C3B762047"]
+			id: "20D694C512BA3E05"
+			rewards: [{
+				count: 2
+				id: "6EA7F08029A691F4"
+				item: "ad_astra:steel_plate"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Water Pump fills tanks from a nearby water source. Oxygen loaders and farms both need it."
+			tasks: [{
+				id: "783DEC1E33C627FA"
+				item: "ad_astra:water_pump"
+				type: "item"
+			}]
+			title: "Water Pump"
+			x: 18.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5C4EDB5EDA3B3FCF"]
+			id: "4CD8B90AF85753E2"
+			rewards: [{
+				count: 2
+				id: "4A7FF26DAE79B083"
+				item: "ad_astra:desh_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Desh Plates are pressed from Desh Ingots. Tier 2 rockets and machines are built from them."
+			tasks: [{
+				count: 4L
+				id: "692DA86C644856EA"
+				item: { Count: 4, id: "ad_astra:desh_plate" }
+				type: "item"
+			}]
+			title: "Desh Plates"
+			x: 20.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["37A561DDFCD1DC4B"]
+			id: "40F2C77E02D17A9D"
+			rewards: [{
+				count: 2
+				id: "2D8CF12E193F79D0"
+				item: "ad_astra:ostrum_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Ostrum is found on Mars. Its plates are needed for Tier 3 rockets and the toughest suits."
+			tasks: [{
+				count: 4L
+				id: "37C900ACA9BC4B1F"
+				item: { Count: 4, id: "ad_astra:ostrum_plate" }
+				type: "item"
+			}]
+			title: "Ostrum Plates"
+			x: 24.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3F5E57FAD41F96C8"]
+			id: "32BCDA6C64083285"
+			rewards: [{
+				count: 2
+				id: "7C965F04494DAAD2"
+				item: "ad_astra:calorite_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Calorite survives Venus. Press it into plates for the final tier of rockets and machines."
+			tasks: [{
+				count: 4L
+				id: "79E9C7EA0072BFEF"
+				item: { Count: 4, id: "ad_astra:calorite_plate" }
+				type: "item"
+			}]
+			title: "Calorite Plates"
+			x: 28.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3F5E57FAD41F96C8"]
+			id: "51A066C98172BAFA"
+			rewards: [{
+				id: "575DCCD8FF0F6899"
+				item: "ad_astra:cryo_fuel_bucket"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Cryo Freezer turns Ice Shards into Cryo Fuel. Build one before your first interstellar trip."
+			tasks: [{
+				id: "0AC3F7BBFB3D6276"
+				item: "ad_astra:cryo_freezer"
+				type: "item"
+			}]
+			title: "Cryo Freezer"
+			x: 24.0d
+			y: 4.5d
+		}
+	]
+	title: "Ad Astra"
+}

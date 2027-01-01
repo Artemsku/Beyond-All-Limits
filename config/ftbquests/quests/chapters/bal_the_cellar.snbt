@@ -1,0 +1,862 @@
+{
+	filename: "bal_the_cellar"
+	id: "6719F18628278BBD"
+	title: "The Cellar"
+	icon: "minecraft:barrel"
+	group: "61801EAF7A062C1F"
+	order_index: 38
+	quest_links: []
+	quests: [
+		{
+			id: "6DB80610B0DE2191"
+			title: "The Cellar • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "653E0C354A7DB048"
+					type: "item"
+					item: "minecraft:barrel"
+				}
+				{
+					id: "60DDEACC650EF4AB"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "6C3E04BF4E9107A6"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Separate the grain store from the cellar. Label the first trial batch so you can repeat it."
+			description: ["Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "minecraft:barrel"
+			size: 1.3d
+		}
+		{
+			id: "664946E698E46D26"
+			title: "First Sip"
+			x: 2.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "69823BC55F1E71AE"
+					type: "advancement"
+					advancement: "brewery:main/brewing_pioneer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "60F94270F7FB6D50"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 8
+				}
+				{
+					id: "6887A28CF2C17C90"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Place your first Wooden Brewingstation. Let the journey begin!"
+			icon: "brewery:wooden_brewingstation"
+			dependencies: ["6DB80610B0DE2191"]
+		}
+		{
+			id: "6D91EF34166A2BFD"
+			title: "Copper Connoisseur"
+			x: 4.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6E3DD0CE72A50D02"
+					type: "advancement"
+					advancement: "brewery:main/copper_brewmaster"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6F64224B13D9ACDF"
+					type: "item"
+					item: "minecraft:wheat"
+					count: 12
+				}
+				{
+					id: "63DB850D45618FD2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Brew like a pro with a Copper Brewingstation."
+			icon: "brewery:copper_brewingstation"
+			dependencies: ["664946E698E46D26"]
+		}
+		{
+			id: "6064EB44BD2E63CE"
+			title: "Master Brewer's Monument"
+			x: 6.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6CA01D1CD5A19371"
+					type: "advancement"
+					advancement: "brewery:main/netherite_brewmaster"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6DE0E884B4ABBCFA"
+					type: "item"
+					item: "minecraft:sugar"
+					count: 6
+				}
+				{
+					id: "62C1A373F8A7B4BD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Forge a Netherite Brewingstation worthy of legendary brews."
+			icon: "brewery:netherite_brewingstation"
+			dependencies: ["6D91EF34166A2BFD"]
+		}
+		{
+			id: "69DCD1375D5886CB"
+			title: "Liquid Goldsmith"
+			x: 8.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "610150E17546A228"
+					type: "advancement"
+					advancement: "brewery:main/get_beer_barley"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65C736C08C4B2372"
+					type: "item"
+					item: "minecraft:apple"
+					count: 5
+				}
+				{
+					id: "6003C4C30841E3D0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Brew a barley beer that glimmers with golden promise."
+			icon: "brewery:beer_barley"
+			dependencies: ["664946E698E46D26"]
+		}
+		{
+			id: "6C1C5D37013A6942"
+			title: "Haley's Hoppy Hour"
+			x: 10.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6664513B3D6A20D4"
+					type: "advancement"
+					advancement: "brewery:main/get_beer_haley"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D73F2C8BB656F9D"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+				{
+					id: "62539E5C90251E14"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Brew a Haley beer to capture the taste of elegance."
+			icon: "brewery:beer_haley"
+			dependencies: ["664946E698E46D26"]
+		}
+		{
+			id: "6B4A7E03DA0F363F"
+			title: "Hopstacle Course Champion"
+			x: 12.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6A1A066575311EC3"
+					type: "advancement"
+					advancement: "brewery:main/get_beer_hops"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6EB810BC89227D2C"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 8
+				}
+				{
+					id: "62C18DA30AB7F3EB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Brew a hops beer that leaves taste buds jumping."
+			icon: "brewery:beer_hops"
+			dependencies: ["664946E698E46D26"]
+		}
+		{
+			id: "6EEE476B5AABABDA"
+			title: "Here Starts the Process"
+			x: 2.0d
+			y: -1.75d
+			shape: "square"
+			tasks: [
+				{
+					id: "679DAE57A217E2F3"
+					type: "advancement"
+					advancement: "brewinandchewin:main/place_keg"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6EC41480743426E3"
+					type: "item"
+					item: "minecraft:sugar"
+					count: 6
+				}
+				{
+					id: "67BCB3979FF1FD4F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Place a Keg"
+			description: ["Leave enough room beside the keg for separate input and output barrels."]
+			icon: "brewinandchewin:keg"
+			dependencies: ["6DB80610B0DE2191"]
+		}
+		{
+			id: "61AAE85E907F0468"
+			title: "Acquired Taste"
+			x: 4.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6B35B45D38507371"
+					type: "advancement"
+					advancement: "brewinandchewin:main/brew_drink"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65B46A2AEF53F3C0"
+					type: "item"
+					item: "minecraft:apple"
+					count: 5
+				}
+			]
+			subtitle: "Ferment any drink inside a Keg"
+			icon: "brewinandchewin:vodka"
+			dependencies: ["6EEE476B5AABABDA"]
+		}
+		{
+			id: "6E16CA57F5904A0B"
+			title: "Crafting Problem"
+			x: 6.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6D100957BE4BE649"
+					type: "advancement"
+					advancement: "brewinandchewin:main/crafting_problem"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "632C51572CE23C38"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+				{
+					id: "6F0BEE23E93B8961"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Drink every fermented drink that originates from a Keg. Let's hope you're still conscious"
+			icon: "brewinandchewin:steel_toe_stout"
+			dependencies: ["61AAE85E907F0468"]
+		}
+		{
+			id: "6185F48F48807755"
+			title: "Taste Of Time"
+			x: 8.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6E98CB857340E371"
+					type: "advancement"
+					advancement: "brewinandchewin:main/ferment_cheese"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6AD6B1C3849B4106"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 8
+				}
+			]
+			subtitle: "Ferment cheese inside a Keg"
+			icon: "brewinandchewin:unripe_flaxen_cheese_wheel"
+			dependencies: ["6EEE476B5AABABDA"]
+		}
+		{
+			id: "6DBA1B51CA6591F9"
+			title: "Fire Breather"
+			x: 10.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6502774E72C40FEB"
+					type: "advancement"
+					advancement: "brewinandchewin:main/cook_fiery_fondue"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E3EA5FB480FBD70"
+					type: "item"
+					item: "minecraft:wheat"
+					count: 12
+				}
+				{
+					id: "68DBCCA501A0B8C0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Obtain Fiery Fondue from a cooking pot with a cauldron"
+			icon: "brewinandchewin:fiery_fondue_pot"
+			dependencies: ["6185F48F48807755"]
+		}
+		{
+			id: "6C0805269582298A"
+			title: "Chef Of The Ages"
+			x: 12.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6C97565DD6786AD9"
+					type: "advancement"
+					advancement: "brewinandchewin:main/chef_of_the_ages"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C74D032837AE5EF"
+					type: "item"
+					item: "minecraft:sugar"
+					count: 6
+				}
+				{
+					id: "6A5BAA4401BDC06B"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Eat a course of every Brewin' and Chewin' meal available!"
+			icon: "brewinandchewin:pizza"
+			dependencies: ["6DBA1B51CA6591F9"]
+		}
+		{
+			id: "656B0916CEC38C21"
+			title: "Potion of Pints"
+			x: 2.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "62BC709C216546CA"
+					type: "advancement"
+					advancement: "brewery:main/get_beer_nettle"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6CC19175B6783A67"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+				{
+					id: "676EAD111AB78E28"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Brew a nettle beer that’s as pure as it is refreshing."
+			icon: "brewery:beer_nettle"
+			dependencies: ["6DB80610B0DE2191"]
+		}
+		{
+			id: "6E4FEA2DBF0A4C5E"
+			title: "Breakfast of Champions"
+			x: 4.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6013C974544AAB5F"
+					type: "advancement"
+					advancement: "brewery:main/get_beer_oat"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67ED8110EF388BB7"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 8
+				}
+				{
+					id: "6112673E7F5501AF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Brew an oat beer that's smoother than porridge."
+			icon: "brewery:beer_oat"
+			dependencies: ["6DB80610B0DE2191"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6034BEDBE150BC81"
+			title: "Knead for Brew"
+			x: 6.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6CD0450BD4CE6B72"
+					type: "advancement"
+					advancement: "brewery:main/get_beer_wheat"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "694A11BBADA91643"
+					type: "item"
+					item: "minecraft:wheat"
+					count: 12
+				}
+				{
+					id: "6EF5F5BE43B387EF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Turn wheat into something worth toasting to."
+			icon: "brewery:beer_wheat"
+			dependencies: ["6DB80610B0DE2191"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "69695D6565E9FD6D"
+			title: "Foam Wars: A New Hop"
+			x: 8.0d
+			y: 1.75d
+			shape: "square"
+			tasks: [
+				{
+					id: "6C50E88F0ADCB3B7"
+					type: "advancement"
+					advancement: "brewery:main/kill_beer_elemental"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B964A90D6E51814"
+					type: "item"
+					item: "minecraft:sugar"
+					count: 6
+				}
+				{
+					id: "645F5AEBC78FE409"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Defeat the Booze before it overflows! Sudden death awaits."
+			description: ["Make room around the encounter. Clear loose drops first so the enemy stays visible."]
+			dependencies: ["6DB80610B0DE2191"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "60041CA250F59F01"
+			title: "Mystery Meat?"
+			x: 10.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "62EE90157375C262"
+					type: "advancement"
+					advancement: "brewery:main/get_saturated"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65E5A47385255D46"
+					type: "item"
+					item: "minecraft:apple"
+					count: 5
+				}
+			]
+			subtitle: "Indulge in... whatever that was. Tastes great, though!"
+			icon: "brewery:gingerbread"
+			dependencies: ["69695D6565E9FD6D"]
+		}
+		{
+			id: "6A7D7476C23A9C7B"
+			title: "Song Of Cask And Crate"
+			x: 12.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "68A37DCB8501B392"
+					type: "advancement"
+					advancement: "brewinandchewin:main/place_temperature_block_near_keg"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69C1BFC309AE744A"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Place a heating or cooling block near a Keg to turn up (or down) the heat"
+			icon: "brewinandchewin:ice_crate"
+			dependencies: ["6DB80610B0DE2191"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "60DAAE2733F6D082"
+			title: "Green Thumb, Wild Heart"
+			x: 2.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "60AD07092D65A9D9"
+					type: "advancement"
+					advancement: "brewery:main/wild_crops"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C8A1415E7AB6C14"
+					type: "item"
+					item: "minecraft:wheat"
+					count: 12
+				}
+			]
+			subtitle: "Unearth wild crops and embrace the chaos of nature."
+			icon: "brewery:hops"
+			dependencies: ["6DB80610B0DE2191"]
+		}
+		{
+			id: "6D25E31DAEB6B8E2"
+			title: "The Ale Whisperer"
+			x: 4.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6EBE53A5C258CEB7"
+					type: "advancement"
+					advancement: "brewery:main/crop_collector"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65B7D91D755ECFD7"
+					type: "item"
+					item: "minecraft:sugar"
+					count: 6
+				}
+				{
+					id: "6A49DE7CD398FFC6"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Find every crop. You're the ultimate plant detective!"
+			icon: "farm_and_charm:barley"
+			dependencies: ["60DAAE2733F6D082"]
+		}
+		{
+			id: "6A2CDDEB480EB928"
+			title: "Barley Breaker"
+			x: 6.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "629AA2C74E0F8070"
+					type: "advancement"
+					advancement: "brewery:main/get_dried_barley"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D6E864B2929A5FC"
+					type: "item"
+					item: "minecraft:apple"
+					count: 5
+				}
+				{
+					id: "6CA5D1B8D6F1B444"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Dry barley in the silo and unlock its potential."
+			icon: "brewery:dried_barley"
+			dependencies: ["6DB80610B0DE2191"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "619A57A45307F610"
+			title: "Kernel of Truth"
+			x: 8.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6E02B92D84381BBB"
+					type: "advancement"
+					advancement: "brewery:main/get_dried_corn"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "600B8E748E7CE22C"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+				{
+					id: "6DDF6539DE8D83E6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Dry corn in the silo. The kernels are plotting... popcorn revolution?"
+			icon: "brewery:dried_corn"
+			dependencies: ["6DB80610B0DE2191"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "62CA0386E7084A08"
+			title: "Silo Superstar"
+			x: 10.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6FAD94B8868F4C31"
+					type: "advancement"
+					advancement: "brewery:main/get_dried_oat"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "657928E3DD7559C7"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 8
+				}
+				{
+					id: "6669403111C44833"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Master the art of drying oats for your brewery."
+			icon: "brewery:dried_oat"
+			dependencies: ["6DB80610B0DE2191"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "64F07D1C5865BAA8"
+			title: "Golden Grain Grinder"
+			x: 12.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "63D44E4F30503F57"
+					type: "advancement"
+					advancement: "brewery:main/get_dried_wheat"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67D8610922DDCE2B"
+					type: "item"
+					item: "minecraft:wheat"
+					count: 12
+				}
+				{
+					id: "69AC8FFCD96C5B56"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Dry wheat in the silo for a brewing breakthrough."
+			icon: "brewery:dried_wheat"
+			dependencies: ["6DB80610B0DE2191"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6DF36B9AF03F2BA9"
+			title: "A Dry Harvest"
+			x: 8.0d
+			y: 0.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6F81BE305695FDF7"
+					type: "item"
+					item: "minecraft:hay_block"
+					count: 4
+				}
+				{
+					id: "6691D61B26B6AC21"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 16
+				}
+				{
+					id: "6DCA0277F375C87F"
+					type: "item"
+					item: "minecraft:barrel"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "647926B68FDE5089"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 2
+				}
+				{
+					id: "648A58E557A98B55"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 8
+				}
+			]
+			subtitle: "Prepare grain and containers for four batches. Keep one barrel for ingredients."
+			description: ["Milestone: Foam Wars: A New Hop. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:barrel"
+			dependencies: ["69695D6565E9FD6D"]
+		}
+		{
+			id: "6A053CE413C6316F"
+			title: "Inn at the Crossroads"
+			x: 2.0d
+			y: -0.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "69F11DD132F1D94A"
+					type: "item"
+					item: "minecraft:cake"
+					count: 2
+				}
+				{
+					id: "601914CB56FCBC65"
+					type: "item"
+					item: "minecraft:mushroom_stew"
+					count: 4
+				}
+				{
+					id: "6C7E793A809A9C41"
+					type: "item"
+					item: "minecraft:honey_bottle"
+					count: 12
+				}
+			]
+			rewards: [
+				{
+					id: "6EBDA9B81AA11040"
+					type: "item"
+					item: "minecraft:emerald_block"
+				}
+				{
+					id: "64E621D35090A7F7"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			subtitle: "Serve a nonalcoholic menu for travellers. Allow a full slot for each bowl and cake."
+			description: ["Milestone: Here Starts the Process. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:barrel"
+			dependencies: ["6EEE476B5AABABDA"]
+		}
+	]
+}

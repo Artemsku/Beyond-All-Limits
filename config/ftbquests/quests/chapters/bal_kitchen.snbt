@@ -1,0 +1,393 @@
+{
+	filename: "bal_kitchen"
+	group: ""
+	icon: "farmersdelight:cooking_pot"
+	id: "642DFE74353B8B5B"
+	order_index: 19
+	quest_links: []
+	quests: [
+		{
+			id: "61E6F22A5B777EF7"
+			x: 0.0d
+			y: 0.0d
+			title: "Open for Breakfast"
+			subtitle: "Save a knife for the cutting board. Use the other hand to place ingredients."
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [
+				{
+					id: "62E8106AE807281C"
+					type: "item"
+					item: "farmersdelight:flint_knife"
+				}
+				{
+					id: "64A0172FB3A23074"
+					type: "item"
+					item: "farmersdelight:cutting_board"
+				}
+			]
+			rewards: [
+				{
+					id: "6F7E6C75D6773DB3"
+					type: "item"
+					item: "minecraft:bowl"
+					count: 6
+				}
+				{
+					id: "6D4A1EA70B8820E4"
+					type: "item"
+					item: "minecraft:wheat"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "608A06612F1E0097"
+			x: 2.0d
+			y: -2.0d
+			title: "A Market Garden"
+			subtitle: "Check village farms and wild crops. Keep a few plants for seed."
+			shape: "circle"
+			dependencies: ["61E6F22A5B777EF7"]
+			tasks: [
+				{
+					id: "6ED0CAFD66B40DEF"
+					type: "item"
+					item: "farmersdelight:tomato"
+					count: 4
+				}
+				{
+					id: "6A4BE866047EBC7C"
+					type: "item"
+					item: "farmersdelight:onion"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "68F138939907225D"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "6A921067F279F177"
+			x: 4.0d
+			y: -2.0d
+			title: "The Rice Paddy"
+			subtitle: "Plant rice in shallow water. Cut the harvested panicles on a board."
+			shape: "circle"
+			dependencies: ["608A06612F1E0097"]
+			tasks: [
+				{
+					id: "69D481E27365144A"
+					type: "item"
+					item: "farmersdelight:rice"
+					count: 12
+				}
+			]
+			rewards: [
+				{
+					id: "6715027B18114E8D"
+					type: "item"
+					item: "minecraft:kelp"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "605B62344D88E751"
+			x: 6.0d
+			y: -2.0d
+			title: "Lunch in a Leaf"
+			subtitle: "Keep a bowl under the pot and prepare four cabbage rolls for the road."
+			shape: "square"
+			dependencies: ["6A921067F279F177"]
+			tasks: [
+				{
+					id: "65C138F9C2FFCC1F"
+					type: "item"
+					item: "farmersdelight:cabbage_rolls"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "6CF6EDCB066A8CF8"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 3
+				}
+				{
+					id: "63280B7C9212E724"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "68126CD058D54DE9"
+			x: 2.0d
+			y: 0.0d
+			title: "The Hot Line"
+			subtitle: "Put the cooking pot over the stove and stock a basket with spare bowls."
+			shape: "circle"
+			dependencies: ["61E6F22A5B777EF7"]
+			tasks: [
+				{
+					id: "6091CBDD1A905016"
+					type: "item"
+					item: "farmersdelight:cooking_pot"
+				}
+				{
+					id: "6C875FA714EEDACE"
+					type: "item"
+					item: "farmersdelight:stove"
+				}
+			]
+			rewards: [
+				{
+					id: "676424EEA3D35455"
+					type: "item"
+					item: "minecraft:coal"
+					count: 12
+				}
+			]
+		}
+		{
+			id: "6359154D0126AB3A"
+			x: 4.0d
+			y: 0.0d
+			title: "Stock for Two"
+			subtitle: "Cook chicken soup in a pot. Bring bowls so the output can be served."
+			shape: "circle"
+			dependencies: ["68126CD058D54DE9"]
+			tasks: [
+				{
+					id: "6FCFA328F81A8CF6"
+					type: "item"
+					item: "farmersdelight:chicken_soup"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "6AB8F0FB90AE1F03"
+					type: "item"
+					item: "minecraft:carrot"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "60E004D44462C2CB"
+			x: 6.0d
+			y: 0.0d
+			title: "Dinner Service"
+			subtitle: "Serve two different hot dishes together. Check EMI for substitutions."
+			shape: "square"
+			dependencies: ["6359154D0126AB3A"]
+			tasks: [
+				{
+					id: "6F310DD8DF755B84"
+					type: "item"
+					item: "farmersdelight:beef_stew"
+				}
+				{
+					id: "65DF16E5073B4B53"
+					type: "item"
+					item: "farmersdelight:pasta_with_meatballs"
+				}
+			]
+			rewards: [
+				{
+					id: "6CFECFE46582D514"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+				{
+					id: "6EE8FDA319BA0041"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "6832FD5E146F6A14"
+			x: 2.0d
+			y: 2.0d
+			title: "Dairy Delivery"
+			subtitle: "Bring fresh milk and eggs to the pastry bench."
+			shape: "circle"
+			dependencies: ["61E6F22A5B777EF7"]
+			tasks: [
+				{
+					id: "60C433470C29BF6D"
+					type: "item"
+					item: "minecraft:milk_bucket"
+				}
+				{
+					id: "6C89B1AC1044B548"
+					type: "item"
+					item: "minecraft:egg"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "623D34C56B55DAB1"
+					type: "item"
+					item: "minecraft:sugar"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "68B3720C3E214F7B"
+			x: 4.0d
+			y: 2.0d
+			title: "Fresh from the Oven"
+			subtitle: "Bake two apple pies and keep one whole for the counter."
+			shape: "circle"
+			dependencies: ["6832FD5E146F6A14"]
+			tasks: [
+				{
+					id: "6167432432676FD2"
+					type: "item"
+					item: "farmersdelight:apple_pie"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "6DF0C0BEAF37E68D"
+					type: "item"
+					item: "minecraft:honey_bottle"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "608D776541DC2653"
+			x: 6.0d
+			y: 2.0d
+			title: "A Slice for Everyone"
+			subtitle: "Use the cutting board and a knife to portion a pie. Bring four slices."
+			shape: "square"
+			dependencies: ["68B3720C3E214F7B"]
+			tasks: [
+				{
+					id: "6889A89381C3266A"
+					type: "item"
+					item: "farmersdelight:apple_pie_slice"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "6E68F7F79D172084"
+					type: "item"
+					item: "minecraft:glow_berries"
+					count: 8
+				}
+				{
+					id: "663B57CFE2D6B9BD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "64CBDE1356C3E6EA"
+			x: 8.0d
+			y: 0.0d
+			title: "The Picnic Basket"
+			subtitle: "Pack sandwiches, a drink and dessert in the same inventory."
+			shape: "hexagon"
+			dependencies: ["605B62344D88E751", "60E004D44462C2CB", "608D776541DC2653"]
+			tasks: [
+				{
+					id: "6E0685A2275ECA11"
+					type: "item"
+					item: "farmersdelight:bacon_sandwich"
+					count: 3
+				}
+				{
+					id: "6C6B6832377507FB"
+					type: "item"
+					item: "farmersdelight:melon_juice"
+				}
+				{
+					id: "61A1CF5E1CA8B91C"
+					type: "item"
+					item: "minecraft:apple"
+				}
+			]
+			rewards: [
+				{
+					id: "6376F932C3C11D25"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+				{
+					id: "6FECA7F873661BD3"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "6CA028D7A1581AD3"
+			x: 10.0d
+			y: 0.0d
+			title: "A Table for Eight"
+			subtitle: "Present the whole roast chicken feast before placing it, plus eight loaves and two pies."
+			shape: "diamond"
+			size: 1.4d
+			dependencies: ["64CBDE1356C3E6EA"]
+			tasks: [
+				{
+					id: "6C1CF1D5924E49A7"
+					type: "item"
+					item: "farmersdelight:roast_chicken_block"
+				}
+				{
+					id: "6CCE73E9BDD92E0C"
+					type: "item"
+					item: "minecraft:bread"
+					count: 8
+				}
+				{
+					id: "62438655B9CA7605"
+					type: "item"
+					item: "farmersdelight:apple_pie"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "6F4B5C8FD34DCA97"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 10
+				}
+				{
+					id: "602C44D90010AE21"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 2
+				}
+				{
+					id: "6EFA2DCB21BA539E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+	]
+	title: "The Travelling Kitchen"
+}

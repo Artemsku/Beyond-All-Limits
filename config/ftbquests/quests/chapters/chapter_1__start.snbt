@@ -1,0 +1,940 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_1__start"
+	group: ""
+	id: "5D6F5BE1AB2C54C5"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["611214EF0AE975BD"]
+			id: "467B871C0CD54DD0"
+			rewards: [{
+				count: 4
+				id: "43E4C62E5B193CBC"
+				item: "minecraft:oak_log"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2B7C2043D7E0EC23"
+				item: "minecraft:crafting_table"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["467B871C0CD54DD0"]
+			id: "7ABC1310E64B2E9E"
+			rewards: [{
+				id: "67DFB0A41AC7F570"
+				item: "minecraft:furnace"
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "6BD0F2B0CEA28F74"
+				item: { Count: 8, id: "minecraft:cobblestone" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7ABC1310E64B2E9E"]
+			id: "2C602B9F73A025C9"
+			rewards: [{
+				count: 2
+				id: "02CA35F4472F08D4"
+				item: "minecraft:chest"
+				type: "item"
+			}]
+			tasks: [{
+				count: 2L
+				id: "23BC85CE46EF913A"
+				item: { Count: 2, id: "minecraft:chest" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C602B9F73A025C9"]
+			id: "6D9F8BD5460B63B8"
+			rewards: [{
+				id: "6826E89308013970"
+				item: {
+					Count: 1
+					id: "minecraft:iron_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "2F0728E49CECA460"
+				item: { Count: 4, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6D9F8BD5460B63B8"]
+			id: "637B647BFD1D79C0"
+			rewards: [
+				{
+					id: "0BFD92CCFE94D0DF"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					id: "2A5A1D6C54180D58"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "6375F561CBF889BA"
+				item: { Count: 2, id: "minecraft:gold_ingot" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["637B647BFD1D79C0"]
+			id: "78A5634158EFFC99"
+			rewards: [{
+				id: "1187907DAFDE3D24"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "5C65DD7C93A87403"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			id: "611214EF0AE975BD"
+			rewards: [{
+				count: 8
+				id: "25C33AF22C3A45B2"
+				item: "minecraft:oak_planks"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Every adventure starts with a block of wood. Hold left click and keep going."
+			tasks: [{
+				count: 8L
+				id: "65940F7F9B2C2C52"
+				item: { Count: 8, id: "minecraft:oak_log" }
+				type: "item"
+			}]
+			title: "Punch a Tree"
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["467B871C0CD54DD0"]
+			id: "4709E4130CB288B7"
+			rewards: [{
+				count: 4
+				id: "40D1D1762BC1B11E"
+				item: "minecraft:bread"
+				type: "item"
+			}]
+			subtitle: "A bed sets your spawn point and skips the night - and nights here are dangerous."
+			tasks: [{
+				id: "5DAE224381A922F6"
+				item: "minecraft:white_bed"
+				type: "item"
+			}]
+			title: "A Place to Sleep"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["467B871C0CD54DD0"]
+			id: "3B36285AF678C5AD"
+			rewards: [{
+				count: 8
+				id: "72AA06E2E082A46A"
+				item: "minecraft:coal"
+				type: "item"
+			}]
+			subtitle: "Stone is cheap, sharp and everywhere. Upgrade from wood as soon as you can."
+			tasks: [
+				{
+					id: "5D6D398244B47540"
+					item: {
+						Count: 1
+						id: "minecraft:stone_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4C485C91D9FC6227"
+					item: {
+						Count: 1
+						id: "minecraft:stone_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7AA7BD25093CA179"
+					item: {
+						Count: 1
+						id: "minecraft:stone_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Stone Tools"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7ABC1310E64B2E9E"]
+			id: "42A73D63FD95128E"
+			rewards: [{
+				count: 4
+				id: "6C8FB7888AF83242"
+				item: "minecraft:apple"
+				type: "item"
+			}]
+			subtitle: "Wheat into bread - the first reliable food source that does not run away."
+			tasks: [{
+				count: 3L
+				id: "004F494F4EB756FC"
+				item: { Count: 3, id: "minecraft:bread" }
+				type: "item"
+			}]
+			title: "Bake Some Bread"
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7ABC1310E64B2E9E"]
+			id: "019712646D3E9012"
+			rewards: [{
+				count: 8
+				id: "5C4FF596FC69BF18"
+				item: "minecraft:coal"
+				type: "item"
+			}]
+			subtitle: "Light up the dark before something else does. Torches also stop mobs spawning nearby."
+			tasks: [{
+				count: 16L
+				id: "1CFCBA4D7A2B7B94"
+				item: { Count: 16, id: "minecraft:torch" }
+				type: "item"
+			}]
+			title: "Coal and Torches"
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7ABC1310E64B2E9E"]
+			id: "1C7059340349C06F"
+			rewards: [{
+				id: "005513A1DFA46D34"
+				item: {
+					Count: 1
+					id: "minecraft:fishing_rod"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "A fishing rod turns any pond into a food supply. Cook the catch in a furnace."
+			tasks: [{
+				count: 3L
+				id: "60C8CAC7195FCB64"
+				item: { Count: 3, id: "minecraft:cooked_cod" }
+				type: "item"
+			}]
+			title: "Fish for Dinner"
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6D9F8BD5460B63B8"]
+			id: "552ED67DF546A67C"
+			rewards: [{
+				count: 2
+				id: "1D2919782CFA7A80"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Villages are free shelter, food and gear. Trade with a villager at least once."
+			tasks: [{
+				advancement: "minecraft:adventure/trade"
+				criterion: ""
+				id: "625F768F5A7262D1"
+				type: "advancement"
+			}]
+			title: "The Village"
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6D9F8BD5460B63B8"]
+			id: "1D2E7F90A4D26441"
+			rewards: [{
+				count: 4
+				id: "1DB7996FFB80BB05"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Iron keeps you alive in places leather does not. A chestplate is the best first piece."
+			tasks: [{
+				id: "0EBA24F182D4313E"
+				item: {
+					Count: 1
+					id: "minecraft:iron_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Iron Armor"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6D9F8BD5460B63B8"]
+			id: "7C7283A327714797"
+			rewards: [{
+				count: 4
+				id: "4D0E403F9F24B5E9"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Repair, rename and combine gear. An anvil pays for itself the first time a tool nearly breaks."
+			tasks: [{
+				id: "451CFED845099865"
+				item: "minecraft:anvil"
+				type: "item"
+			}]
+			title: "The Anvil"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["637B647BFD1D79C0"]
+			id: "4BCEA0DF33BE612B"
+			rewards: [{
+				count: 2
+				id: "1DDB324D6E00AA0F"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			subtitle: "Emeralds are the currency of the village. Trade up instead of mining everything yourself."
+			tasks: [{
+				count: 3L
+				id: "3854A02F68ABB5B0"
+				item: { Count: 3, id: "minecraft:emerald" }
+				type: "item"
+			}]
+			title: "Emerald Economy"
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			id: "616E9C431362FD90"
+			title: "First Companion"
+			subtitle: "Earn Best Friends Forever by taming an animal."
+			x: 7.5d
+			y: 1.5d
+			dependencies: ["637B647BFD1D79C0"]
+			shape: "square"
+			tasks: [
+				{
+					id: "045D010F095C048F"
+					type: "advancement"
+					advancement: "minecraft:husbandry/tame_an_animal"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "43B3D8B960368076"
+					type: "item"
+					item: "minecraft:bone"
+					count: 6
+				}
+				{
+					id: "6DD2F08D370A44D1"
+					type: "item"
+					item: "minecraft:cod"
+					count: 4
+				}
+			]
+		}
+		{
+			dependencies: ["78A5634158EFFC99"]
+			id: "188CEBAC11320764"
+			rewards: [{
+				count: 8
+				id: "19F3A0E8D76987B8"
+				item: "minecraft:lapis_lazuli"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "Enchanting turns diamonds into real power. Build shelves around the table for better rolls."
+			tasks: [{
+				id: "5A83AB4626AAAC5B"
+				item: "minecraft:enchanting_table"
+				type: "item"
+			}]
+			title: "Enchanted"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["78A5634158EFFC99"]
+			id: "43A551C093C2A22C"
+			rewards: [{
+				count: 2
+				id: "70EAD840D090B20F"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.2d
+			subtitle: "The best vanilla gear before the Nether. Do not enchant it until you have spare diamonds."
+			tasks: [{
+				id: "34B39550E34A83F4"
+				item: {
+					Count: 1
+					id: "minecraft:diamond_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Diamond Gear"
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["78A5634158EFFC99"]
+			id: "17400D8058F2A20F"
+			rewards: [{
+				id: "4A960015169975D8"
+				item: {
+					Count: 1
+					id: "minecraft:flint_and_steel"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "Ten obsidian and a flint and steel. The Nether is waiting behind that portal."
+			tasks: [{
+				count: 10L
+				id: "5B938DDCCF65BC14"
+				item: { Count: 10, id: "minecraft:obsidian" }
+				type: "item"
+			}]
+			title: "Nether Preparations"
+			x: 9.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["467B871C0CD54DD0"]
+			id: "083B80E78DFC5DC3"
+			rewards: [{
+				count: 8
+				id: "22F9F23B0E1D6EED"
+				item: "minecraft:stick"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The first tools are slow but they open up stone. Craft all three - the sword keeps the night quiet."
+			tasks: [
+				{
+					id: "3B6A0AA9D5CD58EF"
+					item: {
+						Count: 1
+						id: "minecraft:wooden_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "695611452DB1E436"
+					item: {
+						Count: 1
+						id: "minecraft:wooden_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6A7F4AFF880A0E97"
+					item: {
+						Count: 1
+						id: "minecraft:wooden_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Wooden Tools"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			id: "08B910472D40FEDC"
+			title: "A Bucket of Water"
+			subtitle: "Fill an iron bucket at a water source."
+			x: 1.5d
+			y: -3.0d
+			dependencies: ["6D9F8BD5460B63B8"]
+			shape: "square"
+			tasks: [
+				{
+					id: "10E9BD5035D24DE0"
+					type: "item"
+					item: "minecraft:water_bucket"
+				}
+			]
+			rewards: [
+				{
+					id: "7DF2DF7DB27B443F"
+					type: "item"
+					item: "minecraft:sugar_cane"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "5AC16F4D81590101"
+			rewards: [{
+				count: 2
+				id: "48B64F2E6DD76EFE"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A shield blocks arrows, explosions and most melee hits. Hold right click and face the danger."
+			tasks: [{
+				id: "388B67368EA49E48"
+				item: {
+					Count: 1
+					id: "minecraft:shield"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Raise Your Shield"
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			id: "79700749EADD7F29"
+			rewards: [{
+				count: 4
+				id: "28AFA46ABD3DCC2A"
+				item: "minecraft:string"
+				type: "item"
+			}]
+			subtitle: "Ranged damage keeps you out of reach. Skeletons drop bones and arrows, so every fight pays for itself."
+			tasks: [
+				{
+					id: "35BEBEBCD4F42EDE"
+					item: {
+						Count: 1
+						id: "minecraft:bow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "274215369B7E4020"
+					item: { Count: 16, id: "minecraft:arrow" }
+					type: "item"
+				}
+			]
+			title: "Bow and Arrow"
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			id: "4A01DE8833BAB916"
+			rewards: [{
+				count: 6
+				id: "44742D92E786D5B7"
+				item: "minecraft:bread"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A hoe, seeds and water make a farm. Wheat feeds you, breeds animals and leads cows home."
+			tasks: [{
+				count: 16L
+				id: "4ACF36C7AD570DD9"
+				item: { Count: 16, id: "minecraft:wheat" }
+				type: "item"
+			}]
+			title: "Wheat Farm"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6D9F8BD5460B63B8"]
+			id: "60ADD126D4751973"
+			rewards: [{
+				id: "7078795005579471"
+				item: "minecraft:minecart"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Rails and a minecart move you, your loot and even a chest full of ore without using a single hunger point."
+			tasks: [{
+				count: 16L
+				id: "124DA476D7246B27"
+				item: { Count: 16, id: "minecraft:rail" }
+				type: "item"
+			}]
+			title: "Rails"
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			id: "3F76D757B7FB01F6"
+			rewards: [{
+				id: "0F0E5C053301A186"
+				item: "minecraft:map"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A compass points to your spawn. Combine it with paper for a map and never lose your base again."
+			tasks: [{
+				id: "7AB77FF0FED83307"
+				item: "minecraft:compass"
+				type: "item"
+			}]
+			title: "Find Your Way"
+			x: 9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7035F56987714DC0"]
+			id: "0D047842225DB474"
+			rewards: [{
+				count: 6
+				id: "2A8823A0BF49DAA4"
+				item: "minecraft:book"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Bookshelves boost the Enchanting Table. Fifteen shelves around the table give you the best rolls."
+			tasks: [{
+				count: 3L
+				id: "3967852571BC3AC2"
+				item: { Count: 3, id: "minecraft:bookshelf" }
+				type: "item"
+			}]
+			title: "A Little Library"
+			x: 10.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7ABC1310E64B2E9E"]
+			id: "01A6880232DE74E4"
+			rewards: [{
+				count: 8
+				id: "085D10D538FD1F8E"
+				item: "minecraft:torch"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "No coal nearby? Burn logs in a furnace. Charcoal works for torches and for every early recipe."
+			tasks: [{
+				count: 8L
+				id: "6BAA4096B67C4C91"
+				item: { Count: 8, id: "minecraft:charcoal" }
+				type: "item"
+			}]
+			title: "Charcoal"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["467B871C0CD54DD0"]
+			id: "7035F56987714DC0"
+			rewards: [{
+				id: "39EF56BB5E6BA28E"
+				item: {
+					Count: 1
+					id: "minecraft:leather_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Cows drop leather; four pieces make a chestplate. Leather armour is cheap and better than nothing."
+			tasks: [{
+				count: 8L
+				id: "3CA71D17D95089B6"
+				item: { Count: 8, id: "minecraft:leather" }
+				type: "item"
+			}]
+			title: "Leather Worker"
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6D9F8BD5460B63B8"]
+			id: "477F411E276890E7"
+			rewards: [{
+				count: 2
+				id: "326CA291A9FD5277"
+				item: "minecraft:repeater"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Redstone is the wiring of Minecraft. Start with a lever, a door and a repeater before building anything huge."
+			tasks: [{
+				count: 16L
+				id: "5884B65D053D4A88"
+				item: { Count: 16, id: "minecraft:redstone" }
+				type: "item"
+			}]
+			title: "Redstone Basics"
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["78A5634158EFFC99"]
+			id: "1334DEA635F1020F"
+			rewards: [{
+				count: 8
+				id: "071E46CB7D77ADA1"
+				item: "minecraft:glass_bottle"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "A Brewing Stand needs a Blaze Rod. Potions turn impossible fights into fair ones."
+			tasks: [{
+				id: "28899E1527415EB7"
+				item: "minecraft:brewing_stand"
+				type: "item"
+			}]
+			title: "Stand and Deliver"
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["78A5634158EFFC99"]
+			id: "7C3298E162179AF0"
+			rewards: [{
+				id: "2F91BC884F8CD1EC"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Endermen drop pearls. Throw one to teleport - just do not look at them while you do it."
+			tasks: [{
+				count: 2L
+				id: "64421783FFE9BED3"
+				item: { Count: 2, id: "minecraft:ender_pearl" }
+				type: "item"
+			}]
+			title: "Pearl Hunter"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6D9F8BD5460B63B8"]
+			id: "1620D11C92C9FE43"
+			rewards: [{
+				count: 4
+				id: "58A4C66B9CE022EE"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Smithing Table upgrades diamond gear to Netherite - and applies armour trims for style."
+			tasks: [{
+				id: "0254BEAF68F1BD09"
+				item: "minecraft:smithing_table"
+				type: "item"
+			}]
+			title: "Smithing Table"
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			id: "5BDDC068973900AD"
+			rewards: [{
+				count: 8
+				id: "39A1827D5ACDDAF5"
+				item: "minecraft:sugar"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Milk, sugar, eggs and wheat. A cake is a silly amount of food - and a very good trophy."
+			tasks: [{
+				id: "5F6D24F218B7EE04"
+				item: "minecraft:cake"
+				type: "item"
+			}]
+			title: "The Cake Is Real"
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			id: "25E8FDF21FA4383C"
+			rewards: [{
+				count: 8
+				id: "603BB82423BA452B"
+				item: "minecraft:bone_meal"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Compost plant scraps into bone meal. Bone meal grows crops instantly and saves hours of waiting."
+			tasks: [{
+				id: "3B8922A9165BF86B"
+				item: "minecraft:composter"
+				type: "item"
+			}]
+			title: "Composter"
+			x: 10.5d
+			y: 3.0d
+		}
+		{
+			id: "714D967A54E87044"
+			rewards: [{
+				count: 4
+				id: "4A8CDE3C146B07B8"
+				item: "minecraft:sugar_cane"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Sugar Cane grows along water. Turn it into sugar for cake and paper for books and maps."
+			tasks: [
+				{
+					count: 8L
+					id: "5EFF74FFEC5FD3B0"
+					item: { Count: 8, id: "minecraft:sugar" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6D255AB62AFE908C"
+					item: { Count: 8, id: "minecraft:paper" }
+					type: "item"
+				}
+			]
+			title: "Sugar and Paper"
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6D9F8BD5460B63B8"]
+			id: "64EE629733A68AA0"
+			rewards: [{
+				count: 8
+				id: "61ECF90B60454942"
+				item: "minecraft:torch"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Lanterns are brighter than torches and can hang from ceilings. Light your base properly."
+			tasks: [{
+				count: 4L
+				id: "042F0BE653AA7345"
+				item: { Count: 4, id: "minecraft:lantern" }
+				type: "item"
+			}]
+			title: "Lantern Light"
+			x: 1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["01A6880232DE74E4"]
+			id: "45D129A0AD95E44B"
+			rewards: [{
+				count: 4
+				id: "25EAE3F0A5649B7B"
+				item: "minecraft:cooked_porkchop"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A campfire cooks food without fuel and sends smoke signals. Place it under a hay bale for a tall plume."
+			tasks: [{
+				count: 2L
+				id: "43F5DBE53A07F358"
+				item: { Count: 2, id: "minecraft:campfire" }
+				type: "item"
+			}]
+			title: "Campfire"
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7035F56987714DC0"]
+			id: "2E91DF53B4BD18DA"
+			rewards: [{
+				count: 4
+				id: "0E39CE281391D70F"
+				item: "minecraft:apple"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Saddles are found in dungeons, mineshafts and by trading. A horse turns long walks into short trips."
+			tasks: [{
+				id: "4DEFEE13088080D5"
+				item: "minecraft:saddle"
+				type: "item"
+			}]
+			title: "Horse Power"
+			x: 4.5d
+			y: -4.5d
+		}
+	]
+	title: "Start"
+}

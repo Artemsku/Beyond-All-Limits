@@ -1,0 +1,11 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "vinery"
+	group: ""
+	id: "1F92FF85BF810ABD"
+	order_index: 5
+	quest_links: [ ]
+	quests: [ ]
+	title: "Vinery"
+}

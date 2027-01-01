@@ -1,0 +1,829 @@
+{
+	filename: "bal_elemental_studies"
+	id: "62DAC1C574BFE2EC"
+	title: "Elemental Studies"
+	icon: "minecraft:amethyst_shard"
+	group: "6616EB3BF5141AC7"
+	order_index: 40
+	quest_links: []
+	quests: [
+		{
+			id: "64817F11EE464510"
+			title: "Elemental Studies • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "63FC4AE04D00C602"
+					type: "item"
+					item: "minecraft:book"
+				}
+				{
+					id: "6C885AA0BBC7BCD8"
+					type: "item"
+					item: "minecraft:amethyst_shard"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "6D20E128A8F1379E"
+					type: "item"
+					item: "minecraft:torch"
+					count: 8
+				}
+			]
+			description: ["Keep one notebook for spell patterns and another for the cost of each cast. Test unfamiliar spells outdoors.", "Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "minecraft:amethyst_shard"
+			size: 1.3d
+		}
+		{
+			id: "6B260D3B58323294"
+			title: "Never ask a mage what's in their bag"
+			x: 2.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6EC1813679B15F00"
+					type: "advancement"
+					advancement: "ars_elemental:curio_bag"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6107D67F665D10FE"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 8
+				}
+			]
+			subtitle: "Acquire a Trinkets Pouch"
+			icon: "ars_elemental:curio_bag"
+			dependencies: ["64817F11EE464510"]
+		}
+		{
+			id: "6D3DB04875D857E2"
+			title: "Your portable arsenal"
+			x: 4.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6D93696BA7C373FF"
+					type: "advancement"
+					advancement: "ars_elemental:caster_bag"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "675F482FD08E0A0F"
+					type: "item"
+					item: "minecraft:ink_sac"
+					count: 4
+				}
+			]
+			subtitle: "Acquire a Spellcaster Bag"
+			icon: "ars_elemental:caster_bag"
+			dependencies: ["6B260D3B58323294"]
+		}
+		{
+			id: "615270C77CF58829"
+			title: "The way of Air"
+			x: 6.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6C62C22824CBACA0"
+					type: "advancement"
+					advancement: "ars_elemental:lesser_air_focus"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D9F6ABAD783B223"
+					type: "item"
+					item: "minecraft:paper"
+					count: 12
+				}
+			]
+			subtitle: "Acquire a lesser focus of Air"
+			icon: "ars_elemental:lesser_air_focus"
+			dependencies: ["6B260D3B58323294"]
+		}
+		{
+			id: "64FF6ED9E40A87DE"
+			title: "Master of Air"
+			x: 8.0d
+			y: -5.25d
+			shape: "square"
+			tasks: [
+				{
+					id: "69FCFA8140FB6C4A"
+					type: "advancement"
+					advancement: "ars_elemental:air_focus"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6BB18513EDA62756"
+					type: "item"
+					item: "minecraft:amethyst_shard"
+					count: 6
+				}
+				{
+					id: "6F02E240D57879C3"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Acquire a major focus of Air"
+			description: ["Try your first airborne cast above water. Budget mana for the landing as well as the climb."]
+			icon: "ars_elemental:air_focus"
+			dependencies: ["615270C77CF58829"]
+		}
+		{
+			id: "69CC92C976D0945A"
+			title: "It's Shulkèr, not Shulkeér"
+			x: 10.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6E42C74E6D828AAD"
+					type: "advancement"
+					advancement: "ars_elemental:levitation"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "650B6C3560BDF114"
+					type: "item"
+					item: "minecraft:book"
+					count: 3
+				}
+				{
+					id: "617BB3963C95DA51"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Use Launch + Extend Time while wearing an air focus to make a mob levitate"
+			icon: "ars_elemental:air_caster_tome"
+			dependencies: ["615270C77CF58829"]
+		}
+		{
+			id: "63FCDEBBF577083A"
+			title: "The way of Earth"
+			x: 12.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "63DB7E7E74493CB3"
+					type: "advancement"
+					advancement: "ars_elemental:lesser_earth_focus"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67D8B2CD4FEB56CC"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 8
+				}
+			]
+			subtitle: "Acquire a lesser focus of Earth"
+			icon: "ars_elemental:lesser_earth_focus"
+			dependencies: ["6B260D3B58323294"]
+		}
+		{
+			id: "6E5F9D149F0AF0FC"
+			title: "Master of Earth"
+			x: 2.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "656F1F05BFA4797D"
+					type: "advancement"
+					advancement: "ars_elemental:earth_focus"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6F00AA34E8BEA414"
+					type: "item"
+					item: "minecraft:paper"
+					count: 12
+				}
+				{
+					id: "6D3F085F24ECE75D"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Acquire a major focus of Earth"
+			icon: "ars_elemental:earth_focus"
+			dependencies: ["64817F11EE464510"]
+		}
+		{
+			id: "6E0BDD8FF4A3D559"
+			title: "The way of Fire"
+			x: 4.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "667A0B8AFD0D640D"
+					type: "advancement"
+					advancement: "ars_elemental:lesser_fire_focus"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E58D70DB344A590"
+					type: "item"
+					item: "minecraft:amethyst_shard"
+					count: 6
+				}
+			]
+			subtitle: "Acquire a lesser focus of Fire"
+			icon: "ars_elemental:lesser_fire_focus"
+			dependencies: ["64817F11EE464510"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6F25D875048B3DFF"
+			title: "Master of Fire"
+			x: 6.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "690BB873DF162C2B"
+					type: "advancement"
+					advancement: "ars_elemental:fire_focus"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A28B4C4F8CC5BD6"
+					type: "item"
+					item: "minecraft:book"
+					count: 3
+				}
+				{
+					id: "633DE522C328F716"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Acquire a major focus of Fire"
+			icon: "ars_elemental:fire_focus"
+			dependencies: ["6E0BDD8FF4A3D559"]
+		}
+		{
+			id: "6581352E535934AE"
+			title: "The way of Water"
+			x: 8.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6212092D9950D976"
+					type: "advancement"
+					advancement: "ars_elemental:lesser_water_focus"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65A39C3FF0A98BA2"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 8
+				}
+			]
+			subtitle: "Acquire a lesser focus of Water"
+			icon: "ars_elemental:lesser_water_focus"
+			dependencies: ["64817F11EE464510"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "68674BF8275E6AD6"
+			title: "Your personal submarine"
+			x: 10.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6F950AE36A648AF2"
+					type: "advancement"
+					advancement: "ars_elemental:summon_dolphin"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "631B4FF311EB2FFD"
+					type: "item"
+					item: "minecraft:ink_sac"
+					count: 4
+				}
+				{
+					id: "6F84BA9BD8EB6E3C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Summon a dolphin using Summon Steed wearing a water focus"
+			icon: "ars_elemental:water_caster_tome"
+			dependencies: ["6581352E535934AE"]
+		}
+		{
+			id: "69DFBE40FE5D8B2B"
+			title: "Master of Water"
+			x: 12.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "624CD51B6706D91B"
+					type: "advancement"
+					advancement: "ars_elemental:water_focus"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "66E2E941874DD678"
+					type: "item"
+					item: "minecraft:paper"
+					count: 12
+				}
+				{
+					id: "69DD1C0C047B28B5"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Acquire a major focus of Water"
+			icon: "ars_elemental:water_focus"
+			dependencies: ["6581352E535934AE"]
+		}
+		{
+			id: "63A70D115CF463DB"
+			title: "Blind Diversion"
+			x: 2.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6246189BE17738AC"
+					type: "advancement"
+					advancement: "hexcasting:y_u_no_cast_angy"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "68C6ED4A583C4F90"
+					type: "item"
+					item: "minecraft:book"
+					count: 3
+				}
+			]
+			subtitle: "Try to cast a spell from a scroll, but fail."
+			icon: "minecraft:blaze_powder"
+			dependencies: ["64817F11EE464510"]
+		}
+		{
+			id: "6174136248C99EA8"
+			title: "Opened Eyes"
+			x: 4.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "60269B472BA63628"
+					type: "advancement"
+					advancement: "hexcasting:opened_eyes"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6307AF3C351B4D01"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 8
+				}
+			]
+			subtitle: "Have nature take a piece of your mind in payment for a hex. What might happen if you let it have more?"
+			icon: "minecraft:ender_eye"
+			dependencies: ["63A70D115CF463DB"]
+		}
+		{
+			id: "6390D1373E8C64C0"
+			title: "Achieve Enlightenment"
+			x: 6.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6CF8BEBE4E965A95"
+					type: "advancement"
+					advancement: "hexcasting:enlightenment"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "64063399198CD702"
+					type: "item"
+					item: "minecraft:ink_sac"
+					count: 4
+				}
+				{
+					id: "6C59131F50D300B3"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Shatter a barrier by casting a hex using almost all of your health."
+			icon: "minecraft:music_disc_11"
+			dependencies: ["6174136248C99EA8"]
+		}
+		{
+			id: "6EA118228E66ACE4"
+			title: "Hexcasting Lore"
+			x: 8.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6A805D5656B23D3B"
+					type: "advancement"
+					advancement: "hexcasting:lore"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "66A76E332B952BFC"
+					type: "item"
+					item: "minecraft:paper"
+					count: 12
+				}
+				{
+					id: "6438749377005BF5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Read a Lore Fragment"
+			icon: "hexcasting:akashic_connector"
+			dependencies: ["64817F11EE464510"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6F67CA268AC04EC7"
+			title: "Waste Not..."
+			x: 10.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "63C315070F2702B1"
+					type: "advancement"
+					advancement: "hexcasting:aaa_wasteful_cast"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B2796DD32308C21"
+					type: "item"
+					item: "minecraft:amethyst_shard"
+					count: 6
+				}
+			]
+			subtitle: "Waste a large amount of media when casting a hex."
+			icon: "minecraft:glistering_melon_slice"
+			dependencies: ["64817F11EE464510"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6B01C39AAA09C6DD"
+			title: "... Want Not"
+			x: 12.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6D57946D8560E0A5"
+					type: "advancement"
+					advancement: "hexcasting:aab_big_cast"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6FBD76B468F1722C"
+					type: "item"
+					item: "minecraft:book"
+					count: 3
+				}
+			]
+			subtitle: "Cast a single spell requiring a truly huge amount of media."
+			icon: "hexcasting:charged_amethyst"
+			dependencies: ["64817F11EE464510"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6622E276450AB6B6"
+			title: "Not a Manatee"
+			x: 2.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "69F09992A8C3CE4A"
+					type: "advancement"
+					advancement: "ars_elemental:siren_charm"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6DE8E7877F545F9E"
+					type: "item"
+					item: "minecraft:ink_sac"
+					count: 4
+				}
+			]
+			subtitle: "Acquire a Siren Charm"
+			icon: "ars_elemental:siren_charm"
+			dependencies: ["64817F11EE464510"]
+		}
+		{
+			id: "64CFF2DF7B275580"
+			title: "Filled with tears of Nostalgia"
+			x: 4.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "62483CBCED003EB0"
+					type: "advancement"
+					advancement: "ars_elemental:everfull_urn"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65B1A2091E876AA9"
+					type: "item"
+					item: "minecraft:paper"
+					count: 12
+				}
+			]
+			subtitle: "Acquire an Urn of Endless Waters"
+			icon: "ars_elemental:everfull_urn"
+			dependencies: ["64817F11EE464510"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6215E445FDE75B33"
+			title: "They call me Firenando Mc Cannon"
+			x: 6.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6AC07AAAFD060FB5"
+					type: "advancement"
+					advancement: "ars_elemental:firenando_charm"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6F6A7091A914001E"
+					type: "item"
+					item: "minecraft:amethyst_shard"
+					count: 6
+				}
+			]
+			subtitle: "Acquire a Flarecannon Charm"
+			icon: "ars_elemental:firenando_charm"
+			dependencies: ["64817F11EE464510"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "69ECDAF5C97DD036"
+			title: "Feeling like a Prism"
+			x: 8.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "61C28314894F2D0C"
+					type: "advancement"
+					advancement: "ars_elemental:mirror_shield"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6DC8C2E62E063719"
+					type: "item"
+					item: "minecraft:book"
+					count: 3
+				}
+				{
+					id: "6C5F4AE37053DC03"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Reflect a spell projectile using a spell reflection shield"
+			icon: "ars_nouveau:enchanters_shield"
+			dependencies: ["64817F11EE464510"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6C012875B7076861"
+			title: "Elemental Maestro"
+			x: 10.0d
+			y: 5.25d
+			shape: "square"
+			tasks: [
+				{
+					id: "601E2ED6F42D9E24"
+					type: "advancement"
+					advancement: "ars_elemental:mark_of_mastery"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65FF18EBC96DE41B"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 8
+				}
+				{
+					id: "644487BC8EAFC427"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Combine the essences with the tribute and obtain the Mark of Mastery"
+			description: ["Put the four elemental supplies on separate pedestals before preparing the final ritual."]
+			icon: "ars_elemental:mark_of_mastery"
+			dependencies: ["64817F11EE464510"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "654075CE70F416EF"
+			title: "A corrupted summoning"
+			x: 12.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "68DE50DCD5D035FA"
+					type: "advancement"
+					advancement: "ars_elemental:necrotic_focus"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "68538FE905F4CFAA"
+					type: "item"
+					item: "minecraft:ink_sac"
+					count: 4
+				}
+			]
+			subtitle: "Acquire a Necromancy focus"
+			icon: "ars_elemental:necrotic_focus"
+			dependencies: ["64817F11EE464510"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "635FA4F11858CDC2"
+			title: "Fire and Water"
+			x: 8.0d
+			y: -6.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "64236F7DFEACAB7A"
+					type: "item"
+					item: "minecraft:blaze_powder"
+					count: 8
+				}
+				{
+					id: "6EE993EF7DE80180"
+					type: "item"
+					item: "minecraft:prismarine_crystals"
+					count: 8
+				}
+				{
+					id: "676380D3B4D4F6B2"
+					type: "item"
+					item: "ars_nouveau:source_gem"
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "6E3842B52A825DF1"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 12
+				}
+				{
+					id: "62A40E5593DA79D9"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Combine a Nether expedition and an ocean dive in one collection. Store the samples beside a source jar."
+			description: ["Milestone: Master of Air. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:amethyst_shard"
+			dependencies: ["64FF6ED9E40A87DE"]
+		}
+		{
+			id: "6197E80CE856E66F"
+			title: "Four Corners"
+			x: 10.0d
+			y: 6.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "65F7E220820BE7D9"
+					type: "item"
+					item: "minecraft:ghast_tear"
+				}
+				{
+					id: "6E033D3543BBD264"
+					type: "item"
+					item: "minecraft:heart_of_the_sea"
+				}
+				{
+					id: "6244531DDDD10196"
+					type: "item"
+					item: "minecraft:magma_cream"
+					count: 8
+				}
+				{
+					id: "654AD36BBD144E45"
+					type: "item"
+					item: "minecraft:emerald_block"
+				}
+			]
+			rewards: [
+				{
+					id: "682145760D1BA060"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 2
+				}
+				{
+					id: "653330580ADD6619"
+					type: "item"
+					item: "minecraft:name_tag"
+				}
+				{
+					id: "60ABB62AD5E7152C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Bring back one focus for each element. The heart comes from buried treasure."
+			description: ["Milestone: Elemental Maestro. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:amethyst_shard"
+			dependencies: ["6C012875B7076861"]
+		}
+	]
+}

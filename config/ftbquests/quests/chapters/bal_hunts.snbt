@@ -1,0 +1,366 @@
+{
+	filename: "bal_hunts"
+	group: ""
+	icon: "cataclysm:void_eye"
+	id: "617D7D6D6E713ACF"
+	order_index: 20
+	quest_links: []
+	quests: [
+		{
+			id: "6DABFFB44E3C1F79"
+			x: 0.0d
+			y: 0.0d
+			title: "Take the Contract"
+			subtitle: "Prepare a compass, shield and field rations. Each route ends with a confirmed boss kill."
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [
+				{
+					id: "6237F09354D204C4"
+					type: "item"
+					item: "minecraft:compass"
+				}
+				{
+					id: "6FA8BDF0EE2E0892"
+					type: "item"
+					item: "minecraft:shield"
+				}
+				{
+					id: "6EDD3D64A383F5EA"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "6D7714E1528B7CCD"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 24
+				}
+			]
+		}
+		{
+			id: "6C7F5706AC165B6D"
+			x: 2.0d
+			y: -2.0d
+			title: "Across the Void"
+			subtitle: "Craft the Void Eye. Bring bridging blocks before searching the End."
+			shape: "circle"
+			dependencies: ["6DABFFB44E3C1F79"]
+			tasks: [
+				{
+					id: "6ED300C59512D217"
+					type: "item"
+					item: "cataclysm:void_eye"
+				}
+			]
+			rewards: [
+				{
+					id: "636482B48F087EB0"
+					type: "item"
+					item: "minecraft:ender_pearl"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "6256C0E21D7CD856"
+			x: 4.0d
+			y: -2.0d
+			title: "The Gatekeeper"
+			subtitle: "Defeat an Ender Golem inside the ruined citadel. Leave space to dodge."
+			shape: "circle"
+			dependencies: ["6C7F5706AC165B6D"]
+			tasks: [
+				{
+					id: "623F5E07754CF838"
+					type: "kill"
+					entity: "cataclysm:ender_golem"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "6F506B0799A8DA66"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 2
+				}
+				{
+					id: "680B1921258FC098"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "6077E8E5F4428F53"
+			x: 6.0d
+			y: -2.0d
+			title: "The Last Guard"
+			subtitle: "Defeat the Ender Guardian. Keep moving when the ground beneath you changes."
+			shape: "square"
+			dependencies: ["6256C0E21D7CD856"]
+			tasks: [
+				{
+					id: "60CF183C84B83A3D"
+					type: "kill"
+					entity: "cataclysm:ender_guardian"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "6ED595BC8145554A"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 3
+				}
+				{
+					id: "6C9822C471029B93"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+		}
+		{
+			id: "6490342AD8968B3F"
+			x: 2.0d
+			y: 0.0d
+			title: "A Trail of Ash"
+			subtitle: "Bring the Monstrous Eye into the Nether. Mark a return route before the fight."
+			shape: "circle"
+			dependencies: ["6DABFFB44E3C1F79"]
+			tasks: [
+				{
+					id: "68BFA4451CAE5B4C"
+					type: "item"
+					item: "cataclysm:monstrous_eye"
+				}
+			]
+			rewards: [
+				{
+					id: "6D0FE9FF4921C6EF"
+					type: "item"
+					item: "minecraft:obsidian"
+					count: 10
+				}
+			]
+		}
+		{
+			id: "66A8A6AEE6661914"
+			x: 4.0d
+			y: 0.0d
+			title: "The Black Forge"
+			subtitle: "Defeat the Netherite Monstrosity. Fight away from the lava pools when possible."
+			shape: "circle"
+			dependencies: ["6490342AD8968B3F"]
+			tasks: [
+				{
+					id: "6066E7B25C0D3B5A"
+					type: "kill"
+					entity: "cataclysm:netherite_monstrosity"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "6350C626244D17E4"
+					type: "item"
+					item: "minecraft:ancient_debris"
+					count: 2
+				}
+				{
+					id: "6B78BA918EF667BF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "692AC660B41C08FE"
+			x: 6.0d
+			y: 0.0d
+			title: "Into the Arena"
+			subtitle: "Find the Burning Arena with a Flame Eye and defeat Ignis. Carry spare healing."
+			shape: "square"
+			dependencies: ["66A8A6AEE6661914"]
+			tasks: [
+				{
+					id: "6F0058B574EB327A"
+					type: "kill"
+					entity: "cataclysm:ignis"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "60A253CCFF4E25CF"
+					type: "item"
+					item: "minecraft:netherite_scrap"
+					count: 3
+				}
+				{
+					id: "661C5B9BB8D38D83"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+			]
+		}
+		{
+			id: "671C715A204E38DD"
+			x: 2.0d
+			y: 2.0d
+			title: "Sound the Depths"
+			subtitle: "Build the Abyss Eye. Prepare water breathing and a way to see underwater."
+			shape: "circle"
+			dependencies: ["6DABFFB44E3C1F79"]
+			tasks: [
+				{
+					id: "650D6D0FE5BBED2A"
+					type: "item"
+					item: "cataclysm:abyss_eye"
+				}
+			]
+			rewards: [
+				{
+					id: "6AD6BD2609A2708E"
+					type: "item"
+					item: "minecraft:prismarine_crystals"
+					count: 12
+				}
+			]
+		}
+		{
+			id: "6F5B0539003A7DBB"
+			x: 4.0d
+			y: 2.0d
+			title: "Temple Patrol"
+			subtitle: "Hunt five Deeplings. Watch your air supply between rooms."
+			shape: "circle"
+			dependencies: ["671C715A204E38DD"]
+			tasks: [
+				{
+					id: "639DD12828963A74"
+					type: "kill"
+					entity: "cataclysm:deepling"
+					value: 5
+				}
+			]
+			rewards: [
+				{
+					id: "606397E1CA537D57"
+					type: "item"
+					item: "minecraft:nautilus_shell"
+					count: 3
+				}
+				{
+					id: "6EF50F0CF8688A67"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "682C1983AA1024CB"
+			x: 6.0d
+			y: 2.0d
+			title: "Under Pressure"
+			subtitle: "Defeat the Leviathan. Clear a retreat route before calling it into the chamber."
+			shape: "square"
+			dependencies: ["6F5B0539003A7DBB"]
+			tasks: [
+				{
+					id: "61BD3904880DB4DF"
+					type: "kill"
+					entity: "cataclysm:the_leviathan"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "61AB43B06CBF166E"
+					type: "item"
+					item: "minecraft:heart_of_the_sea"
+				}
+				{
+					id: "6BE03285480C57B4"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+			]
+		}
+		{
+			id: "6579B48CF78085BF"
+			x: 8.0d
+			y: 0.0d
+			title: "The Fourth Map"
+			subtitle: "The three routes meet in the desert. Prepare a Desert Eye and a fresh supply of food."
+			shape: "hexagon"
+			dependencies: ["6077E8E5F4428F53", "692AC660B41C08FE", "682C1983AA1024CB"]
+			tasks: [
+				{
+					id: "60A0F36CF5AD43FB"
+					type: "item"
+					item: "cataclysm:desert_eye"
+				}
+				{
+					id: "6DA1C0735068EFE2"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 12
+				}
+			]
+			rewards: [
+				{
+					id: "6561191D17F37D36"
+					type: "item"
+					item: "minecraft:totem_of_undying"
+				}
+				{
+					id: "63BD6C0A64BA1961"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+		}
+		{
+			id: "68FD4B6B99A7CABC"
+			x: 10.0d
+			y: 0.0d
+			title: "The Buried King"
+			subtitle: "Defeat the Ancient Remnant. Leave room to run when it charges."
+			shape: "diamond"
+			size: 1.4d
+			dependencies: ["6579B48CF78085BF"]
+			tasks: [
+				{
+					id: "601D2153E6866687"
+					type: "kill"
+					entity: "cataclysm:ancient_remnant"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "6EDF503446F649C5"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+				}
+				{
+					id: "6158C11FC7CE11A3"
+					type: "item"
+					item: "minecraft:enchanted_golden_apple"
+				}
+				{
+					id: "61F70AF7A664C0FA"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+	]
+	title: "Cataclysm • Bounty Board"
+}

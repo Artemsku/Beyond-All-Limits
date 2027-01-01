@@ -1,0 +1,321 @@
+{
+	filename: "bal_power_after_dark"
+	id: "6EC324B9D9CA49C3"
+	title: "Power After Dark"
+	icon: "powah:energizing_orb"
+	group: "61FFF69D318A78C6"
+	order_index: 22
+	quest_links: []
+	quests: [
+		{
+			id: "65AC0C9E813B310E"
+			title: "No Grid, No Problem"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "626C273BB2FF4FD0"
+					type: "item"
+					item: "powah:thermo_generator_starter"
+				}
+				{
+					id: "64D83B8797866EEE"
+					type: "item"
+					item: "minecraft:water_bucket"
+				}
+			]
+			rewards: [
+				{
+					id: "691125CFC35FBB94"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 8
+				}
+			]
+			subtitle: "Choose a passive heat source under the generator. Supply water before connecting the first load."
+			size: 1.3d
+		}
+		{
+			id: "666A1DBCC0ADCEE0"
+			title: "Stored Sunshine"
+			x: 2.0d
+			y: -1.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6609808A2B1E0F8C"
+					type: "item"
+					item: "powah:solar_panel_basic"
+				}
+				{
+					id: "6C8427155AF61ED7"
+					type: "item"
+					item: "powah:battery_basic"
+				}
+			]
+			rewards: [
+				{
+					id: "6A5B294EBE58B6E1"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 12
+				}
+			]
+			subtitle: "Set the panel under open sky. Disconnect it after sunset and see which machines still run."
+			dependencies: ["65AC0C9E813B310E"]
+		}
+		{
+			id: "655D9CB98CB630D9"
+			title: "Remote Relay"
+			x: 4.0d
+			y: -1.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "61518880128A1DF3"
+					type: "item"
+					item: "powah:ender_gate_basic"
+					count: 2
+				}
+				{
+					id: "614DBE7BA8BA5916"
+					type: "item"
+					item: "powah:ender_cell_basic"
+				}
+			]
+			rewards: [
+				{
+					id: "65455CAC62121D19"
+					type: "item"
+					item: "minecraft:ender_pearl"
+					count: 4
+				}
+			]
+			subtitle: "Use matching channels for the transmitter and receiver. Keep a second channel free for testing."
+			dependencies: ["666A1DBCC0ADCEE0"]
+		}
+		{
+			id: "6DE4947B6397424F"
+			title: "Lightning Bench"
+			x: 2.0d
+			y: 1.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "68D037CD61E75607"
+					type: "item"
+					item: "powah:energizing_orb"
+				}
+				{
+					id: "6BEFB99A06C1A6C2"
+					type: "item"
+					item: "powah:energizing_rod_basic"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "6E34330B07FC01E2"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 5
+				}
+			]
+			subtitle: "Aim two rods at one orb. Keep the output clear so the next ingredients cannot mix with it."
+			dependencies: ["65AC0C9E813B310E"]
+		}
+		{
+			id: "6F8350052EAFFA1E"
+			title: "Gold into Steel"
+			x: 4.0d
+			y: 1.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "62EEC47691CF1385"
+					type: "item"
+					item: "powah:steel_energized"
+					count: 12
+				}
+			]
+			rewards: [
+				{
+					id: "6E62089667266108"
+					type: "item"
+					item: "minecraft:quartz"
+					count: 12
+				}
+			]
+			subtitle: "Charge six pairs of iron and gold. Gather the whole batch before spending it on upgrades."
+			dependencies: ["6DE4947B6397424F"]
+		}
+		{
+			id: "67A680A35BB1F790"
+			title: "Heat Treatment"
+			x: 6.0d
+			y: 0.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "62AFC7A2852729C7"
+					type: "item"
+					item: "powah:crystal_blazing"
+					count: 8
+				}
+				{
+					id: "65AA748ECD156AD6"
+					type: "kill"
+					entity: "minecraft:blaze"
+					value: 4
+				}
+			]
+			rewards: [
+				{
+					id: "6B1BAD648041F379"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 8
+				}
+			]
+			subtitle: "Return from the fortress with rods to spare. Energize the powder in small batches."
+			dependencies: ["655D9CB98CB630D9", "6F8350052EAFFA1E"]
+		}
+		{
+			id: "61413EFA7AA8A299"
+			title: "A Blue Spark"
+			x: 8.0d
+			y: -1.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6A1ADC37A8E0A074"
+					type: "item"
+					item: "powah:crystal_niotic"
+					count: 4
+				}
+				{
+					id: "699FF9CC33C03DC6"
+					type: "item"
+					item: "powah:battery_hardened"
+				}
+			]
+			rewards: [
+				{
+					id: "6B67074E91C5B74A"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 6
+				}
+			]
+			subtitle: "Reserve a battery for the energizing rods. Run a diamond through and watch the stored charge fall."
+			dependencies: ["67A680A35BB1F790"]
+		}
+		{
+			id: "6C912DA38CC35C1F"
+			title: "Green Shift"
+			x: 8.0d
+			y: 1.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "65B361F214423360"
+					type: "item"
+					item: "powah:crystal_spirited"
+					count: 4
+				}
+				{
+					id: "6AA8596983B00FED"
+					type: "item"
+					item: "powah:energizing_rod_niotic"
+				}
+			]
+			rewards: [
+				{
+					id: "6A76C045A0DAD83A"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 2
+				}
+			]
+			subtitle: "Test a faster rod on emeralds. If power falls behind, buffer it between cycles."
+			dependencies: ["67A680A35BB1F790"]
+		}
+		{
+			id: "67B638B3B68C6014"
+			title: "Redline"
+			x: 10.0d
+			y: 0.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "6394B7B8C5B86F43"
+					type: "item"
+					item: "powah:crystal_nitro"
+					count: 4
+				}
+				{
+					id: "6457151B766F02E0"
+					type: "kill"
+					entity: "minecraft:wither"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "6CF9FC245933AB26"
+					type: "item"
+					item: "minecraft:netherite_scrap"
+					count: 2
+				}
+				{
+					id: "6686D316476EAAE9"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			subtitle: "Defeat a Wither after accepting this order. Check the orb recipe before committing your star."
+			dependencies: ["61413EFA7AA8A299", "6C912DA38CC35C1F"]
+		}
+		{
+			id: "665401030A3497D1"
+			title: "Night Train"
+			x: 12.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6D328FBBE9A90A35"
+					type: "item"
+					item: "powah:battery_nitro"
+				}
+				{
+					id: "6C731C99A5AE0A19"
+					type: "item"
+					item: "createaddition:electric_motor"
+				}
+				{
+					id: "61C67136FAEFC1AB"
+					type: "item"
+					item: "create:track"
+					count: 32
+				}
+			]
+			rewards: [
+				{
+					id: "6E55DFCD2581491B"
+					type: "item"
+					item: "minecraft:diamond_block"
+				}
+				{
+					id: "6DDA6B038A4F6C9B"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			subtitle: "Pack a top-tier battery and a portable rail workshop. Field test the motor away from the mains."
+			dependencies: ["67B638B3B68C6014"]
+			size: 1.3d
+		}
+	]
+}

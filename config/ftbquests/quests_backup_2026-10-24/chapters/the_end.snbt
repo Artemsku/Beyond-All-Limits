@@ -1,0 +1,49 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_end"
+	group: ""
+	id: "4B40017E814B022D"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "58F35A7B6C8821EF"
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				dimension: "minecraft:the_end"
+				id: "479526F4367B1A79"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["58F35A7B6C8821EF"]
+			id: "2EE990867AC18209"
+			rewards: [
+				{
+					id: "5900A8622F90F46E"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+				{
+					count: 10
+					id: "4A7DB0787D5CDCA0"
+					item: "draconicevolution:draconium_dust"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				id: "07BF5AD7C089B073"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+	]
+	title: "The End"
+}

@@ -1,0 +1,916 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "immersive_engineering"
+	group: ""
+	icon: {
+		Count: 1
+		id: "immersiveengineering:hammer"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "726A8749437DA46C"
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			id: "74F8FD6451EAC2AF"
+			rewards: [{
+				id: "2C7100ED8870552A"
+				item: "minecraft:book"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.3d
+			subtitle: "The Engineer's Manual explains every multiblock in the mod. Craft it first - you will need it."
+			tasks: [{
+				id: "2726C601442C2896"
+				item: "immersiveengineering:manual"
+				type: "item"
+			}]
+			title: "Engineer's Manual"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["74F8FD6451EAC2AF"]
+			id: "0C8B43F0EE53672A"
+			rewards: [{
+				count: 8
+				id: "1CDB663B3DECA526"
+				item: "minecraft:clay_ball"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Coke Bricks are baked from clay, sand and gravel. You will need a lot of them."
+			tasks: [{
+				count: 3L
+				id: "60D385DC965C44A2"
+				item: { Count: 3, id: "immersiveengineering:cokebrick" }
+				type: "item"
+			}]
+			title: "Coke Brick"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C8B43F0EE53672A"]
+			id: "3324751AE6AAECE8"
+			title: "Coke Oven"
+			subtitle: "Follow the multiblock diagram in the manual. Form the Coke Oven with the hammer to earn its advancement."
+			x: 4.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.2d
+			tasks: [
+				{
+					id: "60317FD82B887CA2"
+					type: "advancement"
+					advancement: "immersiveengineering:main/mb_cokeoven"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "781C25A1E0B42136"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+				{
+					id: "67FA09E167848290"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			dependencies: ["3324751AE6AAECE8"]
+			id: "10718D6836BBA748"
+			title: "Blast Furnace"
+			subtitle: "Follow the multiblock diagram in the manual. Form the Blast Furnace with the hammer to earn its advancement."
+			x: 6.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.3d
+			tasks: [
+				{
+					id: "50EC1631CFCEF3A2"
+					type: "advancement"
+					advancement: "immersiveengineering:main/mb_blastfurnace"
+					criterion: ""
+				}
+				{
+					id: "4C1562C1AF83D1EB"
+					type: "item"
+					item: "immersiveengineering:hammer"
+				}
+			]
+			rewards: [
+				{
+					id: "6471A3189AA93AE2"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+				{
+					id: "6872F79A5223FC4B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			dependencies: ["10718D6836BBA748"]
+			id: "19FCC77BE9ABB68C"
+			rewards: [{
+				count: 2
+				id: "42391C6E23AC61DB"
+				item: "immersiveengineering:plate_steel"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "IE steel unlocks the workbench, power lines and every heavy machine in the mod."
+			tasks: [{
+				count: 4L
+				id: "2C7016679B2E4D7E"
+				item: { Count: 4, id: "immersiveengineering:ingot_steel" }
+				type: "item"
+			}]
+			title: "Steel"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["74F8FD6451EAC2AF"]
+			id: "6200806C5272811C"
+			rewards: [{
+				id: "513FA56269A67FFF"
+				item: {
+					Count: 1
+					id: "immersiveengineering:hammer"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Workbench crafts IE components and blueprints. The Hammer is your universal wrench."
+			tasks: [{
+				id: "0CD1560869A9E042"
+				item: "immersiveengineering:workbench"
+				type: "item"
+			}]
+			title: "Engineer's Workbench"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["19FCC77BE9ABB68C"]
+			id: "368070C301BB10EB"
+			title: "Metal Press"
+			subtitle: "Follow the multiblock diagram in the manual. Form the Metal Press with the hammer to earn its advancement."
+			x: 12.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.2d
+			tasks: [
+				{
+					id: "072AA2250CFE3019"
+					type: "advancement"
+					advancement: "immersiveengineering:multiblocks/mb_metalpress"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4B3DCFA2FF60D783"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+				{
+					id: "661AADF1399BE799"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			dependencies: ["19FCC77BE9ABB68C"]
+			id: "7540CC356068DD82"
+			title: "Crusher"
+			subtitle: "Follow the multiblock diagram in the manual. Form the Crusher with the hammer to earn its advancement."
+			x: 14.0d
+			y: 0.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "2C323FF071E4DEC0"
+					type: "advancement"
+					advancement: "immersiveengineering:multiblocks/mb_crusher"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4C0CDB720EEA88BF"
+					type: "item"
+					item: "immersiveengineering:ingot_steel"
+					count: 4
+				}
+				{
+					id: "6CB4D18B55C1E29B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "5FD02687FFF7BA01"
+			title: "Excavator"
+			subtitle: "Follow the multiblock diagram in the manual. Form the Excavator with the hammer to earn its advancement."
+			x: 16.0d
+			y: 0.0d
+			dependencies: ["7540CC356068DD82"]
+			shape: "square"
+			size: 1.4d
+			tasks: [
+				{
+					id: "25C1FEE322409FC3"
+					type: "advancement"
+					advancement: "immersiveengineering:multiblocks/mb_excavator"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7FE749F44F0D75BE"
+					type: "item"
+					item: "immersiveengineering:ingot_steel"
+					count: 4
+				}
+				{
+					id: "6FB02A23E73D527C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			dependencies: ["7540CC356068DD82"]
+			id: "49F7A61B05C3DC82"
+			title: "Arc Furnace"
+			subtitle: "Follow the multiblock diagram in the manual. Form the Arc Furnace with the hammer to earn its advancement."
+			x: 18.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.2d
+			tasks: [
+				{
+					id: "6656D87157780EF6"
+					type: "advancement"
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "68C7B471EC624DDC"
+					type: "item"
+					item: "immersiveengineering:ingot_steel"
+					count: 4
+				}
+				{
+					id: "6D51AAA10D5B8B37"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			dependencies: ["368070C301BB10EB"]
+			id: "5428C09A23766164"
+			title: "Assembler Kit"
+			subtitle: "Gather these parts first. Use the manual for the complete structure and orientation."
+			x: 20.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.2d
+			tasks: [
+				{
+					id: "45DDD83A49662C6A"
+					type: "item"
+					item: "immersiveengineering:conveyor_basic"
+					count: 4
+				}
+				{
+					id: "67DB27347738D5F9"
+					type: "item"
+					item: "immersiveengineering:component_iron"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "584C2AF4F6DDD507"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+				{
+					id: "6D420438196A7CD8"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			dependencies: ["74F8FD6451EAC2AF"]
+			id: "4F19888887FE7B0C"
+			rewards: [{
+				count: 4
+				id: "6DA4CA68B2FA8728"
+				item: "immersiveengineering:windmill_blade"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Windmills produce rotational power. Place them high and let the sails do the work."
+			tasks: [{
+				id: "660A6DFD27A26FA2"
+				item: "immersiveengineering:windmill"
+				type: "item"
+			}]
+			title: "Windmill"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["74F8FD6451EAC2AF"]
+			id: "711FF24AE3D2F1BF"
+			rewards: [{
+				count: 4
+				id: "54954FAC57F0C0F3"
+				item: "immersiveengineering:hemp_fiber"
+				type: "item"
+			}]
+			subtitle: "The IE Water Wheel is built from segments in flowing water. Cheap power for early machines."
+			tasks: [{
+				count: 3L
+				id: "2B9229F159223A92"
+				item: { Count: 3, id: "immersiveengineering:waterwheel_segment" }
+				type: "item"
+			}]
+			title: "Water Wheel"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["19FCC77BE9ABB68C"]
+			id: "45B355BD805F1373"
+			rewards: [{
+				count: 4
+				id: "0FE16D8F77425EA5"
+				item: "immersiveengineering:wire_copper"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Generates power from a temperature difference. Put a hot block on one side and a cold one on the other."
+			tasks: [{
+				id: "7D69E551698662F5"
+				item: "immersiveengineering:thermoelectric_generator"
+				type: "item"
+			}]
+			title: "Thermoelectric Generator"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1889606B0012E524"]
+			id: "38C1E2DE83C3CD94"
+			shape: "square"
+			subtitle: "The Charging Station fills IE tools and the Powerpack from your power grid."
+			tasks: [{
+				id: "173D9ED479B29F61"
+				item: "immersiveengineering:charging_station"
+				type: "item"
+			}]
+			title: "Charging Station"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["38C1E2DE83C3CD94"]
+			id: "15893D7FB9737CCC"
+			shape: "square"
+			subtitle: "A wearable battery for the Railgun and other IE tools. Charge it at a Charging Station."
+			tasks: [{
+				id: "4BFC936539213346"
+				item: "immersiveengineering:powerpack"
+				type: "item"
+			}]
+			title: "Powerpack"
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["15893D7FB9737CCC"]
+			id: "4B4DB6130BA75658"
+			shape: "square"
+			subtitle: "The Tesla Coil zaps anything that gets too close. A very effective mob defence."
+			tasks: [{
+				id: "6DE5AB8AA88772E1"
+				item: "immersiveengineering:tesla_coil"
+				type: "item"
+			}]
+			title: "Tesla Coil"
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1889606B0012E524"]
+			id: "4E1024F7F7FDB8EA"
+			title: "Ground the Tower"
+			subtitle: "Gather these parts first. Use the manual for the complete structure and orientation."
+			x: 14.0d
+			y: 1.5d
+			shape: "square"
+			size: 1.2d
+			tasks: [
+				{
+					id: "6644A9A34CAAB0ED"
+					type: "item"
+					item: "minecraft:copper_block"
+					count: 4
+				}
+				{
+					id: "6AE99255F310A36B"
+					type: "item"
+					item: "minecraft:lightning_rod"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "6DA35864693C553A"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+				{
+					id: "6D5B3714D961CB5F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			dependencies: ["74F8FD6451EAC2AF"]
+			id: "1889606B0012E524"
+			rewards: [{
+				count: 4
+				id: "71A655CCDB046207"
+				item: "immersiveengineering:wire_electrum"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Capacitors buffer energy for your network. Upgrade to MV and HV as your machines grow."
+			tasks: [{
+				id: "4A72FCDF66EAD14E"
+				item: "immersiveengineering:capacitor_lv"
+				type: "item"
+			}]
+			title: "LV Capacitor"
+			x: 16.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["74F8FD6451EAC2AF"]
+			id: "444FBDF7EB749C8C"
+			rewards: [{
+				count: 4
+				id: "7D61E07761184ABB"
+				item: "immersiveengineering:hemp_fiber"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Hemp makes fabric, rope and improved blasting wire. Grow it like any other crop."
+			tasks: [{
+				count: 8L
+				id: "3774FAB3D16ADC7E"
+				item: { Count: 8, id: "immersiveengineering:hemp_fiber" }
+				type: "item"
+			}]
+			title: "Hemp"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			id: "0E53510531F61FA4"
+			title: "Squeezer"
+			subtitle: "Follow the multiblock diagram in the manual. Form the Squeezer with the hammer to earn its advancement."
+			x: 4.0d
+			y: -1.5d
+			dependencies: ["444FBDF7EB749C8C"]
+			tasks: [
+				{
+					id: "399F9634BC20FE26"
+					type: "advancement"
+					advancement: "immersiveengineering:multiblocks/mb_squeezer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3579EE379A1B38A2"
+					type: "item"
+					item: "immersiveengineering:ingot_steel"
+					count: 4
+				}
+				{
+					id: "6F206ADE9F4FE8A1"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			dependencies: ["444FBDF7EB749C8C"]
+			id: "0C9A40C621C42221"
+			title: "Fermenter"
+			subtitle: "Follow the multiblock diagram in the manual. Form the Fermenter with the hammer to earn its advancement."
+			x: 6.0d
+			y: -1.5d
+			shape: "square"
+			tasks: [
+				{
+					id: "32EB510F8A785752"
+					type: "advancement"
+					advancement: "immersiveengineering:multiblocks/mb_fermenter"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A873D1722F7BAF6"
+					type: "item"
+					item: "immersiveengineering:ingot_steel"
+					count: 4
+				}
+				{
+					id: "609DB152F51BF997"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			dependencies: ["0E53510531F61FA4", "0C9A40C621C42221"]
+			id: "2EE621DCFFFD725E"
+			title: "Refinery"
+			subtitle: "Follow the multiblock diagram in the manual. Form the Refinery with the hammer to earn its advancement."
+			x: 8.0d
+			y: -1.5d
+			shape: "square"
+			size: 1.2d
+			tasks: [
+				{
+					id: "0BF3D3F9E96A386B"
+					type: "advancement"
+					advancement: "immersiveengineering:multiblocks/mb_refinery"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "672E22DFC76A75A9"
+					type: "item"
+					item: "immersiveengineering:ingot_steel"
+					count: 4
+				}
+				{
+					id: "6CE09CC2C6049235"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "67B9FA8174E848F5"
+			title: "Diesel Generator"
+			subtitle: "Follow the multiblock diagram in the manual. Form the Diesel Generator with the hammer to earn its advancement."
+			x: 10.0d
+			y: -1.5d
+			dependencies: ["2EE621DCFFFD725E"]
+			shape: "diamond"
+			size: 1.3d
+			tasks: [
+				{
+					id: "39C7626803A204EC"
+					type: "advancement"
+					advancement: "immersiveengineering:multiblocks/mb_dieselgen"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "40DDE3849C8D51FB"
+					type: "item"
+					item: "immersiveengineering:ingot_steel"
+					count: 4
+				}
+				{
+					id: "60B205D235FAB157"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			dependencies: ["6200806C5272811C"]
+			id: "71A783FB750A13E4"
+			title: "Bottling Kit"
+			subtitle: "Gather these parts first. Use the manual for the complete structure and orientation."
+			x: 12.0d
+			y: -1.5d
+			shape: "square"
+			tasks: [
+				{
+					id: "0A7B4A803085ACEF"
+					type: "item"
+					item: "immersiveengineering:conveyor_basic"
+					count: 2
+				}
+				{
+					id: "6621CA55D31B4B79"
+					type: "item"
+					item: "immersiveengineering:fluid_pipe"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "563CDE9B1C11D742"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+				{
+					id: "6EA25DF7A62734C8"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			dependencies: ["71A783FB750A13E4"]
+			id: "7B48FE090431109C"
+			rewards: [{
+				count: 8
+				id: "74CA3BCD01E0E4D9"
+				item: "minecraft:glass"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Garden Cloche grows crops indoors, fast. Give it water, power and a light."
+			tasks: [{
+				id: "1745BFED42B6CFD1"
+				item: "immersiveengineering:cloche"
+				type: "item"
+			}]
+			title: "Garden Cloche"
+			x: 14.0d
+			y: -1.5d
+		}
+		{
+			id: "770F8584D5A7FD79"
+			title: "Silo"
+			subtitle: "Follow the multiblock diagram in the manual. Form the Silo with the hammer to earn its advancement."
+			x: 16.0d
+			y: -1.5d
+			dependencies: ["7B48FE090431109C"]
+			shape: "square"
+			tasks: [
+				{
+					id: "2C28CB719E38AC12"
+					type: "advancement"
+					advancement: "immersiveengineering:multiblocks/mb_silo"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "64DA42D4223A6B18"
+					type: "item"
+					item: "immersiveengineering:ingot_steel"
+					count: 4
+				}
+				{
+					id: "6E9110E7A6E4EC5D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			dependencies: ["6200806C5272811C"]
+			id: "192581763F838AA4"
+			rewards: [{
+				count: 16
+				id: "6BC8E45F9A335124"
+				item: "immersiveengineering:casull"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The IE Revolver uses IE cartridges and can be upgraded with a bayonet, magazine or electro attachment."
+			tasks: [{
+				id: "1BA06EF6EDE94B48"
+				item: "immersiveengineering:revolver"
+				type: "item"
+			}]
+			title: "Revolver"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["192581763F838AA4"]
+			id: "7EC6D26BF74915EE"
+			rewards: [{
+				id: "42675ED6CE3166B0"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "The Railgun fires a single devastating shot. It needs a charged Powerpack to fire."
+			tasks: [{
+				id: "7D9D445C00024047"
+				item: "immersiveengineering:railgun"
+				type: "item"
+			}]
+			title: "Railgun"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7EC6D26BF74915EE"]
+			id: "21955366C1A6AA4A"
+			rewards: [{
+				count: 4
+				id: "4B5B2002141AA1F3"
+				item: "immersiveengineering:plate_steel"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "IE steel armour is tougher than iron and lighter than diamond. A solid mid-game set."
+			tasks: [{
+				id: "5D5796F73CA26D4E"
+				item: {
+					Count: 1
+					id: "immersiveengineering:armor_steel_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Steel Armor"
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6200806C5272811C"]
+			id: "7B10598B743C3384"
+			rewards: [{
+				id: "46FB5DD9CBFB4B7D"
+				item: {
+					Count: 1
+					id: "immersiveengineering:hammer"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Toolbox holds tools and supplies. It can be placed in the world and picked up with its contents."
+			tasks: [{
+				id: "64AB5778CDCA7CAF"
+				item: "immersiveengineering:toolbox"
+				type: "item"
+			}]
+			title: "Toolbox"
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2EE621DCFFFD725E"]
+			id: "73B76DE6B6D92274"
+			rewards: [{
+				count: 8
+				id: "773A1D3CD69C2AEA"
+				item: "immersiveengineering:fluid_pipe"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Fluid Pump lifts oil and other liquids out of the ground. Pipe it straight into your Refinery."
+			tasks: [{
+				id: "6AB1B7425B089A34"
+				item: "immersiveengineering:fluid_pump"
+				type: "item"
+			}]
+			title: "Fluid Pump"
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["192581763F838AA4"]
+			id: "7813BE3DB631A9A7"
+			rewards: [{
+				count: 16
+				id: "7AFD32A9C4BBB7D1"
+				item: "immersiveengineering:casull"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Gun Turret defends a base on its own. Give it ammunition and a power connection."
+			tasks: [{
+				id: "3CDFD00D91278EC8"
+				item: "immersiveengineering:turret_gun"
+				type: "item"
+			}]
+			title: "Gun Turret"
+			x: 16.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6200806C5272811C"]
+			id: "269485D37019BE1D"
+			rewards: [{
+				count: 4
+				id: "73F1AE88934F365D"
+				item: "immersiveengineering:fluid_pipe"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Chemical Thrower sprays liquids - water on fires, poison on mobs. It holds a surprising amount."
+			tasks: [{
+				id: "17FB8FD53BD04AE0"
+				item: "immersiveengineering:chemthrower"
+				type: "item"
+			}]
+			title: "Chemical Thrower"
+			x: 18.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6200806C5272811C"]
+			id: "5FCE78B577C669B3"
+			rewards: [{
+				id: "0BECF7B774D01D8A"
+				item: "immersiveengineering:drillhead_steel"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Mining Drill chews through stone when charged. Swap the head for different materials and speeds."
+			tasks: [{
+				id: "6AF8B0ACDB6DF253"
+				item: "immersiveengineering:drill"
+				type: "item"
+			}]
+			title: "Mining Drill"
+			x: 20.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6200806C5272811C"]
+			id: "54A009B9290C7955"
+			rewards: [{
+				count: 4
+				id: "725D921ECE2D0D3B"
+				item: "immersiveengineering:stick_steel"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Buzzsaw fells whole trees and cuts through mobs. A very loud, very effective tool."
+			tasks: [{
+				id: "04073403B17442F1"
+				item: "immersiveengineering:buzzsaw"
+				type: "item"
+			}]
+			title: "Buzzsaw"
+			x: 22.0d
+			y: 4.5d
+		}
+	]
+	title: "Immersive Engineering"
+}

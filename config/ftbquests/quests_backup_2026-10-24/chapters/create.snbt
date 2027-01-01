@@ -1,0 +1,72 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create"
+	group: ""
+	id: "43E7337FEC53727B"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6D9F8BD5460B63B8"]
+			id: "393FEC02E3B447BD"
+			rewards: [{
+				count: 5
+				id: "200DED5696606DA7"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "2EE9422DE41EF7A5"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["393FEC02E3B447BD"]
+			id: "79D9E478315B5EB6"
+			rewards: [{
+				count: 2
+				id: "42A7D4E799E08A70"
+				item: "create:andesite_casing"
+				type: "item"
+			}]
+			tasks: [{
+				count: 2L
+				id: "02ECBFCE17715D9D"
+				item: { Count: 2, id: "create:andesite_casing" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["79D9E478315B5EB6"]
+			id: "5E24F8E34633303D"
+			rewards: [
+				{
+					id: "4C7133F6194E08E1"
+					item: "create:cogwheel"
+					type: "item"
+				}
+				{
+					id: "18DE25150AA5839E"
+					item: "create:large_cogwheel"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "45C74CFC05539B3A"
+				item: "create:water_wheel"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+	title: "Create"
+}

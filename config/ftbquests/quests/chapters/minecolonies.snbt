@@ -1,0 +1,546 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "minecolonies"
+	group: ""
+	icon: "minecolonies:blockhuttownhall"
+	id: "60F779314AC1D319"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6D9F8BD5460B63B8"]
+			id: "143E19FFA7DC2335"
+			rewards: [{
+				id: "1286F41B9084CB9B"
+				item: "minecraft:gold_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			subtitle: "Craft a Supply Camp or Supply Ship and place it on the ground to found your colony.\nThe Build Tool you receive is used to place every building."
+			tasks: [{
+				advancement: "minecolonies:minecolonies/root"
+				criterion: ""
+				id: "611F1C30556BEE5F"
+				type: "advancement"
+			}]
+			title: "A Place to Call Home"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "53075B0F31252CE5"
+			rewards: [{
+				count: 16
+				id: "40387E1272DFD3A4"
+				item: "minecraft:oak_planks"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Right-click the ground with the Build Tool to place the Town Hall. Choose a style you like - it defines the look of the whole colony."
+			tasks: [{
+				advancement: "minecolonies:minecolonies/place_townhall"
+				criterion: ""
+				id: "685CA3CD544F246C"
+				type: "advancement"
+			}]
+			title: "The Heart of the Colony"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["53075B0F31252CE5"]
+			id: "31CC6BAC99F62CD7"
+			rewards: [{
+				count: 8
+				id: "66CAF455125DDBCA"
+				item: "minecraft:bread"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Place the Builder's Hut and hire a Builder. Nothing gets built without them."
+			tasks: [{
+				id: "2D7BB48AD2CE4B25"
+				item: "minecolonies:blockhutbuilder"
+				type: "item"
+			}]
+			title: "Builder's Hut"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "381D073CDF9A1775"
+			rewards: [
+				{
+					count: 16
+					id: "3F9E9FA66299DFE1"
+					item: "minecraft:stone_bricks"
+					type: "item"
+				}
+				{
+					id: "6F41B39E5C4699C3"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Fulfil the Builder's requests until their hut is finished. Now you can build everything else."
+			tasks: [{
+				advancement: "minecolonies:minecolonies/build_builder"
+				criterion: ""
+				id: "73A7B03DA1020EF0"
+				type: "advancement"
+			}]
+			title: "The Builder Begins"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "427506FDF890374D"
+			rewards: [{
+				count: 8
+				id: "627CD7065B82DEC6"
+				item: "minecraft:bread"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Every house level houses one citizen. More citizens means more workers."
+			tasks: [{
+				advancement: "minecolonies:minecolonies/build_citizen"
+				criterion: ""
+				id: "609DEB8795C52A3F"
+				type: "advancement"
+			}]
+			title: "Home Sweet Home"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["427506FDF890374D"]
+			id: "2A861F0EA5CB5CCF"
+			rewards: [{
+				count: 8
+				id: "6871A86A5C7ED889"
+				item: "minecraft:cooked_beef"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Tavern gives early housing and lets you recruit new citizens."
+			tasks: [{
+				advancement: "minecolonies:minecolonies/build_tavern"
+				criterion: ""
+				id: "77101ED1697A2EE4"
+				type: "advancement"
+			}]
+			title: "Any Shelter Will Do"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A861F0EA5CB5CCF"]
+			id: "255C832C074047AE"
+			rewards: [{
+				id: "58D1264138DEB383"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			subtitle: "Children are born when there is free housing. Keep food in the colony and they will grow up."
+			tasks: [{
+				advancement: "minecolonies:minecolonies/colony_population_5"
+				criterion: ""
+				id: "71C20876D6AB834B"
+				type: "advancement"
+			}]
+			title: "Hometown"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["255C832C074047AE"]
+			id: "079C7988D8396729"
+			rewards: [
+				{
+					id: "12494FC2CAAC8A70"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 4
+					id: "26834826190DB12B"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "minecolonies:minecolonies/colony_population_10"
+				criterion: ""
+				id: "6DF57ABD96BCCA62"
+				type: "advancement"
+			}]
+			title: "Settlement"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			id: "33FB97A3B925B92C"
+			rewards: [{
+				id: "46E37E64684E2DB6"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "Upgrade the Town Hall to level 5. Expensive, but the colony finally looks like a real city."
+			tasks: [{
+				advancement: "minecolonies:minecolonies/build_town_hall_5"
+				criterion: ""
+				id: "2261B96527DAC7A4"
+				type: "advancement"
+			}]
+			title: "The Centerpiece, Perfected"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			id: "3A9E388B50C7FA70"
+			rewards: [{
+				count: 16
+				id: "172ADFB2DBB74A4B"
+				item: "minecraft:oak_log"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Forester's Hut keeps your colony supplied with wood."
+			tasks: [{
+				advancement: "minecolonies:production/build_lumberjack"
+				criterion: ""
+				id: "24E7BA3C85E1F30D"
+				type: "advancement"
+			}]
+			title: "Chop Chop"
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			id: "723810F8DAE8950C"
+			rewards: [{
+				count: 8
+				id: "6B69F0B4AADAC10E"
+				item: "minecraft:iron_ore"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Mine brings cobblestone and ores straight to your warehouse."
+			tasks: [{
+				advancement: "minecolonies:production/build_miner"
+				criterion: ""
+				id: "101DAE803BBE597B"
+				type: "advancement"
+			}]
+			title: "Build the Mine"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			id: "67FB78ED6C4D61BA"
+			rewards: [{
+				count: 16
+				id: "022A3372FB291C78"
+				item: "minecraft:bread"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Build the Farm and place a Field (scarecrow) so the Farmer knows where to work."
+			tasks: [{
+				advancement: "minecolonies:production/build_farmer"
+				criterion: ""
+				id: "7C7283D5BC0AFA0C"
+				type: "advancement"
+			}]
+			title: "Have a Field Day"
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["723810F8DAE8950C"]
+			id: "0797BD24F3F0F4DF"
+			rewards: [
+				{
+					id: "2D81FD4E54A2BB30"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 4
+					id: "545AE65096602675"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+			]
+			subtitle: "Send your Miner all the way down to bedrock."
+			tasks: [{
+				advancement: "minecolonies:production/deep_mine"
+				criterion: ""
+				id: "16E74666220413BA"
+				type: "advancement"
+			}]
+			title: "Rock Bottom"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["427506FDF890374D"]
+			id: "546E5AC14D2B81DA"
+			rewards: [
+				{
+					id: "5BD1F813C7150C25"
+					item: {
+						Count: 1
+						id: "minecraft:iron_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "2C64D5AFEC6D6904"
+					item: "minecraft:arrow"
+					type: "item"
+				}
+			]
+			shape: "square"
+			subtitle: "Raiders will notice your growing town. Build a Guard Tower and hire a Guard."
+			tasks: [{
+				advancement: "minecolonies:minecolonies/build_guard_tower"
+				criterion: ""
+				id: "211E313D8A611387"
+				type: "advancement"
+			}]
+			title: "Defence is the Best Defence"
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3A9E388B50C7FA70"]
+			id: "6774A48E8D711D2F"
+			rewards: [{
+				count: 8
+				id: "067C6419AAB1C014"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Warehouse stores everything in one place and lets Couriers deliver it to workers."
+			tasks: [{
+				advancement: "minecolonies:production/build_warehouse"
+				criterion: ""
+				id: "4D7413274F6FF6D0"
+				type: "advancement"
+			}]
+			title: "Central Storage"
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6774A48E8D711D2F"]
+			id: "5C050C0ECFA70293"
+			rewards: [
+				{
+					count: 2
+					id: "45E805C3D9FF398D"
+					item: "minecraft:minecart"
+					type: "item"
+				}
+				{
+					id: "2D2436B0E2762718"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Hire a Courier so requests are fulfilled automatically."
+			tasks: [{
+				advancement: "minecolonies:production/build_delivery_person"
+				criterion: ""
+				id: "6C606C19E3BC4544"
+				type: "advancement"
+			}]
+			title: "Special Delivery"
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5C050C0ECFA70293"]
+			id: "6C5C6B0DEF7F92DD"
+			rewards: [{
+				count: 8
+				id: "4306367E770322A5"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "With a Courier you can use crafters. The Sawmill turns logs into planks and stairs on demand."
+			tasks: [{
+				advancement: "minecolonies:production/build_sawmill"
+				criterion: ""
+				id: "46094F0813BB0CAD"
+				type: "advancement"
+			}]
+			title: "A Saw Point"
+			x: 14.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["67FB78ED6C4D61BA"]
+			id: "64CA94B29021B2E9"
+			rewards: [{
+				count: 8
+				id: "09B87CCCF61E0FB4"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Smeltery processes ore for the whole colony - and gets better with every level."
+			tasks: [{
+				advancement: "minecolonies:production/build_smeltery"
+				criterion: ""
+				id: "1C8ACCAFB02A382E"
+				type: "advancement"
+			}]
+			title: "Smelts Good"
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["67FB78ED6C4D61BA"]
+			id: "12711FEE34012088"
+			rewards: [{
+				count: 8
+				id: "55F49A6547CAE4E0"
+				item: "minecraft:cooked_beef"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Cook turns raw ingredients into proper meals. Better food keeps citizens happy and working."
+			tasks: [{
+				id: "30206105E895087E"
+				item: "minecolonies:blockhutcook"
+				type: "item"
+			}]
+			title: "The Colony Kitchen"
+			x: 12.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["427506FDF890374D"]
+			id: "7FC45F3FDFE54E79"
+			rewards: [{
+				count: 4
+				id: "7E8913004D1886BE"
+				item: "minecraft:bookshelf"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Library improves the colony's research. Enchanting and knowledge both live here."
+			tasks: [{
+				id: "367A96B416287979"
+				item: "minecolonies:blockhutlibrary"
+				type: "item"
+			}]
+			title: "A Quiet Place to Read"
+			x: 14.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7FC45F3FDFE54E79"]
+			id: "2C6E9EF38ED7D61D"
+			rewards: [
+				{
+					count: 4
+					id: "20E6E122A2632B0F"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "728C55C205EEA917"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The University unlocks advanced research. It needs a well-educated colony to reach its full potential."
+			tasks: [{
+				id: "2A6F7A3B4C688D38"
+				item: "minecolonies:blockhutuniversity"
+				type: "item"
+			}]
+			title: "Higher Education"
+			x: 16.0d
+			y: 4.5d
+		}
+		{
+			id: "30D98BC040D9640A"
+			rewards: [{
+				id: "21ABA93F1BC241BE"
+				item: "minecraft:brewing_stand"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Alchemist brews potions for the colony. Give them ingredients and they keep the guards supplied."
+			tasks: [{
+				id: "223B020E917F39E2"
+				item: "minecolonies:blockhutalchemist"
+				type: "item"
+			}]
+			title: "Alchemy Lab"
+			x: 18.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["67FB78ED6C4D61BA"]
+			id: "3006755C8F4DAA8D"
+			rewards: [{
+				count: 8
+				id: "6F47603D6F531AC8"
+				item: "minecraft:cooked_cod"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Fisherman works a nearby pond and keeps the kitchen stocked with fish."
+			tasks: [{
+				id: "77BAFD1DCF60D8AA"
+				item: "minecolonies:blockhutfisherman"
+				type: "item"
+			}]
+			title: "Fresh Catch"
+			x: 10.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["67FB78ED6C4D61BA"]
+			id: "7A4164ADD3730E87"
+			rewards: [{
+				count: 8
+				id: "79FC6A6E805A95B1"
+				item: "minecraft:egg"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Chicken Herder collects eggs, feathers and meat. A cheap, dependable food source."
+			tasks: [{
+				id: "542BE06159C110FF"
+				item: "minecolonies:blockhutchickenherder"
+				type: "item"
+			}]
+			title: "Eggs and Feathers"
+			x: 8.0d
+			y: 4.5d
+		}
+	]
+	title: "MineColonies"
+}

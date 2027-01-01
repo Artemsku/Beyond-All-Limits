@@ -1,0 +1,455 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "vinery"
+	group: ""
+	icon: "vinery:red_grape"
+	id: "1F92FF85BF810ABD"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6D9F8BD5460B63B8"]
+			id: "2560BECE428B6F77"
+			rewards: [{
+				count: 8
+				id: "6AC939E6FF7F617C"
+				item: "minecraft:bone_meal"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.3d
+			subtitle: "Grapes grow on Grapevine Stems and in the wild. Find your first seeds and the winery begins."
+			tasks: [{
+				advancement: "vinery:main/root"
+				criterion: ""
+				id: "25175E9F97E97F77"
+				type: "advancement"
+			}]
+			title: "Welcome to Vinery"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2560BECE428B6F77"]
+			id: "2EB06A7E915FC323"
+			rewards: [{
+				count: 8
+				id: "139A58EEA7CFC8CB"
+				item: "minecraft:bone_meal"
+				type: "item"
+			}]
+			subtitle: "Grape seeds can be found by breaking wild grape bushes in forests, taigas and savannas."
+			tasks: [{
+				advancement: "vinery:main/wild_harvest"
+				criterion: ""
+				id: "2DFED4EDE1DE2785"
+				type: "advancement"
+			}]
+			title: "Wild Harvest"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2560BECE428B6F77"]
+			id: "7F960996FF7E63B0"
+			rewards: [{
+				count: 4
+				id: "25A377299C29FB63"
+				item: "vinery:cherry"
+				type: "item"
+			}]
+			subtitle: "Cherry and Apple trees now grow in plains. Cherry juice is the base of several wines."
+			tasks: [{
+				advancement: "vinery:main/cherry_picker"
+				criterion: ""
+				id: "48D3DA630C0A31E1"
+				type: "advancement"
+			}]
+			title: "Cherry Picker"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2EB06A7E915FC323"]
+			id: "317D4C01C926675F"
+			rewards: [{
+				count: 8
+				id: "2B377491BB2DB212"
+				item: "vinery:oak_lattice"
+				type: "item"
+			}]
+			subtitle: "Plant grape seeds on an Oak Lattice to grow a decorative, harvestable vine."
+			tasks: [{
+				advancement: "vinery:main/overgrown_lattices"
+				criterion: ""
+				id: "674D496A7759D76A"
+				type: "advancement"
+			}]
+			title: "Overgrown Lattices"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2EB06A7E915FC323"]
+			id: "5C69DB68F92668B9"
+			rewards: [{
+				count: 16
+				id: "7A5E0FD33DA9AFA6"
+				item: "minecraft:bone_meal"
+				type: "item"
+			}]
+			subtitle: "Harvest Red, White, Taiga and Savanna grape variants. Different grapes make different wines."
+			tasks: [{
+				advancement: "vinery:main/grape_picker"
+				criterion: ""
+				id: "29A55583653F9F9C"
+				type: "advancement"
+			}]
+			title: "Grape Picker"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C69DB68F92668B9"]
+			id: "4BF91BE732E2DC98"
+			rewards: [{
+				id: "743A8FB83AC34211"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "Collect every grape variant - a true vineyard needs variety."
+			tasks: [{
+				advancement: "vinery:main/vineyard_visionary"
+				criterion: ""
+				id: "7019F44FA622A248"
+				type: "advancement"
+			}]
+			title: "Vineyard Visionary"
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5C69DB68F92668B9"]
+			id: "61FDF72C23B90DCF"
+			rewards: [{
+				count: 2
+				id: "0E28D9F73C018890"
+				item: "vinery:grapevine_pot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Place a Grapevine Pot - this is where grapes are pressed into juice."
+			tasks: [{
+				advancement: "vinery:main/juice_it_up"
+				criterion: ""
+				id: "49F54E2527D583A0"
+				type: "advancement"
+			}]
+			title: "Juice It Up"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61FDF72C23B90DCF"]
+			id: "2EE4FC4191100D64"
+			rewards: [{
+				count: 2
+				id: "1A198392CCF064F7"
+				item: "vinery:wine_bottle"
+				type: "item"
+			}]
+			subtitle: "Obtain any Grape Juice. It is the base for wine."
+			tasks: [{
+				advancement: "vinery:main/juicy_success"
+				criterion: ""
+				id: "7FE480471287A99C"
+				type: "advancement"
+			}]
+			title: "Juicy Success"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			id: "0E2E95586D43C3DA"
+			rewards: [
+				{
+					id: "3AB899E52E18EC66"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "59A8AE7C44E01EE3"
+					item: "vinery:wine_bottle"
+					type: "item"
+				}
+			]
+			subtitle: "Collect all eight Grape Juice variants."
+			tasks: [{
+				advancement: "vinery:main/nectar_of_life"
+				criterion: ""
+				id: "6200DF0E2059F9C2"
+				type: "advancement"
+			}]
+			title: "Nectar of Life"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			id: "5106C042E5E2A339"
+			rewards: [{
+				count: 4
+				id: "65A7E0DBE7C3F62D"
+				item: "minecraft:apple"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Apple Press turns Apples into Apple Mash, and Cherries into juice."
+			tasks: [{
+				advancement: "vinery:main/the_first_press"
+				criterion: ""
+				id: "78CB588B4E48DCEE"
+				type: "advancement"
+			}]
+			title: "The First Press"
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5106C042E5E2A339"]
+			id: "0E1A3BC3CBD39AE2"
+			rewards: [{
+				count: 2
+				id: "70477A65D411A0E5"
+				item: "vinery:apple_juice"
+				type: "item"
+			}]
+			subtitle: "Process apples in the Apple Press to get Apple Mash."
+			tasks: [{
+				advancement: "vinery:main/mashy_success"
+				criterion: ""
+				id: "32D2529F0E11A8DA"
+				type: "advancement"
+			}]
+			title: "Mashy Success"
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			id: "638DFFA1A58F1F55"
+			rewards: [{
+				count: 4
+				id: "4D6EBA5A00577837"
+				item: "vinery:wine_bottle"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A Fermentation Barrel turns juice and mash into wine. Give it time - the longer it ages, the better."
+			tasks: [{
+				advancement: "vinery:main/the_magic_of_the_barrel"
+				criterion: ""
+				id: "5ECDBAB9C8348DDC"
+				type: "advancement"
+			}]
+			title: "The Magic of the Barrel"
+			x: 14.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["638DFFA1A58F1F55"]
+			id: "6E85EBB311BCBEC0"
+			rewards: [{
+				id: "5990E44DEBCA8C38"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "Harvest your first bottle of wine from the barrel."
+			tasks: [{
+				advancement: "vinery:main/the_noble_drop"
+				criterion: ""
+				id: "35E3663A68AE0A81"
+				type: "advancement"
+			}]
+			title: "The Noble Drop"
+			x: 16.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6E85EBB311BCBEC0"]
+			id: "096132AD69C45A8D"
+			rewards: [
+				{
+					count: 4
+					id: "182D66339CE051AD"
+					item: "vinery:wine_bottle"
+					type: "item"
+				}
+				{
+					id: "6F3343FDAF4CB358"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			subtitle: "Age a bottle of MissLilitu Wine for 15 in-game years. Patience is the final ingredient."
+			tasks: [{
+				advancement: "vinery:main/vintage_perfection"
+				criterion: ""
+				id: "6C88957C84B33240"
+				type: "advancement"
+			}]
+			title: "Vintage Perfection"
+			x: 18.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"6E85EBB311BCBEC0"
+				"4BF91BE732E2DC98"
+			]
+			id: "46D71EEBC74E062F"
+			rewards: [{
+				id: "2EE78922F4F81676"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Collect every wine in the mod. Requires grapes from every biome and a lot of barrels."
+			tasks: [{
+				advancement: "vinery:main/wine_somelier"
+				criterion: ""
+				id: "32A50BB64DEDAB23"
+				type: "advancement"
+			}]
+			title: "Wine Sommelier"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			id: "70B0CD3CE9808793"
+			rewards: [{
+				count: 4
+				id: "28A8A04DAC607924"
+				item: "vinery:red_grape"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Red grapes pressed in a Grapevine Pot make a deep, sweet juice. The base of the boldest wines."
+			tasks: [{
+				id: "39548BF67016E57A"
+				item: "vinery:red_grapejuice"
+				type: "item"
+			}]
+			title: "Red Grape Juice"
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			id: "792D8E34872ABBE8"
+			rewards: [{
+				count: 4
+				id: "2867171E6FE8F77E"
+				item: "minecraft:apple"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Ferment apple mash into cider. It is not wine, but it warms you up on a cold night."
+			tasks: [{
+				id: "6A4588F7D6067818"
+				item: "vinery:apple_cider"
+				type: "item"
+			}]
+			title: "Apple Cider"
+			x: 16.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["638DFFA1A58F1F55"]
+			id: "0B85C0CD45523C55"
+			rewards: [{
+				count: 4
+				id: "3CC242F8A955837E"
+				item: "vinery:cherry"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Cherry juice and patience. Cherry Wine is one of the most popular bottles in the mod."
+			tasks: [{
+				id: "6DE205036A93C9DE"
+				item: "vinery:cherry_wine"
+				type: "item"
+			}]
+			title: "Cherry Wine"
+			x: 18.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6E85EBB311BCBEC0"]
+			id: "2B4164BC1AC06AF1"
+			rewards: [{
+				count: 2
+				id: "4C046A34FD1A3601"
+				item: "vinery:wine_bottle"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A Wine Rack stores and displays bottles. Wine ages better in a proper cellar than in your pockets."
+			tasks: [{
+				id: "0F97890549808DB4"
+				item: "vinery:oak_wine_rack_small"
+				type: "item"
+			}]
+			title: "Fill the Rack"
+			x: 20.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["638DFFA1A58F1F55"]
+			id: "05BA847B3B509976"
+			rewards: [{
+				count: 2
+				id: "6C5A9D4F8F2BFE5F"
+				item: "vinery:wine_bottle"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Dark Cherry Barrels are the stylish way to age wine. Line a cool room with them and wait."
+			tasks: [{
+				id: "59781B2FB66299C5"
+				item: "vinery:dark_cherry_barrel"
+				type: "item"
+			}]
+			title: "Build a Cellar"
+			x: 22.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6E85EBB311BCBEC0"]
+			id: "71A0F5131D50A93F"
+			rewards: [{
+				count: 2
+				id: "30B5825F1C94F28F"
+				item: "vinery:apple_mash"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "A dedicated Fermentation Barrel for every recipe keeps your cellar organised and your wine flowing."
+			tasks: [{
+				id: "13BC7D9207CCBEF8"
+				item: "vinery:fermentation_barrel"
+				type: "item"
+			}]
+			title: "The Fermentation Room"
+			x: 24.0d
+			y: 3.0d
+		}
+	]
+	title: "Vinery"
+}

@@ -1,0 +1,799 @@
+{
+	filename: "bal_under_pressure"
+	id: "614B88986A37A3D0"
+	title: "Under Pressure"
+	icon: "minecraft:redstone"
+	group: "61FFF69D318A78C6"
+	order_index: 29
+	quest_links: []
+	quests: [
+		{
+			id: "6652952A5FC3EE18"
+			title: "Under Pressure • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6EF32251CBFD97AC"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 8
+				}
+				{
+					id: "643AE1AE90ADB491"
+					type: "item"
+					item: "minecraft:tnt"
+				}
+			]
+			rewards: [
+				{
+					id: "66B24BC609EFDE8E"
+					type: "item"
+					item: "minecraft:ladder"
+					count: 12
+				}
+			]
+			description: ["Give each compressor a shutoff signal. Leave room to fit a gauge where you can read it without crossing the line.", "Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "minecraft:redstone"
+			size: 1.3d
+		}
+		{
+			id: "61C8BAB54725C1EF"
+			title: "Balanced Crafting System"
+			x: 2.0d
+			y: -7.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6CC8AFB7DF489F30"
+					type: "advancement"
+					advancement: "pneumaticcraft:pressure_chamber"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "617EE4DB9A8FE6D7"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+				{
+					id: "6A9F3191B8D93A24"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Assemble a multiblock Pressure Chamber"
+			icon: "pneumaticcraft:pressure_chamber_wall"
+			dependencies: ["6652952A5FC3EE18"]
+		}
+		{
+			id: "6434AF4D47F1D601"
+			title: "Don't Spill It On Your Shirt!"
+			x: 4.0d
+			y: -7.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "686260791712C026"
+					type: "advancement"
+					advancement: "pneumaticcraft:etchacid_bucket"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "645AC223A2D7C2E2"
+					type: "item"
+					item: "minecraft:coal"
+					count: 8
+				}
+			]
+			subtitle: "Acquire an Etching Acid Bucket. You can use this nasty stuff to make PCB's."
+			icon: "pneumaticcraft:etching_acid_bucket"
+			dependencies: ["61C8BAB54725C1EF"]
+		}
+		{
+			id: "6D0B82807F3F2E44"
+			title: "Doesn't Do Much By Itself"
+			x: 6.0d
+			y: -7.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "65DC36794099565B"
+					type: "advancement"
+					advancement: "pneumaticcraft:empty_pcb"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6856D615ED99479D"
+					type: "item"
+					item: "minecraft:glass"
+					count: 6
+				}
+			]
+			subtitle: "Make an Empty PCB in the Pressure Chamber."
+			icon: "pneumaticcraft:empty_pcb"
+			dependencies: ["6434AF4D47F1D601"]
+		}
+		{
+			id: "6ADAC17D99ACB279"
+			title: "Still Doesn't Do Much By Itself"
+			x: 8.0d
+			y: -7.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6F603A9DAF6FBF51"
+					type: "advancement"
+					advancement: "pneumaticcraft:unassembled_pcb"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C0FCACC0D8411CA"
+					type: "item"
+					item: "minecraft:slime_ball"
+					count: 3
+				}
+			]
+			subtitle: "Expose an Empty PCB in a UV Lightbox, then put it in an Etching Tank with some Etching Acid."
+			icon: "pneumaticcraft:unassembled_pcb"
+			dependencies: ["6D0B82807F3F2E44"]
+		}
+		{
+			id: "6A02A07324C91E18"
+			title: "Now The Fun Starts"
+			x: 10.0d
+			y: -7.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "64365CB536486748"
+					type: "advancement"
+					advancement: "pneumaticcraft:printed_circuit_board"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "66A178E62D0F6765"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+				{
+					id: "6C911A0A9100DAF5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Assemble a Finished PCB."
+			icon: "pneumaticcraft:printed_circuit_board"
+			dependencies: ["6ADAC17D99ACB279"]
+		}
+		{
+			id: "60137305147BDEF3"
+			title: "Compressed Iron Man"
+			x: 12.0d
+			y: -7.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6CAE9DF55070A206"
+					type: "advancement"
+					advancement: "pneumaticcraft:pneumatic_armor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "663789B3C73FBD71"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Wear a full suit of Pneumatic Armor. You can upgrade each piece with a Charging Station."
+			icon: "pneumaticcraft:pneumatic_helmet"
+			dependencies: ["6A02A07324C91E18"]
+		}
+		{
+			id: "6E3D86E0B0DCB2D8"
+			title: "Totally Tubular Transfer"
+			x: 2.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "67F4AE0D49159FFA"
+					type: "advancement"
+					advancement: "pneumaticcraft:pressure_tube"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "60B92A0394910F41"
+					type: "item"
+					item: "minecraft:glass"
+					count: 6
+				}
+			]
+			subtitle: "Make some Pressure Tubes to move air around."
+			icon: "pneumaticcraft:pressure_tube"
+			dependencies: ["6652952A5FC3EE18"]
+		}
+		{
+			id: "64BB756A7D443767"
+			title: "Building up the Pressure!"
+			x: 4.0d
+			y: -3.5d
+			shape: "square"
+			tasks: [
+				{
+					id: "669FA266C9E9EF01"
+					type: "advancement"
+					advancement: "pneumaticcraft:air_compressor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A8F7B7F7151B7EC"
+					type: "item"
+					item: "minecraft:slime_ball"
+					count: 3
+				}
+				{
+					id: "653645FC2F81E2A1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Make an Air Compressor."
+			description: ["Install a pressure gauge and a safety valve before starting the compressor."]
+			icon: "pneumaticcraft:air_compressor"
+			dependencies: ["6E3D86E0B0DCB2D8"]
+		}
+		{
+			id: "630D6212924C196F"
+			title: "Say Hello to my Little Friend"
+			x: 6.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "660BAD07EA744614"
+					type: "advancement"
+					advancement: "pneumaticcraft:minigun"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E6036275E7040BF"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			subtitle: "Craft a Minigun."
+			icon: "pneumaticcraft:minigun"
+			dependencies: ["6E3D86E0B0DCB2D8"]
+		}
+		{
+			id: "65D3636B6DD5CA96"
+			title: "Let's Torque About Tools"
+			x: 8.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6B8DD52B27DA8E98"
+					type: "advancement"
+					advancement: "pneumaticcraft:pneumatic_wrench"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A8D70D1379764E2"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Make a Pneumatic Wrench."
+			icon: "pneumaticcraft:pneumatic_wrench"
+			dependencies: ["6E3D86E0B0DCB2D8"]
+		}
+		{
+			id: "6B6524C54F633917"
+			title: "You Vandal!"
+			x: 10.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6B61B0CAD92F5751"
+					type: "advancement"
+					advancement: "pneumaticcraft:machine_vandal"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6496F2CD97C18B72"
+					type: "item"
+					item: "minecraft:coal"
+					count: 8
+				}
+			]
+			description: ["Breaking machines like that is so uncivilized. Consider sneak-right-clicking with a Pneumatic Wrench instead, especially if the machine has any stored air or upgrades."]
+			icon: "minecraft:iron_pickaxe"
+			dependencies: ["65D3636B6DD5CA96"]
+		}
+		{
+			id: "6B769C07DE0892DA"
+			title: "You spin me right round"
+			x: 12.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6799DA5DE31A7AE3"
+					type: "advancement"
+					advancement: "pneumaticcraft:pneumatic_wrench_charged"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6501B6290D754833"
+					type: "item"
+					item: "minecraft:glass"
+					count: 6
+				}
+			]
+			subtitle: "Charge up your Pneumatic Wrench in a Charging Station to at least 3 bar."
+			icon: "pneumaticcraft:pneumatic_wrench"
+			dependencies: ["65D3636B6DD5CA96"]
+		}
+		{
+			id: "6D5CCDD4E445A928"
+			title: "Black Gold"
+			x: 2.0d
+			y: 0.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6046990301D11CCB"
+					type: "advancement"
+					advancement: "pneumaticcraft:oil_bucket"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6AAF6F163CDB49F4"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			subtitle: "Scoop up a bucket of Oil."
+			icon: "pneumaticcraft:oil_bucket"
+			dependencies: ["6652952A5FC3EE18"]
+		}
+		{
+			id: "6AEDE0F52CD43C59"
+			title: "A Little Refinement"
+			x: 4.0d
+			y: 0.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "680A00C1CF2B09AD"
+					type: "advancement"
+					advancement: "pneumaticcraft:refinery"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "663E71FBDE31341E"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+				{
+					id: "65261F0D6415E253"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Make a Refinery Controller and 2-4 Refinery Outputs."
+			icon: "pneumaticcraft:refinery"
+			dependencies: ["6D5CCDD4E445A928"]
+		}
+		{
+			id: "67F691107F65C404"
+			title: "Is it a Liquid? Is it a Gas?"
+			x: 6.0d
+			y: 0.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "65846DFB17AD4778"
+					type: "advancement"
+					advancement: "pneumaticcraft:lpg_bucket"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "685E55AE8BCE65CB"
+					type: "item"
+					item: "minecraft:coal"
+					count: 8
+				}
+			]
+			subtitle: "(It's a liquid). Get a bucket of LPG from the Refinery."
+			icon: "pneumaticcraft:lpg_bucket"
+			dependencies: ["6652952A5FC3EE18"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "65BBB3A39514A7CE"
+			title: "This is the Best Bit"
+			x: 8.0d
+			y: 0.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "67F2619D531EF21A"
+					type: "advancement"
+					advancement: "pneumaticcraft:drill_bit_netherite"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D973A1B31AA3275"
+					type: "item"
+					item: "minecraft:glass"
+					count: 6
+				}
+				{
+					id: "64B22D0BA081E0F7"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Make a Netherite Drill Bit for your Jackhammer"
+			icon: "pneumaticcraft:drill_bit_netherite"
+			dependencies: ["6652952A5FC3EE18"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6CE81670039E4E65"
+			title: "And You're Done"
+			x: 10.0d
+			y: 0.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "61D2531D1A979619"
+					type: "advancement"
+					advancement: "pneumaticcraft:pcb_blueprint"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65A8EA9C780CCBA1"
+					type: "item"
+					item: "minecraft:slime_ball"
+					count: 3
+				}
+			]
+			subtitle: "(You're not, really). Use the Amadron Tablet to order a PCB Blueprint."
+			icon: "pneumaticcraft:pcb_blueprint"
+			dependencies: ["6652952A5FC3EE18"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6C501F3A310CC1B8"
+			title: "Plausible Deniability"
+			x: 2.0d
+			y: 3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6610F1AEFF941859"
+					type: "advancement"
+					advancement: "pneumaticcraft:block_hack"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "615D88EF5C907F34"
+					type: "item"
+					item: "minecraft:coal"
+					count: 8
+				}
+			]
+			subtitle: "Hack a block with your Pneumatic Helmet. You'll need Block Tracker and Security Upgrades."
+			icon: "pneumaticcraft:block_tracker_upgrade"
+			dependencies: ["6652952A5FC3EE18"]
+		}
+		{
+			id: "64229444E5DEAD3C"
+			title: "Won't Know What Hit 'em"
+			x: 4.0d
+			y: 3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "62EEF258F0B46DC6"
+					type: "advancement"
+					advancement: "pneumaticcraft:entity_hack"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B0F8AA0CC44410F"
+					type: "item"
+					item: "minecraft:glass"
+					count: 6
+				}
+			]
+			subtitle: "Hack an entity with your Pneumatic Helmet. You'll need Entity Tracker and Security Upgrades."
+			icon: "pneumaticcraft:entity_tracker_upgrade"
+			dependencies: ["6652952A5FC3EE18"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6C9063EE38DE7772"
+			title: "Up And Away!"
+			x: 6.0d
+			y: 3.5d
+			shape: "square"
+			tasks: [
+				{
+					id: "6A79A293D7750A69"
+					type: "advancement"
+					advancement: "pneumaticcraft:flight"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D169777BAC61756"
+					type: "item"
+					item: "minecraft:slime_ball"
+					count: 3
+				}
+				{
+					id: "695B2EED7A86D593"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Use the Jet Boots Upgrade in your Pneumatic Boots to take to the skies."
+			description: ["Take off over water and watch the air gauge on the way down."]
+			icon: "pneumaticcraft:jet_boots_upgrade_1"
+			dependencies: ["6652952A5FC3EE18"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6EDD887B60F11BC0"
+			title: "Who put that there?"
+			x: 8.0d
+			y: 3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "619302013DB56C67"
+					type: "advancement"
+					advancement: "pneumaticcraft:fly_into_wall"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69AE5BB2F0AEE534"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			subtitle: "Fly into a vertical surface fast enough to take damage."
+			icon: "minecraft:bricks"
+			dependencies: ["6C9063EE38DE7772"]
+		}
+		{
+			id: "663A511FF7FF4869"
+			title: "Software Engineer"
+			x: 10.0d
+			y: 3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "663B1B67AC1B75C3"
+					type: "advancement"
+					advancement: "pneumaticcraft:program_drone"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65E99002C2B49DC3"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+				{
+					id: "618F4CFD1B2A8517"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Program your first Drone. Doesn't matter what you make it do."
+			icon: "pneumaticcraft:drone"
+			dependencies: ["6652952A5FC3EE18"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "65840DA817D08CB3"
+			title: "Smart Storage"
+			x: 2.0d
+			y: 7.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6BFD0D90945D2939"
+					type: "advancement"
+					advancement: "pneumaticcraft:logistics_frame"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65D03946F25CE050"
+					type: "item"
+					item: "minecraft:slime_ball"
+					count: 3
+				}
+			]
+			description: ["Create some Logistics Passive Provider and Requester Frames for smart item and fluid storage and transfer."]
+			icon: "pneumaticcraft:logistics_frame_passive_provider"
+			dependencies: ["6652952A5FC3EE18"]
+		}
+		{
+			id: "6C765F1DB0021F0D"
+			title: "Smart Configuration"
+			x: 4.0d
+			y: 7.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "627F19CE8B8A0C11"
+					type: "advancement"
+					advancement: "pneumaticcraft:logistics_configurator"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67999784AD4020A5"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			description: ["Make a Logistics Configurator to manage your Logistics frames. This tool also works on attachments like the Heat Frame, Spawner Agitator and Crop Supports."]
+			icon: "pneumaticcraft:logistics_configurator"
+			dependencies: ["65840DA817D08CB3"]
+		}
+		{
+			id: "6513BD3D89847B0B"
+			title: "Emergency Stop"
+			x: 4.0d
+			y: -4.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "63AF7937083B5D80"
+					type: "item"
+					item: "minecraft:redstone_lamp"
+					count: 3
+				}
+				{
+					id: "6BC75B106608A51A"
+					type: "item"
+					item: "minecraft:lever"
+					count: 3
+				}
+				{
+					id: "67281EF654FB954A"
+					type: "item"
+					item: "minecraft:repeater"
+					count: 3
+				}
+			]
+			rewards: [
+				{
+					id: "68F96BF6DD0D52BC"
+					type: "item"
+					item: "minecraft:ender_pearl"
+					count: 4
+				}
+				{
+					id: "643B77442D9A2477"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Wire an alarm and a manual cutoff before increasing pressure. Pack three sets for separate machines."
+			description: ["Milestone: Building up the Pressure!. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:redstone"
+			dependencies: ["64BB756A7D443767"]
+		}
+		{
+			id: "695D3D4B5C716DA0"
+			title: "The Air Mail Run"
+			x: 6.0d
+			y: 4.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "65686EA0A3686CBC"
+					type: "item"
+					item: "aeronautics:aviators_goggles"
+				}
+				{
+					id: "6A4CCA0277663194"
+					type: "item"
+					item: "minecraft:map"
+					count: 3
+				}
+				{
+					id: "6050D7C6EA48BFDD"
+					type: "item"
+					item: "minecraft:compass"
+				}
+			]
+			rewards: [
+				{
+					id: "6D70FF06BAF14E32"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 3
+				}
+				{
+					id: "6AC91290091C981C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			subtitle: "Plot a delivery route above the compressor house. Take blank maps for the return survey."
+			description: ["Milestone: Up And Away!. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:redstone"
+			dependencies: ["6C9063EE38DE7772"]
+		}
+	]
+}

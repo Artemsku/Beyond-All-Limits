@@ -1,0 +1,351 @@
+{
+	filename: "bal_the_essence_orchard"
+	id: "61BE8E80ACCE1641"
+	title: "The Essence Orchard"
+	icon: "mysticalagriculture:inferium_seeds"
+	group: "6D5C82B7CE72CAFA"
+	order_index: 23
+	quest_links: []
+	quests: [
+		{
+			id: "60121D6A2C923CF4"
+			title: "A Second Harvest"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6B51F6C1896F6AA6"
+					type: "item"
+					item: "mysticalagriculture:inferium_essence"
+					count: 24
+				}
+				{
+					id: "6298168081644404"
+					type: "item"
+					item: "minecraft:wheat"
+					count: 12
+				}
+			]
+			rewards: [
+				{
+					id: "659DB728D4B324E0"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 12
+				}
+			]
+			subtitle: "Plant inferium beside wheat and compare the time to your first full harvest."
+			size: 1.3d
+		}
+		{
+			id: "6F04809191BA269E"
+			title: "Eight Points"
+			x: 2.0d
+			y: -1.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6D89F5EB5F0286A3"
+					type: "item"
+					item: "mysticalagriculture:infusion_altar"
+				}
+				{
+					id: "6E899D84275DD0E7"
+					type: "item"
+					item: "mysticalagriculture:infusion_pedestal"
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "610CCD6EFC19156C"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			subtitle: "Lay out the pedestals around the altar. Place a lever where it cannot disturb the crops."
+			dependencies: ["60121D6A2C923CF4"]
+		}
+		{
+			id: "6CB65DB3757D986B"
+			title: "From Dust to Green"
+			x: 4.0d
+			y: -1.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "61DC0F77D55B311E"
+					type: "item"
+					item: "mysticalagriculture:prudentium_essence"
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "6D0C4B6499CB5ECF"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 3
+				}
+			]
+			subtitle: "Reserve one infusion crystal for upgrades. Keep an inferium buffer for new seeds."
+			dependencies: ["6F04809191BA269E"]
+		}
+		{
+			id: "6E7B1932BCD45BBB"
+			title: "The Four Elements"
+			x: 2.0d
+			y: 1.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "61E5B05CC292E231"
+					type: "item"
+					item: "mysticalagriculture:air_essence"
+					count: 4
+				}
+				{
+					id: "616B73BD3F2C0555"
+					type: "item"
+					item: "mysticalagriculture:earth_essence"
+					count: 4
+				}
+				{
+					id: "66C379BE266F4363"
+					type: "item"
+					item: "mysticalagriculture:fire_essence"
+					count: 4
+				}
+				{
+					id: "6DE22E3E6DEBBE1A"
+					type: "item"
+					item: "mysticalagriculture:water_essence"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "623C16BF2FABC191"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Give each element a row. Bring equal samples from all four rows."
+			dependencies: ["60121D6A2C923CF4"]
+		}
+		{
+			id: "6AA966F95E0CEEAF"
+			title: "A Living Quarry"
+			x: 4.0d
+			y: 1.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "60F6B41333575569"
+					type: "item"
+					item: "mysticalagriculture:iron_essence"
+					count: 12
+				}
+				{
+					id: "650F64CF307F6861"
+					type: "item"
+					item: "mysticalagriculture:coal_essence"
+					count: 12
+				}
+			]
+			rewards: [
+				{
+					id: "621DEB165E09E037"
+					type: "item"
+					item: "minecraft:hopper"
+					count: 3
+				}
+			]
+			subtitle: "Design two beds to feed a furnace. Collect both outputs before turning them into materials."
+			dependencies: ["6E7B1932BCD45BBB"]
+		}
+		{
+			id: "6E826DA0D0913E86"
+			title: "Brass in Bloom"
+			x: 6.0d
+			y: 0.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "6130B7E401E72DB1"
+					type: "item"
+					item: "mysticalagriculture:redstone_essence"
+					count: 8
+				}
+				{
+					id: "6006E710714816AA"
+					type: "item"
+					item: "mysticalagriculture:gold_essence"
+					count: 8
+				}
+				{
+					id: "6E5024D67DFBA67B"
+					type: "item"
+					item: "create:brass_funnel"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "6407AD7316530FE3"
+					type: "item"
+					item: "create:electron_tube"
+					count: 3
+				}
+			]
+			subtitle: "Sort the deposits into two drawers. Test the filters with one essence at a time."
+			dependencies: ["6CB65DB3757D986B", "6AA966F95E0CEEAF"]
+		}
+		{
+			id: "67A8F4B6A241E01C"
+			title: "Greenhouse Shift"
+			x: 8.0d
+			y: -1.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "62DCCFA155187C11"
+					type: "item"
+					item: "mysticalagriculture:tertium_essence"
+					count: 8
+				}
+				{
+					id: "62A26BB21960D13A"
+					type: "item"
+					item: "create:mechanical_harvester"
+				}
+			]
+			rewards: [
+				{
+					id: "67E348EA97721213"
+					type: "item"
+					item: "minecraft:iron_block"
+				}
+				{
+					id: "6927421E45CA67E4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Build a harvesting arm. Leave a manual path in case the arm stalls over ripe crops."
+			dependencies: ["6E826DA0D0913E86"]
+		}
+		{
+			id: "651895991C59B159"
+			title: "A Spark of Life"
+			x: 8.0d
+			y: 1.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6A262B6DF61CF3F8"
+					type: "item"
+					item: "mysticalagriculture:imperium_essence"
+					count: 4
+				}
+				{
+					id: "6CBE9297CDC0599D"
+					type: "kill"
+					entity: "minecraft:enderman"
+					value: 6
+				}
+			]
+			rewards: [
+				{
+					id: "65A3788F4D705540"
+					type: "item"
+					item: "minecraft:ender_pearl"
+					count: 6
+				}
+			]
+			subtitle: "Collect the next tier and hunt Endermen. Keep pearls for the farm transport line."
+			dependencies: ["6E826DA0D0913E86"]
+		}
+		{
+			id: "60528FB726ECCFD9"
+			title: "The Red Crop"
+			x: 10.0d
+			y: 0.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "6B292DF2182E87AC"
+					type: "item"
+					item: "mysticalagriculture:supremium_essence"
+					count: 4
+				}
+				{
+					id: "6CE869F6892C1172"
+					type: "item"
+					item: "mysticalagriculture:inferium_essence"
+					count: 64
+				}
+			]
+			rewards: [
+				{
+					id: "6C850C75E0F8C8F8"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 3
+				}
+				{
+					id: "67CC41434319F6CF"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			subtitle: "Maintain a full stack of base essence while producing the highest standard tier."
+			dependencies: ["67A8F4B6A241E01C", "651895991C59B159"]
+		}
+		{
+			id: "61FF22C9B5B5669E"
+			title: "A Field of Stars"
+			x: 12.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "64F3E87454119417"
+					type: "item"
+					item: "mysticalagriculture:diamond_essence"
+					count: 24
+				}
+				{
+					id: "6CD7686A6156FC7D"
+					type: "item"
+					item: "mysticalagriculture:emerald_essence"
+					count: 24
+				}
+				{
+					id: "6858CD9DB031E342"
+					type: "item"
+					item: "mysticalagriculture:supremium_essence"
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "62E793330CD41AA4"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+				}
+				{
+					id: "6B9B891FC5D539D0"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			description: ["Supply two gem harvests and eight red essences in one inventory. Display a specimen of each at the entrance."]
+			dependencies: ["60528FB726ECCFD9"]
+			size: 1.3d
+		}
+	]
+}

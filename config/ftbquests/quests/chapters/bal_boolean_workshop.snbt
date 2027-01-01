@@ -1,0 +1,800 @@
+{
+	filename: "bal_boolean_workshop"
+	id: "6E96A49137C056EC"
+	title: "Boolean Workshop"
+	icon: "minecraft:comparator"
+	group: "66D85CEF84069812"
+	order_index: 30
+	quest_links: []
+	quests: [
+		{
+			id: "6109AF6E9DC611E4"
+			title: "Boolean Workshop • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6713FACAB071FC5E"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 12
+				}
+				{
+					id: "6D46BC35BCF7AEB6"
+					type: "item"
+					item: "minecraft:paper"
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "6DBF11011BD80FE7"
+					type: "item"
+					item: "minecraft:bread"
+					count: 5
+				}
+			]
+			subtitle: "Start with a single input. Predict how it changes when a chest fills before connecting it to an output."
+			description: ["Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "minecraft:comparator"
+			size: 1.3d
+		}
+		{
+			id: "61D7C304F8F848C5"
+			title: "Meneglin Discovery"
+			x: 2.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6B782F2D538035F2"
+					type: "advancement"
+					advancement: "integrateddynamics:meneglin_basics/meneglin_discovery"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6957D9109395A479"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			subtitle: "Chop down a Menril tree, which can most easily be found in Meneglin biomes."
+			icon: "integrateddynamics:menril_log_filled"
+			dependencies: ["6109AF6E9DC611E4"]
+		}
+		{
+			id: "64B692212651D14A"
+			title: "Squeezing like a boss"
+			x: 4.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6AC5E5C9082EA141"
+					type: "advancement"
+					advancement: "integrateddynamics:meneglin_basics/squeezing"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "632ADFCB7D81A8A1"
+					type: "item"
+					item: "minecraft:glowstone_dust"
+					count: 4
+				}
+			]
+			subtitle: "Craft a Squeezer."
+			icon: "integrateddynamics:squeezer"
+			dependencies: ["61D7C304F8F848C5"]
+		}
+		{
+			id: "6B258E6456418C02"
+			title: "Drying like a boss"
+			x: 6.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "635B0E43A0FBB5A7"
+					type: "advancement"
+					advancement: "integrateddynamics:meneglin_basics/drying"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "669AEF7FF7BA3D60"
+					type: "item"
+					item: "minecraft:quartz"
+					count: 6
+				}
+			]
+			subtitle: "Craft a Drying Basin."
+			icon: "integrateddynamics:drying_basin"
+			dependencies: ["64B692212651D14A"]
+		}
+		{
+			id: "6091CE9BBCFFC338"
+			title: "Menril Production"
+			x: 8.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "67499980D50278FD"
+					type: "advancement"
+					advancement: "integrateddynamics:meneglin_basics/menril_production"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6CBAE003BEA4A11C"
+					type: "item"
+					item: "minecraft:repeater"
+					count: 2
+				}
+			]
+			subtitle: "Process Menril Log into Menril Resin and dry it to obtain Crystallized Menril Resin."
+			icon: "integrateddynamics:crystalized_menril_block"
+			dependencies: ["64B692212651D14A"]
+		}
+		{
+			id: "6C6121BA26193768"
+			title: "Logic Programming"
+			x: 10.0d
+			y: -5.25d
+			shape: "square"
+			tasks: [
+				{
+					id: "6F57555D9B26CAED"
+					type: "advancement"
+					advancement: "integrateddynamics:logic_operations/logic_programming"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6EF1A9FC0A7BFC49"
+					type: "item"
+					item: "minecraft:observer"
+				}
+				{
+					id: "671D476203FC5C42"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Open a Logic Programmer's GUI"
+			description: ["Keep a spare variable card in your hotbar and label it after each test."]
+			icon: "integrateddynamics:logic_programmer"
+			dependencies: ["6109AF6E9DC611E4"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6CD31BAB0C0ABD36"
+			title: "Logical List Building"
+			x: 12.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6AB52187A4EBA8B5"
+					type: "advancement"
+					advancement: "integrateddynamics:advanced_operations/logical_list_building"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69B3CCC52ABD24E3"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			subtitle: "Construct a static List with &6Integers&7 1, 10 and 100."
+			icon: "integrateddynamics:variable"
+			dependencies: ["6C6121BA26193768"]
+		}
+		{
+			id: "6C03FC7C039B4E65"
+			title: "Constant Definition"
+			x: 2.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6B515A2054206166"
+					type: "advancement"
+					advancement: "integrateddynamics:logic_operations/constant_definition"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6AD5E03F2ED6A865"
+					type: "item"
+					item: "minecraft:quartz"
+					count: 6
+				}
+			]
+			subtitle: "Define a constant &6Integer&7 Variable Card."
+			icon: "integrateddynamics:variable"
+			dependencies: ["6109AF6E9DC611E4"]
+		}
+		{
+			id: "63BE976329EAFDA5"
+			title: "Arithmetic Addition"
+			x: 4.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6607D4BD35741E79"
+					type: "advancement"
+					advancement: "integrateddynamics:logic_operations/arithmetic_addition"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6F890C74DF628CA7"
+					type: "item"
+					item: "minecraft:repeater"
+					count: 2
+				}
+			]
+			subtitle: "Add two &eNumbers&7 and display the result."
+			icon: "integrateddynamics:variable"
+			dependencies: ["6C03FC7C039B4E65"]
+		}
+		{
+			id: "6076271858B5F811"
+			title: "Variable Materialization"
+			x: 6.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6AE943A0CB8E351C"
+					type: "advancement"
+					advancement: "integrateddynamics:advanced_network_components/variable_materialization"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "695E11E08414F83D"
+					type: "item"
+					item: "minecraft:observer"
+				}
+			]
+			subtitle: "Materialize a variable in a &lMaterializer&r."
+			icon: "integrateddynamics:materializer"
+			dependencies: ["63BE976329EAFDA5"]
+		}
+		{
+			id: "620CD47402654AD5"
+			title: "Dynamic Additions"
+			x: 8.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "69103DF303A1D24D"
+					type: "advancement"
+					advancement: "integrateddynamics:the_value_of_operators/dynamic_additions"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67D03785C6E313A3"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			subtitle: "Invoke the addition Operator dynamically"
+			icon: "integrateddynamics:variable"
+			dependencies: ["6109AF6E9DC611E4"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "68F7701903F183E8"
+			title: "Dynamic List Filtering"
+			x: 10.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6A270AF18E72DA84"
+					type: "advancement"
+					advancement: "integrateddynamics:the_value_of_operators/dynamic_list_filtering"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "62B15457F713924B"
+					type: "item"
+					item: "minecraft:glowstone_dust"
+					count: 4
+				}
+			]
+			subtitle: "Filter an Integer list 1, 10 and 100 to 10."
+			icon: "integrateddynamics:variable"
+			dependencies: ["6109AF6E9DC611E4"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "64738F2340566C73"
+			title: "Creeper Taming"
+			x: 12.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "69032612C13E9C3B"
+					type: "advancement"
+					advancement: "integrateddynamics:challenges/creeper_taming"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "622FF8A54E43589B"
+					type: "item"
+					item: "minecraft:quartz"
+					count: 6
+				}
+				{
+					id: "62CD44929774C4AB"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Show the HP of a Creeper in a Display Panel"
+			icon: "minecraft:creeper_head"
+			dependencies: ["6109AF6E9DC611E4"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6B7395CD551E5187"
+			title: "Recursive Recursion"
+			x: 2.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6B4AFE4DEE4F4382"
+					type: "advancement"
+					advancement: "integrateddynamics:challenges/recursive_recursion"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B0A100255457EFD"
+					type: "item"
+					item: "minecraft:observer"
+				}
+				{
+					id: "6BD7103E1BEB992B"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Create an infinite List, and display it in a Display Panel"
+			icon: "integrateddynamics:variable"
+			dependencies: ["6109AF6E9DC611E4"]
+		}
+		{
+			id: "6C3A55705CF2F931"
+			title: "Smart Pressure Plate"
+			x: 4.0d
+			y: 1.75d
+			shape: "square"
+			tasks: [
+				{
+					id: "6096146A60B18C9D"
+					type: "advancement"
+					advancement: "integrateddynamics:challenges/smart_pressure_plate"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "60ECA861F287486C"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+				{
+					id: "6B644E594F93B9A7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			description: ["Create a system that automatically opens a door when you pass by an Entity Reader based on entity name matching, using a Redstone Writer directly pointing to the door. (Hint: pass an entity name as first argument into the equals operator)", "Test the door twice: once alone and once with a mob beside it. Only your name should open the door."]
+			icon: "integrateddynamics:variable"
+			dependencies: ["6109AF6E9DC611E4"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6439B35B74379A09"
+			title: "Sponge Step Sound"
+			x: 6.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "62F5715B20A7F560"
+					type: "advancement"
+					advancement: "integrateddynamics:challenges/sponge_step_sound"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6F9149C15CDAA271"
+					type: "item"
+					item: "minecraft:glowstone_dust"
+					count: 4
+				}
+				{
+					id: "6C1D2B8C1DF182C0"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Play the step sound of a Wet Sponge block"
+			icon: "minecraft:wet_sponge"
+			dependencies: ["6109AF6E9DC611E4"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6F26C5D2D3FCB363"
+			title: "Tools for Obsidian?"
+			x: 8.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6B8F3069028C969C"
+					type: "advancement"
+					advancement: "integrateddynamics:challenges/tool_for_obsidian"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E0529F0691B29B4"
+					type: "item"
+					item: "minecraft:quartz"
+					count: 6
+				}
+				{
+					id: "6CF672F5399E609A"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Check if a Stone Pickaxe can break an Obsidian block, and show the result in a Display Panel."
+			icon: "minecraft:obsidian"
+			dependencies: ["6109AF6E9DC611E4"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6113BF2266D10151"
+			title: "Lectern NBT"
+			x: 10.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "603E23DB0E887960"
+					type: "advancement"
+					advancement: "integrateddynamics:nbt/lectern_data"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C038CCA7BD97388"
+					type: "item"
+					item: "minecraft:repeater"
+					count: 2
+				}
+			]
+			subtitle: "Read the NBT tag from a machine using a Block Reader, such as the Lectern."
+			icon: "integrateddynamics:variable"
+			dependencies: ["6109AF6E9DC611E4"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "68214D121D37AA78"
+			title: "Lectern NBT Book"
+			x: 12.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6AF2E428BDE9E356"
+					type: "advancement"
+					advancement: "integrateddynamics:nbt/lectern_book"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6937790620D8EBB0"
+					type: "item"
+					item: "minecraft:observer"
+				}
+			]
+			subtitle: "Read the Book NBT field inside a Lectern block on the NBT tag read from a Block Reader."
+			icon: "integrateddynamics:variable"
+			dependencies: ["6113BF2266D10151"]
+		}
+		{
+			id: "62C82D53708EA6DA"
+			title: "Lectern NBT Book Name"
+			x: 2.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6FFC6F4625C2749E"
+					type: "advancement"
+					advancement: "integrateddynamics:nbt/lectern_book_name"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "68984C58A53F79AC"
+					type: "item"
+					item: "minecraft:glowstone_dust"
+					count: 4
+				}
+			]
+			description: ["Read the name (id) of a book inside a Lectern block by applying an NBT Path expression on the NBT tag read from a Block Reader."]
+			icon: "integrateddynamics:variable"
+			dependencies: ["6109AF6E9DC611E4"]
+		}
+		{
+			id: "6AFBCD9DA0E418EF"
+			title: "Recipe Reading"
+			x: 4.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "61A2ABE4E453DD99"
+					type: "advancement"
+					advancement: "integrateddynamics:recipe_handling/recipe_reading"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6370C4852E391183"
+					type: "item"
+					item: "minecraft:quartz"
+					count: 6
+				}
+			]
+			subtitle: "Read the list of recipes from a machine (like the Crafting Table) using a Machine Reader."
+			icon: "integrateddynamics:variable"
+			dependencies: ["6109AF6E9DC611E4"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "616901256A96DDD3"
+			title: "Recipe Creation"
+			x: 6.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6EB2F67C06F6715F"
+					type: "advancement"
+					advancement: "integrateddynamics:recipe_handling/recipe_creation"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6AF7DB880D04DB11"
+					type: "item"
+					item: "minecraft:repeater"
+					count: 2
+				}
+			]
+			subtitle: "Visually create a &8Recipe&7 using the Logic Programmer."
+			icon: "integrateddynamics:variable"
+			dependencies: ["6AFBCD9DA0E418EF"]
+		}
+		{
+			id: "628802D3740BD858"
+			title: "Recipe Lookup"
+			x: 8.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "64E2001C7F6BEE5E"
+					type: "advancement"
+					advancement: "integrateddynamics:recipe_handling/recipe_lookup"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "618B8A9F8190D86C"
+					type: "item"
+					item: "minecraft:observer"
+				}
+			]
+			subtitle: "Dynamically lookup the recipe of a Chest using a Machine Reader."
+			icon: "integrateddynamics:variable"
+			dependencies: ["616901256A96DDD3"]
+		}
+		{
+			id: "63713907B4E440D6"
+			title: "Redstone Observement"
+			x: 10.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6BF2DA91D10664AB"
+					type: "advancement"
+					advancement: "integrateddynamics:aspects/redstone_observement"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A5CC125F21F59F0"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			subtitle: "Place an &6Integer&7 variable card in a Display Panel."
+			icon: "integrateddynamics:variable"
+			dependencies: ["6109AF6E9DC611E4"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "69E5FBE86F6207B6"
+			title: "Redstone Transmission"
+			x: 12.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "69473858033F9561"
+					type: "advancement"
+					advancement: "integrateddynamics:aspects/redstone_transmission"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "662DA4F5646EEC8E"
+					type: "item"
+					item: "minecraft:glowstone_dust"
+					count: 4
+				}
+			]
+			subtitle: "Let a Redstone Writer write a maximal integer redstone level that was read by a Redstone Reader."
+			icon: "integrateddynamics:variable"
+			dependencies: ["63713907B4E440D6"]
+		}
+		{
+			id: "693E5E8F7CBF4B7E"
+			title: "Occupied or Empty"
+			x: 4.0d
+			y: 0.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6A1C38305FFEB131"
+					type: "item"
+					item: "minecraft:comparator"
+					count: 2
+				}
+				{
+					id: "69A861B4571670A7"
+					type: "item"
+					item: "minecraft:trapped_chest"
+					count: 2
+				}
+				{
+					id: "64E74116ED8CBCF6"
+					type: "item"
+					item: "minecraft:redstone_lamp"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "6F30633CCF2D32E9"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 12
+				}
+				{
+					id: "6176FCF53FB2021C"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Build a vanilla reference circuit beside the reader. Compare the signals at zero, half and full capacity."
+			description: ["Milestone: Smart Pressure Plate. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:comparator"
+			dependencies: ["6C3A55705CF2F931"]
+		}
+		{
+			id: "653F438025E891BE"
+			title: "Overflow Hotline"
+			x: 10.0d
+			y: -4.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6B82938B3CD9184D"
+					type: "item"
+					item: "create:stockpile_switch"
+				}
+				{
+					id: "6CF8EAC342509210"
+					type: "item"
+					item: "minecraft:bell"
+				}
+				{
+					id: "6D1A48653AE13625"
+					type: "item"
+					item: "minecraft:hopper"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "62BF32C97508D7D0"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 2
+				}
+				{
+					id: "6242B83ECFEDE720"
+					type: "item"
+					item: "minecraft:name_tag"
+				}
+				{
+					id: "6A7EABBD6AB67079"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Fit a mechanical buffer with an alarm so a stalled output never goes unnoticed."
+			description: ["Milestone: Logic Programming. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:comparator"
+			dependencies: ["6C6121BA26193768"]
+		}
+	]
+}

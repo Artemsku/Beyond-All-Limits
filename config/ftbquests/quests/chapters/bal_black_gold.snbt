@@ -1,0 +1,539 @@
+{
+	filename: "bal_black_gold"
+	id: "629739628263B0F8"
+	title: "Black Gold"
+	icon: "minecraft:bucket"
+	group: "61FFF69D318A78C6"
+	order_index: 33
+	quest_links: []
+	quests: [
+		{
+			id: "68B453385127ADE8"
+			title: "Black Gold • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6495FDF2D9263BDE"
+					type: "item"
+					item: "minecraft:bucket"
+				}
+				{
+					id: "6F8BCA353FE39FD6"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "6D99D6C18A3265C5"
+					type: "item"
+					item: "minecraft:torch"
+					count: 8
+				}
+			]
+			subtitle: "Survey first. Plan separate outlets for each fraction before feeding crude oil into a tower."
+			description: ["Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "minecraft:bucket"
+			size: 1.3d
+		}
+		{
+			id: "67BCC01452FE5D31"
+			title: "Baku Blowout Blast"
+			x: 2.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6075005313A5E157"
+					type: "advancement"
+					advancement: "immersivepetroleum:main/mb_derrick"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "64F172D3A3BEDA7A"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 5
+				}
+				{
+					id: "61E2C1B45D19B044"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Form the Derrick"
+			icon: "immersivepetroleum:derrick"
+			dependencies: ["68B453385127ADE8"]
+		}
+		{
+			id: "68916337BD755D12"
+			title: "Self leveling Glory!"
+			x: 4.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "60984BBE926985C2"
+					type: "advancement"
+					advancement: "immersivepetroleum:main/mb_oiltank"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B68345286BA3DBA"
+					type: "item"
+					item: "minecraft:glass"
+					count: 12
+				}
+				{
+					id: "6028B712692DAAC5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Form the Oil-Tank"
+			icon: "immersivepetroleum:oiltank"
+			dependencies: ["67BCC01452FE5D31"]
+		}
+		{
+			id: "6946728F1B04ECD3"
+			title: "This sucks!"
+			x: 6.0d
+			y: -3.5d
+			shape: "square"
+			tasks: [
+				{
+					id: "6FCCD7FC95B97E92"
+					type: "advancement"
+					advancement: "immersivepetroleum:main/mb_pumpjack"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A2ED07D00028C0F"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 8
+				}
+				{
+					id: "6BA228D496CEB0CF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Form the Pumpjack"
+			description: ["Survey the deposit before pouring the foundation. Plan a pipe route out of the pump site."]
+			icon: "immersivepetroleum:pumpjack"
+			dependencies: ["67BCC01452FE5D31"]
+		}
+		{
+			id: "6020EF5E9057B75A"
+			title: "This is only the Beginning"
+			x: 8.0d
+			y: -3.5d
+			shape: "square"
+			tasks: [
+				{
+					id: "6E878E094A6AE5E5"
+					type: "advancement"
+					advancement: "immersivepetroleum:main/mb_distillationtower"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67D6A9D8A848E954"
+					type: "item"
+					item: "minecraft:coal"
+					count: 10
+				}
+				{
+					id: "6D3B110A45A476C2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Form the Distillation Tower"
+			description: ["Put a marked tank on each output. A full tank can interrupt an otherwise sound refinery."]
+			icon: "immersivepetroleum:distillation_tower"
+			dependencies: ["6946728F1B04ECD3"]
+		}
+		{
+			id: "68114FB8198CA5BD"
+			title: "It's so sticky!"
+			x: 10.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "67BAB0E564A9100F"
+					type: "advancement"
+					advancement: "immersivepetroleum:main/bitumen"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "62335A7AF5DF9D28"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 6
+				}
+			]
+			subtitle: "Pick up some Bitumen"
+			icon: "immersivepetroleum:bitumen"
+			dependencies: ["6020EF5E9057B75A"]
+		}
+		{
+			id: "6766F7BB7E299B12"
+			title: "This thing is Massive!"
+			x: 12.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "68DB4BEA0DE26432"
+					type: "advancement"
+					advancement: "immersivepetroleum:main/mb_cokerunit"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6EADE7F739E41F00"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 5
+				}
+				{
+					id: "656227936FEF1EA2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Form the Coker Unit"
+			icon: "immersivepetroleum:coker_unit"
+			dependencies: ["68114FB8198CA5BD"]
+		}
+		{
+			id: "6F5A51F7EAE2CEFE"
+			title: "Can we keep it, please?"
+			x: 2.0d
+			y: 0.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "68A969BA11ABC882"
+					type: "advancement"
+					advancement: "immersivepetroleum:main/petcoke"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "62009492214647A0"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 8
+				}
+			]
+			subtitle: "Pick up some Petcoke"
+			icon: "immersivepetroleum:petcoke"
+			dependencies: ["68B453385127ADE8"]
+		}
+		{
+			id: "6D55CE4C422F61D7"
+			title: "The Shukhov Shuffle"
+			x: 4.0d
+			y: 0.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "67DE2987407EF1A0"
+					type: "advancement"
+					advancement: "immersivepetroleum:main/kerosene"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B2B50E918E0A429"
+					type: "item"
+					item: "minecraft:coal"
+					count: 10
+				}
+			]
+			subtitle: "Convert Kerosene into Benzol and Sulfurized Diesel"
+			icon: "immersivepetroleum:benzol_bucket"
+			dependencies: ["68B453385127ADE8"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "635C657FB67C45E6"
+			title: "Overpowering Octane"
+			x: 6.0d
+			y: 0.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6BB6C2B5F7E37B1F"
+					type: "advancement"
+					advancement: "immersivepetroleum:main/gasoline"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6DDBBE26461600B4"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 6
+				}
+				{
+					id: "6AF16B17F02B44B2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Upgrade some Naphtha into Gasoline"
+			icon: "immersivepetroleum:gasoline_bucket"
+			dependencies: ["6D55CE4C422F61D7"]
+		}
+		{
+			id: "69552F1624791A7E"
+			title: "Fortunate Son"
+			x: 8.0d
+			y: 0.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "602807F4F74A373B"
+					type: "advancement"
+					advancement: "immersivepetroleum:main/napalm"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "66B4963362D34577"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 5
+				}
+			]
+			subtitle: "Mix some Napalm"
+			icon: "immersivepetroleum:napalm_bucket"
+			dependencies: ["635C657FB67C45E6"]
+		}
+		{
+			id: "60065FA10B2566FD"
+			title: "Clean™ Diesel"
+			x: 10.0d
+			y: 0.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6B5505CF77A27326"
+					type: "advancement"
+					advancement: "immersivepetroleum:main/mb_hydrotreater"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6728ACFCA3475E71"
+					type: "item"
+					item: "minecraft:glass"
+					count: 12
+				}
+				{
+					id: "6937D650A3583860"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Form the High-Pressure Refinery Unit"
+			icon: "immersivepetroleum:hydrotreater"
+			dependencies: ["68B453385127ADE8"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6E7471FBBEA66517"
+			title: "Deadly Sauna"
+			x: 12.0d
+			y: 0.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6DFC7BACB664FA3E"
+					type: "advancement"
+					advancement: "immersivepetroleum:main/cracking"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65977BBB7B0E2B41"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 8
+				}
+			]
+			subtitle: "Use the HPRU to crack some Naphtha"
+			icon: "immersivepetroleum:petroleum_gas_bucket"
+			dependencies: ["60065FA10B2566FD"]
+		}
+		{
+			id: "630E0A264DC0FCB5"
+			title: "Nu-Modern Materials"
+			x: 2.0d
+			y: 3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "62800D83E54C6D94"
+					type: "advancement"
+					advancement: "immersivepetroleum:main/duroplast"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69A710690FF15B86"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 6
+				}
+				{
+					id: "614894836FB3097D"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Produce duroplast blocks from petroleum"
+			icon: "immersiveengineering:duroplast"
+			dependencies: ["68B453385127ADE8"]
+		}
+		{
+			id: "672A0CE28E23FFFD"
+			title: "How do I build this thing?"
+			x: 4.0d
+			y: 3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6F2F82EF80235669"
+					type: "advancement"
+					advancement: "immersivepetroleum:main/projector"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6109060EEE3264FE"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 5
+				}
+			]
+			subtitle: "Craft the Projector"
+			icon: "immersivepetroleum:projector"
+			dependencies: ["68B453385127ADE8"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6BFC24895FE9870E"
+			title: "Spill Response"
+			x: 6.0d
+			y: -4.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6195A7E618EC11FF"
+					type: "item"
+					item: "minecraft:sponge"
+				}
+				{
+					id: "670C121D7858839D"
+					type: "item"
+					item: "minecraft:bucket"
+					count: 4
+				}
+				{
+					id: "67FDEF3D8D56763A"
+					type: "item"
+					item: "minecraft:sand"
+					count: 32
+				}
+			]
+			rewards: [
+				{
+					id: "69C458C9FC882F30"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 2
+				}
+				{
+					id: "6B0347F847DD780C"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 8
+				}
+			]
+			description: ["Stock an emergency locker near the water. Use solid blocks to contain oil and reserve the sponge for water.", "Milestone: This sucks!. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:bucket"
+			dependencies: ["6946728F1B04ECD3"]
+		}
+		{
+			id: "6E74F711ADD5D5FF"
+			title: "Harbour Fuel Depot"
+			x: 8.0d
+			y: -2.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6E8FBA38A8D7C35B"
+					type: "item"
+					item: "immersiveengineering:fluid_pipe"
+					count: 12
+				}
+				{
+					id: "6DC7EBAAAF4376B7"
+					type: "item"
+					item: "create:fluid_tank"
+					count: 4
+				}
+				{
+					id: "620DC571829505C3"
+					type: "item"
+					item: "minecraft:barrel"
+					count: 6
+				}
+			]
+			rewards: [
+				{
+					id: "6CF28BFCA0BC05DC"
+					type: "item"
+					item: "minecraft:emerald_block"
+				}
+				{
+					id: "64CD0C892BFE5F8B"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			subtitle: "Reserve a separate berth for each fuel. Keep the tanks isolated when testing the pipework."
+			description: ["Milestone: This is only the Beginning. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:bucket"
+			dependencies: ["6020EF5E9057B75A"]
+		}
+	]
+}

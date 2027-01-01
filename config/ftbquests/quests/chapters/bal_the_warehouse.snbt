@@ -1,0 +1,763 @@
+{
+	filename: "bal_the_warehouse"
+	id: "6FD6DC1354624C9B"
+	title: "The Warehouse"
+	icon: "minecraft:chest"
+	group: "61FFF69D318A78C6"
+	order_index: 31
+	quest_links: []
+	quests: [
+		{
+			id: "6336D0447EBD09E5"
+			title: "The Warehouse • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6D6918B4311F574F"
+					type: "item"
+					item: "minecraft:quartz"
+					count: 8
+				}
+				{
+					id: "6482194E7DC84602"
+					type: "item"
+					item: "minecraft:chest"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "6C1B71EDE4E17422"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Keep a physical chest outside the network with enough parts to restore power after an outage."
+			description: ["Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "minecraft:chest"
+			size: 1.3d
+		}
+		{
+			id: "6BDD6B500994398E"
+			title: "Wireless"
+			x: 2.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "66034B12B50B2DD1"
+					type: "advancement"
+					advancement: "refinedstorage:wireless"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6BF7842DFDC24245"
+					type: "item"
+					item: "minecraft:glass"
+					count: 12
+				}
+			]
+			subtitle: "Transmit a network signal with a Wireless Transmitter"
+			icon: "refinedstorage:wireless_transmitter"
+			dependencies: ["6336D0447EBD09E5"]
+		}
+		{
+			id: "6E1EDA8E1E0247DB"
+			title: "No cables required"
+			x: 4.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "68603EFB525DC576"
+					type: "advancement"
+					advancement: "refinedstorage:no_cables_required"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65D6D7F40EA4AF73"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 10
+				}
+			]
+			description: ["Add extra components to your network without using cables by using a Network Transmitter, Network Receiver and Network Card"]
+			icon: "refinedstorage:network_transmitter"
+			dependencies: ["6BDD6B500994398E"]
+		}
+		{
+			id: "66A7583B52681DA6"
+			title: "Wireless fluids"
+			x: 6.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6EA4BB3918291FEF"
+					type: "advancement"
+					advancement: "refinedstorage:wireless_fluids"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "605C4DFEE3884465"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 5
+				}
+			]
+			subtitle: "Interact with your fluid storage wirelessly with a Wireless Fluid Grid"
+			icon: "refinedstorage:wireless_fluid_grid"
+			dependencies: ["6BDD6B500994398E"]
+		}
+		{
+			id: "6542C49928407C33"
+			title: "Wireless items"
+			x: 8.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "61696265C4EDDC74"
+					type: "advancement"
+					advancement: "refinedstorage:wireless_items"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67D3F0CA1F38D10B"
+					type: "item"
+					item: "minecraft:quartz"
+					count: 6
+				}
+			]
+			subtitle: "Interact with your item storage wirelessly with a Wireless Grid"
+			icon: "refinedstorage:wireless_grid"
+			dependencies: ["6BDD6B500994398E"]
+		}
+		{
+			id: "6DCA1F8D460D6E57"
+			title: "Wireless monitoring"
+			x: 10.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6A2764069B623964"
+					type: "advancement"
+					advancement: "refinedstorage:wireless_monitoring"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "61DC41700BE82895"
+					type: "item"
+					item: "minecraft:hopper"
+				}
+			]
+			subtitle: "Check the status of your crafting tasks wirelessly with a Wireless Crafting Monitor"
+			icon: "refinedstorage:wireless_crafting_monitor"
+			dependencies: ["6BDD6B500994398E"]
+		}
+		{
+			id: "6ADE9BA5A0104AA5"
+			title: "Better than a barrel"
+			x: 12.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "643EA52950E43258"
+					type: "advancement"
+					advancement: "refinedstorage:better_than_a_barrel"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "63D795ECF10BA076"
+					type: "item"
+					item: "minecraft:glass"
+					count: 12
+				}
+			]
+			subtitle: "Craft a Storage Monitor to view, insert or extract items of a network"
+			icon: "refinedstorage:storage_monitor"
+			dependencies: ["6336D0447EBD09E5"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6B23BB85C7ED7E6C"
+			title: "Autocrafting"
+			x: 2.0d
+			y: -1.75d
+			shape: "square"
+			tasks: [
+				{
+					id: "693921194E320FAD"
+					type: "advancement"
+					advancement: "refinedstorage:autocrafting"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65C67EC114452AB1"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 5
+				}
+				{
+					id: "6905D0E8581EBE76"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Craft a Crafter"
+			description: ["Face the crafter toward the inventory you intend to automate. A chest makes a cheap test target."]
+			icon: "refinedstorage:crafter"
+			dependencies: ["6336D0447EBD09E5"]
+		}
+		{
+			id: "6100F1A8AE5DD537"
+			title: "Managing patterns"
+			x: 4.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6241327CA4E6EF5F"
+					type: "advancement"
+					advancement: "refinedstorage:managing_patterns"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "698B15238BD84F3A"
+					type: "item"
+					item: "minecraft:quartz"
+					count: 6
+				}
+			]
+			subtitle: "Craft a Crafter Manager to manage your patterns in a better way"
+			icon: "refinedstorage:crafter_manager"
+			dependencies: ["6B23BB85C7ED7E6C"]
+		}
+		{
+			id: "65A6451A613BBB9C"
+			title: "Monitoring"
+			x: 6.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "604FE3981F12D396"
+					type: "advancement"
+					advancement: "refinedstorage:monitoring"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6F2F8422CC247A4A"
+					type: "item"
+					item: "minecraft:hopper"
+				}
+			]
+			subtitle: "Check the status of your crafting tasks with a Crafting Monitor"
+			icon: "refinedstorage:crafting_monitor"
+			dependencies: ["6B23BB85C7ED7E6C"]
+		}
+		{
+			id: "6DAA371056ABC9C5"
+			title: "Crafting on demand"
+			x: 8.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6901E10A0FEC79C8"
+					type: "advancement"
+					advancement: "refinedstorage:crafting_on_demand"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6BBA7F05B240F108"
+					type: "item"
+					item: "minecraft:glass"
+					count: 12
+				}
+			]
+			subtitle: "Use a Crafting Upgrade in a Interface, Exporter or Constructor to craft items and blocks on demand"
+			icon: "refinedstorage:crafting_upgrade"
+			dependencies: ["6336D0447EBD09E5"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "603A126718E68BCD"
+			title: "Connecting"
+			x: 10.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6622805EB7F39008"
+					type: "advancement"
+					advancement: "refinedstorage:connecting"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "61B69035CEB0F134"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 10
+				}
+			]
+			subtitle: "You can place all the devices next to each other to connect them up, or, use Cable"
+			icon: "refinedstorage:cable"
+			dependencies: ["6336D0447EBD09E5"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6FFB5A3BE4C91363"
+			title: "Conditional connecting"
+			x: 12.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6B9AD7F9A521454F"
+					type: "advancement"
+					advancement: "refinedstorage:conditional_connecting"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6EC51BD2910EB90B"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 5
+				}
+			]
+			subtitle: "Craft a Relay to control if a network signal can pass with redstone"
+			icon: "refinedstorage:relay"
+			dependencies: ["603A126718E68BCD"]
+		}
+		{
+			id: "6B6C0E93D0B049D9"
+			title: "Drives"
+			x: 2.0d
+			y: 1.75d
+			shape: "square"
+			tasks: [
+				{
+					id: "690F3236C3A4C146"
+					type: "advancement"
+					advancement: "refinedstorage:drives"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6AA83F3E0771FF42"
+					type: "item"
+					item: "minecraft:hopper"
+				}
+				{
+					id: "66C43F12AA3F4E64"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Craft a Disk Drive to be able to store your disks"
+			description: ["One drive can hold several disks. Check network power before troubleshooting missing contents."]
+			icon: "refinedstorage:disk_drive"
+			dependencies: ["6336D0447EBD09E5"]
+		}
+		{
+			id: "64D02331D3D43AC3"
+			title: "Manipulating disks"
+			x: 4.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "663389E83A4934BB"
+					type: "advancement"
+					advancement: "refinedstorage:manipulating_disks"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "61E1F145276F2594"
+					type: "item"
+					item: "minecraft:glass"
+					count: 12
+				}
+			]
+			subtitle: "Use a Disk Manipulator to easily modify contents of disks"
+			icon: "refinedstorage:disk_manipulator"
+			dependencies: ["6B6C0E93D0B049D9"]
+		}
+		{
+			id: "6AE6CC44C1F632BF"
+			title: "Upgrading your Grid"
+			x: 6.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6067FB282BE680EF"
+					type: "advancement"
+					advancement: "refinedstorage:upgrading_your_grid"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "687617124BC073F8"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 10
+				}
+			]
+			subtitle: "Upgrade your Grid to a Crafting Grid to get crafting abilities in your Grid"
+			icon: "refinedstorage:crafting_grid"
+			dependencies: ["6336D0447EBD09E5"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6496CD8B6C5BA68E"
+			title: "Exporting"
+			x: 8.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "66A870BEEAEBD0A8"
+					type: "advancement"
+					advancement: "refinedstorage:exporting"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C4B5985B7800EA9"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 5
+				}
+			]
+			subtitle: "Get items or fluids out of the storage network with an Exporter"
+			icon: "refinedstorage:exporter"
+			dependencies: ["6336D0447EBD09E5"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "65DC9BF8ED3117D9"
+			title: "Construction"
+			x: 10.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6500FBDE1111AA54"
+					type: "advancement"
+					advancement: "refinedstorage:construction"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6503920CBC652748"
+					type: "item"
+					item: "minecraft:quartz"
+					count: 6
+				}
+			]
+			subtitle: "Get blocks or fluids out of the storage network with a Constructor"
+			icon: "refinedstorage:constructor"
+			dependencies: ["6496CD8B6C5BA68E"]
+		}
+		{
+			id: "6CB5E705B687477F"
+			title: "Detecting"
+			x: 12.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6CA51B77501AEED6"
+					type: "advancement"
+					advancement: "refinedstorage:detecting"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "64D1D9268E2A2EA0"
+					type: "item"
+					item: "minecraft:hopper"
+				}
+			]
+			subtitle: "Detect items or fluids in the network with the Detector"
+			icon: "refinedstorage:detector"
+			dependencies: ["6336D0447EBD09E5"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "69A621F6B47424DA"
+			title: "Importing"
+			x: 2.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6E16BD27C99CE208"
+					type: "advancement"
+					advancement: "refinedstorage:importing"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6869D6AE908D9209"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 10
+				}
+			]
+			subtitle: "Get items or fluids into the storage network with an Importer"
+			icon: "refinedstorage:importer"
+			dependencies: ["6336D0447EBD09E5"]
+		}
+		{
+			id: "62662C131ABCD985"
+			title: "Destruction"
+			x: 4.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "64E5726A0CCB508E"
+					type: "advancement"
+					advancement: "refinedstorage:destruction"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6470E5D7AAADB35A"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 5
+				}
+			]
+			subtitle: "Get blocks or fluids into the storage network with a Destructor"
+			icon: "refinedstorage:destructor"
+			dependencies: ["69A621F6B47424DA"]
+		}
+		{
+			id: "6A3DB3F9FF1B696C"
+			title: "Interface to the world"
+			x: 6.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "698546751952B806"
+					type: "advancement"
+					advancement: "refinedstorage:interface_to_the_world"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6488DDD0C2F6A19F"
+					type: "item"
+					item: "minecraft:quartz"
+					count: 6
+				}
+			]
+			subtitle: "Export and import items at the same time with an Interface"
+			icon: "refinedstorage:interface"
+			dependencies: ["6336D0447EBD09E5"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "64D6754F300BEDCD"
+			title: "Security"
+			x: 8.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6258FDFF35B578AA"
+					type: "advancement"
+					advancement: "refinedstorage:security"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "624EF49DAB8EFDDF"
+					type: "item"
+					item: "minecraft:hopper"
+				}
+			]
+			subtitle: "Secure your network with a Security Manager and a Security Card"
+			icon: "refinedstorage:security_manager"
+			dependencies: ["6336D0447EBD09E5"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "653E76E98005C955"
+			title: "Storing externally"
+			x: 10.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6056C07C9E3A6F91"
+					type: "advancement"
+					advancement: "refinedstorage:storing_externally"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "68600FA625E1DF2D"
+					type: "item"
+					item: "minecraft:glass"
+					count: 12
+				}
+			]
+			subtitle: "Use an External Storage to provide the network with storage from an external block like a chest"
+			icon: "refinedstorage:external_storage"
+			dependencies: ["6336D0447EBD09E5"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6FAF4D69D13384B0"
+			title: "Upgrading"
+			x: 12.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6097848A028B97FD"
+					type: "advancement"
+					advancement: "refinedstorage:upgrading"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "648BBC74C1A549AE"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 10
+				}
+			]
+			subtitle: "Craft an Upgrade to improve various devices"
+			icon: "refinedstorage:upgrade"
+			dependencies: ["6336D0447EBD09E5"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "62397EBEBC80FE14"
+			title: "Cold Backup"
+			x: 2.0d
+			y: -3.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "66673532E3E758A0"
+					type: "item"
+					item: "refinedstorage:disk_drive"
+				}
+				{
+					id: "6D647C89A663E061"
+					type: "item"
+					item: "refinedstorage:1k_storage_disk"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "6CA12608F375C48B"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+				{
+					id: "6973BEDEFB329893"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 3
+				}
+			]
+			description: ["Label a spare pair of disks before migrating the main warehouse. Present the drive and both disks together.", "Milestone: Autocrafting. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:chest"
+			dependencies: ["6B23BB85C7ED7E6C"]
+		}
+		{
+			id: "67F0FCA3F5FC810C"
+			title: "Two Archives"
+			x: 2.0d
+			y: 3.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "695786E3B9DE26B2"
+					type: "item"
+					item: "ae2:item_storage_cell_1k"
+				}
+				{
+					id: "6C89D3FF16419135"
+					type: "item"
+					item: "refinedstorage:4k_storage_disk"
+				}
+				{
+					id: "6D1E3855BCC01103"
+					type: "item"
+					item: "minecraft:ender_chest"
+				}
+			]
+			rewards: [
+				{
+					id: "6268BFDB59E248A0"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 3
+				}
+				{
+					id: "62FFFA6BE95CC8CE"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Set aside a sample stock for each system. Never expose the same external inventory to both at once."
+			description: ["Milestone: Drives. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:chest"
+			dependencies: ["6B6C0E93D0B049D9"]
+		}
+	]
+}

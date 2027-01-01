@@ -1,0 +1,911 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "thermal"
+	group: ""
+	icon: "thermal:machine_pulverizer"
+	id: "7615B2671106CECE"
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["520BDFBF9F077C4F"]
+			id: "354FE47B9E3C0A15"
+			rewards: [{
+				count: 4
+				id: "120DDDF5D5455725"
+				item: "thermal:tin_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.3d
+			subtitle: "The Pulverizer grinds ores into dusts with bonus output. Thermal's first and most useful machine."
+			tasks: [{
+				id: "0777464E2E975D99"
+				item: "thermal:machine_pulverizer"
+				type: "item"
+			}]
+			title: "Pulverizer"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["354FE47B9E3C0A15"]
+			id: "12BB3A40C53EDC60"
+			rewards: [{
+				count: 8
+				id: "1D29397C2A145438"
+				item: "minecraft:redstone"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Redstone Furnace smelts with Forge Energy. Faster than a vanilla furnace and far more convenient."
+			tasks: [{
+				id: "4990AC7AFBC02105"
+				item: "thermal:machine_furnace"
+				type: "item"
+			}]
+			title: "Redstone Furnace"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12BB3A40C53EDC60"]
+			id: "6B3BE5A0F59FD1C1"
+			rewards: [{
+				count: 4
+				id: "669A321244ABBDD7"
+				item: "thermal:tin_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Sawmill turns logs into planks and sawdust. Six planks per log instead of four."
+			tasks: [{
+				id: "2DB4C80EF05417CB"
+				item: "thermal:machine_sawmill"
+				type: "item"
+			}]
+			title: "Sawmill"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "016512322A5A53EB"
+			rewards: [{
+				count: 2
+				id: "4713D2D65D37B30F"
+				item: "thermal:invar_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Induction Smelter alloys metals and processes ores with sand. The heart of Thermal metallurgy."
+			tasks: [{
+				id: "1F596E208B394EC5"
+				item: "thermal:machine_smelter"
+				type: "item"
+			}]
+			title: "Induction Smelter"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["016512322A5A53EB"]
+			id: "2C717153347BD73B"
+			rewards: [{
+				count: 2
+				id: "1AD57E16F1A17E57"
+				item: "thermal:lead_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Centrifuge splits mixed materials into their components. Essential for rare dusts and fluids."
+			tasks: [{
+				id: "52A8478D812C2B22"
+				item: "thermal:machine_centrifuge"
+				type: "item"
+			}]
+			title: "Centrifugal Separator"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C717153347BD73B"]
+			id: "24C5C01B7C40AD6E"
+			rewards: [{
+				count: 2
+				id: "6666D3F897790A7F"
+				item: "thermal:silver_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Blast Chiller freezes fluids into solids. Ice, snow and metal casting all happen here."
+			tasks: [{
+				id: "0CA4CD14A4FED4BE"
+				item: "thermal:machine_chiller"
+				type: "item"
+			}]
+			title: "Blast Chiller"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["24C5C01B7C40AD6E"]
+			id: "2F7EA5600C227634"
+			rewards: [{
+				count: 2
+				id: "5E1C06C2628C9296"
+				item: "thermal:invar_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Crucible melts items into fluids. Feed it cobblestone for endless lava."
+			tasks: [{
+				id: "10126673C92B90C0"
+				item: "thermal:machine_crucible"
+				type: "item"
+			}]
+			title: "Magmatic Crucible"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			id: "29768270CB6069AC"
+			rewards: [{
+				count: 4
+				id: "1FBBA38DAF649D75"
+				item: "thermal:tin_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Still refines fluids into fractions - oil into fuel, water into clean water."
+			tasks: [{
+				id: "4EBAF7694868689B"
+				item: "thermal:machine_refinery"
+				type: "item"
+			}]
+			title: "Fractionating Still"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["29768270CB6069AC"]
+			id: "02710282F037EB1D"
+			rewards: [{
+				count: 2
+				id: "1FD07BB1814445BA"
+				item: "thermal:steel_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Converter turns coal and wood into tar, oil and charcoal gas. A chemical powerhouse."
+			tasks: [{
+				id: "71DB84BB87DDEBD3"
+				item: "thermal:machine_pyrolyzer"
+				type: "item"
+			}]
+			title: "Pyrolytic Converter"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			id: "67F1E7FCEBEB3EF6"
+			rewards: [{
+				count: 4
+				id: "11F33B454BA3BB56"
+				item: "thermal:phytosoil"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Insolator grows crops and saplings with light, water and Phytogro. Industrial farming."
+			tasks: [{
+				id: "051582D4C26FE191"
+				item: "thermal:machine_insolator"
+				type: "item"
+			}]
+			title: "Phytogenic Insolator"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			id: "446D97B6511EA7D8"
+			rewards: [{
+				count: 4
+				id: "67DCF02C93076AA3"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Press stamps ingots into plates, coins and gears. Every Thermal component starts as a plate."
+			tasks: [{
+				id: "5ECB194A78D4FDF4"
+				item: "thermal:machine_press"
+				type: "item"
+			}]
+			title: "Multiservo Press"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			id: "0405C2512864493A"
+			rewards: [{
+				count: 2
+				id: "68D8DDCC39C362E0"
+				item: "thermal:silver_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Crystallizer grows crystals from fluids. It is the only way to make some Thermal materials."
+			tasks: [{
+				id: "2B9B401562B86844"
+				item: "thermal:machine_crystallizer"
+				type: "item"
+			}]
+			title: "Fluid Crystallizer"
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0405C2512864493A"]
+			id: "4100F3B3E1F7156A"
+			rewards: [{
+				count: 4
+				id: "4FD8284C979BFC3B"
+				item: "thermal:fluid_duct"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Encapsulator fills buckets, bottles and flasks automatically. Pair it with a Still."
+			tasks: [{
+				id: "0AA1CC0637FE71B0"
+				item: "thermal:machine_bottler"
+				type: "item"
+			}]
+			title: "Fluid Encapsulator"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4100F3B3E1F7156A"]
+			id: "0E76864D61B611A2"
+			rewards: [{
+				count: 8
+				id: "698EF16213518465"
+				item: "minecraft:nether_wart"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Brewer makes potions without a Brewing Stand. It runs on energy and never runs out of bottles."
+			tasks: [{
+				id: "6A1C37262ED5DF31"
+				item: "thermal:machine_brewer"
+				type: "item"
+			}]
+			title: "Alchemical Brewer"
+			x: 26.0d
+			y: 0.0d
+		}
+		{
+			id: "59EF7CC2332EC5AF"
+			rewards: [
+				{
+					count: 4
+					id: "74F869DD394DD30C"
+					item: "thermal:steel_ingot"
+					type: "item"
+				}
+				{
+					id: "125D2FEDC620A0F7"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "The Fabricator crafts recipes in sequence. Load a pattern and it builds components for you."
+			tasks: [{
+				id: "00351AEB78965A69"
+				item: "thermal:machine_crafter"
+				type: "item"
+			}]
+			title: "Sequential Fabricator"
+			x: 28.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["354FE47B9E3C0A15"]
+			id: "7C508679960CD127"
+			rewards: [{
+				count: 8
+				id: "22EFC75F195F3E5B"
+				item: "minecraft:redstone"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Stirling Dynamo burns solid fuel for Forge Energy. Your first reliable generator."
+			tasks: [{
+				id: "1068E8B6604EEA31"
+				item: "thermal:dynamo_stirling"
+				type: "item"
+			}]
+			title: "Stirling Dynamo"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7C508679960CD127"]
+			id: "22D74BAF4B708262"
+			rewards: [{
+				id: "50B766D098301E70"
+				item: "minecraft:lava_bucket"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Magmatic Dynamo runs on lava. Cheap power if you have a lava source nearby."
+			tasks: [{
+				id: "6084FF4494E22EBE"
+				item: "thermal:dynamo_magmatic"
+				type: "item"
+			}]
+			title: "Magmatic Dynamo"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7C508679960CD127"]
+			id: "68184BFA66A12848"
+			shape: "square"
+			subtitle: "The Compression Dynamo burns fluids - refined fuel, tree oil, even water if you are desperate."
+			tasks: [{
+				id: "36CA019C03E5BCCB"
+				item: "thermal:dynamo_compression"
+				type: "item"
+			}]
+			title: "Compression Dynamo"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7C508679960CD127"]
+			id: "3509132324AE6EF0"
+			rewards: [{
+				count: 8
+				id: "0842EB9A33036648"
+				item: "thermal:bronze_coin"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Numismatic Dynamo burns coins for power. A strange but effective way to turn money into energy."
+			tasks: [{
+				id: "503477501B3319A1"
+				item: "thermal:dynamo_numismatic"
+				type: "item"
+			}]
+			title: "Numismatic Dynamo"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7C508679960CD127"]
+			id: "56AF227EEBCE3144"
+			rewards: [{
+				count: 8
+				id: "59C8213F97A179CE"
+				item: "minecraft:lapis_lazuli"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Lapidary Dynamo burns gems. Diamonds, emeralds and lapis all make excellent fuel."
+			tasks: [{
+				id: "36208103DF591316"
+				item: "thermal:dynamo_lapidary"
+				type: "item"
+			}]
+			title: "Lapidary Dynamo"
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7C508679960CD127"]
+			id: "707256BBC7AC3FE0"
+			rewards: [{
+				id: "69EB3C9FF0BCC4D5"
+				item: "minecraft:enchanted_book"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Disenchantment Dynamo destroys enchanted items and turns their magic into power."
+			tasks: [{
+				id: "1519042EEF47271F"
+				item: "thermal:dynamo_disenchantment"
+				type: "item"
+			}]
+			title: "Disenchantment Dynamo"
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7C508679960CD127"]
+			id: "25A35D6C5EB037BD"
+			rewards: [{
+				id: "20B22EC4369C44D6"
+				item: "minecraft:cake"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Gourmand Dynamo burns food. Cake is the most efficient meal you can feed it."
+			tasks: [{
+				id: "1ABD4350A5F77B7A"
+				item: "thermal:dynamo_gourmand"
+				type: "item"
+			}]
+			title: "Gourmand Dynamo"
+			x: 16.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["354FE47B9E3C0A15"]
+			id: "5409DC4EA78E22DB"
+			rewards: [{
+				count: 4
+				id: "168A1371E37C71B8"
+				item: "thermal:raw_tin"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Tin is common underground and essential for bronze, servos and every early machine."
+			tasks: [{
+				count: 4L
+				id: "60C61F9EFB3B06A9"
+				item: { Count: 4, id: "thermal:tin_ingot" }
+				type: "item"
+			}]
+			title: "Tin"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5409DC4EA78E22DB"]
+			id: "4AAAF242F5052715"
+			rewards: [{
+				count: 4
+				id: "000F1DB9C16A6911"
+				item: "thermal:raw_lead"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Lead is used in batteries, ducts and radiation shielding. Mine it with a stone pick or better."
+			tasks: [{
+				count: 4L
+				id: "59248D7EE9641A28"
+				item: { Count: 4, id: "thermal:lead_ingot" }
+				type: "item"
+			}]
+			title: "Lead"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			id: "12CD70BF52AAE013"
+			rewards: [{
+				count: 4
+				id: "4F7E25EF280826B3"
+				item: "thermal:raw_silver"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Silver is soft, shiny and used in electrum and advanced components. It also hurts the undead."
+			tasks: [{
+				count: 4L
+				id: "7EFF8DF08FBF1EC7"
+				item: { Count: 4, id: "thermal:silver_ingot" }
+				type: "item"
+			}]
+			title: "Silver"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["12CD70BF52AAE013"]
+			id: "3A3697BD2E145926"
+			rewards: [{
+				count: 4
+				id: "375F4B7FDF21F8C7"
+				item: "thermal:raw_nickel"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Nickel makes Invar and Constantan. Both are heat-resistant and very useful."
+			tasks: [{
+				count: 4L
+				id: "56E29DB40D00D895"
+				item: { Count: 4, id: "thermal:nickel_ingot" }
+				type: "item"
+			}]
+			title: "Nickel"
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5409DC4EA78E22DB"]
+			id: "7F38481796B236C3"
+			rewards: [{
+				count: 2
+				id: "3440F65E34B40B21"
+				item: "thermal:bronze_plate"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Copper and tin make bronze. A solid early alloy for tools, plates and machine frames."
+			tasks: [{
+				count: 4L
+				id: "50772274278D82D6"
+				item: { Count: 4, id: "thermal:bronze_ingot" }
+				type: "item"
+			}]
+			title: "Bronze"
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["12CD70BF52AAE013"]
+			id: "2032068ACC8C3831"
+			rewards: [{
+				count: 2
+				id: "691AE3408FDA76EC"
+				item: "thermal:electrum_plate"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Gold and silver make electrum. It conducts energy and is used in RF coils."
+			tasks: [{
+				count: 4L
+				id: "295229B481DC32A2"
+				item: { Count: 4, id: "thermal:electrum_ingot" }
+				type: "item"
+			}]
+			title: "Electrum"
+			x: 14.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3A3697BD2E145926"]
+			id: "7F99E88124CB9700"
+			rewards: [{
+				count: 2
+				id: "09E2E9923D216CB0"
+				item: "thermal:invar_plate"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Iron and nickel make Invar. It barely expands when heated - perfect for machine parts."
+			tasks: [{
+				count: 4L
+				id: "3E27FEC2CB3F6B79"
+				item: { Count: 4, id: "thermal:invar_ingot" }
+				type: "item"
+			}]
+			title: "Invar"
+			x: 16.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3A3697BD2E145926"]
+			id: "2D6DE552B08F8D12"
+			rewards: [{
+				count: 2
+				id: "0336921B866A27ED"
+				item: "thermal:constantan_plate"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Copper and nickel make Constantan. A stable alloy for heating elements and sensors."
+			tasks: [{
+				count: 4L
+				id: "3D8B8CFFD1ED1780"
+				item: { Count: 4, id: "thermal:constantan_ingot" }
+				type: "item"
+			}]
+			title: "Constantan"
+			x: 18.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7F99E88124CB9700"]
+			id: "1F561A01F66E4773"
+			rewards: [{
+				count: 2
+				id: "65735171BBA868E7"
+				item: "thermal:steel_plate"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Thermal steel is made in an Induction Smelter. Strong, cheap and used in the best machines."
+			tasks: [{
+				count: 4L
+				id: "5249F1C46F59E108"
+				item: { Count: 4, id: "thermal:steel_ingot" }
+				type: "item"
+			}]
+			title: "Steel"
+			x: 20.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7C508679960CD127"]
+			id: "02882BA33DE49223"
+			rewards: [{
+				count: 4
+				id: "3F8054C8294FA642"
+				item: "thermal:lead_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Energy Ducts move Forge Energy between machines. Use a Servo to control the flow."
+			tasks: [{
+				count: 8L
+				id: "443254BE1579DED1"
+				item: { Count: 8, id: "thermal:energy_duct" }
+				type: "item"
+			}]
+			title: "Energy Duct"
+			x: 10.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["29768270CB6069AC"]
+			id: "592281EEF746BB00"
+			rewards: [{
+				count: 4
+				id: "750313030BF2B207"
+				item: "thermal:lead_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Fluid Ducts move liquids. Windowed ducts let you see what is flowing inside."
+			tasks: [{
+				count: 8L
+				id: "435AEE9383009EB3"
+				item: { Count: 8, id: "thermal:fluid_duct" }
+				type: "item"
+			}]
+			title: "Fluid Duct"
+			x: 12.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["354FE47B9E3C0A15"]
+			id: "1BB2DDA05BF7AA9E"
+			rewards: [{
+				count: 4
+				id: "1EE4D40303EBE437"
+				item: "thermal:tin_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Item Buffer holds a stack of items and feeds them out at a controlled rate."
+			tasks: [{
+				id: "4301EEE88F87D8FA"
+				item: "thermal:item_buffer"
+				type: "item"
+			}]
+			title: "Item Buffer"
+			x: 14.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["592281EEF746BB00"]
+			id: "0AB6E7F0F19E948E"
+			rewards: [{
+				count: 4
+				id: "2092D0CFE793BA70"
+				item: "thermal:fluid_duct"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Fluid Reservoir stores a large amount of one liquid. A tank that fits in a single block."
+			tasks: [{
+				id: "318CF8F34BCB01ED"
+				item: "thermal:fluid_reservoir"
+				type: "item"
+			}]
+			title: "Fluid Reservoir"
+			x: 16.0d
+			y: -4.5d
+		}
+		{
+			id: "55DA4C34609611F9"
+			rewards: [{
+				count: 8
+				id: "2FAAE4C15EF13CF5"
+				item: "minecraft:redstone"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Servos pull items out of inventories and push them into ducts. The core of Thermal logistics."
+			tasks: [{
+				count: 2L
+				id: "61BB8A8CC92C64BA"
+				item: { Count: 2, id: "thermal:servo_attachment" }
+				type: "item"
+			}]
+			title: "Servo Attachment"
+			x: 18.0d
+			y: -4.5d
+		}
+		{
+			id: "33ED71E5012435ED"
+			rewards: [{
+				count: 2
+				id: "42DE2468DD380856"
+				item: "thermal:electrum_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "A Turbo Servo moves items much faster and further. Upgrade when your factory starts to stall."
+			tasks: [{
+				id: "01F38A3DF5746679"
+				item: "thermal:turbo_servo_attachment"
+				type: "item"
+			}]
+			title: "Turbo Servo"
+			x: 20.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["02882BA33DE49223"]
+			id: "24E850E296727BCB"
+			shape: "square"
+			subtitle: "The Energy Limiter caps how much power passes through a duct. Protect delicate machines from overload."
+			tasks: [{
+				id: "4BEFA4224AF01209"
+				item: "thermal:energy_limiter_attachment"
+				type: "item"
+			}]
+			title: "Energy Limiter"
+			x: 22.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7C508679960CD127"]
+			id: "017CDA61D45887C6"
+			rewards: [{
+				count: 2
+				id: "52760FD08176C6B8"
+				item: "thermal:electrum_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Flux Capacitor stores Forge Energy in your inventory. Charge it and take power anywhere."
+			tasks: [{
+				id: "6DC2AEC6AEB0D5B7"
+				item: "thermal:flux_capacitor"
+				type: "item"
+			}]
+			title: "Flux Capacitor"
+			x: 10.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["017CDA61D45887C6"]
+			id: "13878AAF910F0495"
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Fluxbore mines a 3x3 tunnel when charged. Upgrade it for speed and area."
+			tasks: [{
+				id: "050D523E5FE4C4CB"
+				item: "thermal:flux_drill"
+				type: "item"
+			}]
+			title: "Fluxbore"
+			x: 12.0d
+			y: 4.5d
+		}
+		{
+			id: "4EBD2BE45CEC4433"
+			shape: "square"
+			subtitle: "The Fluxsaw fells trees and cuts through mobs. A chainsaw with a battery."
+			tasks: [{
+				id: "484526049D06EFEF"
+				item: "thermal:flux_saw"
+				type: "item"
+			}]
+			title: "Fluxsaw"
+			x: 14.0d
+			y: 4.5d
+		}
+		{
+			id: "51617C8BDED77233"
+			rewards: [{
+				count: 4
+				id: "5B2691FE9E285263"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Flux Magnet pulls nearby items toward you. Never lose a drop in a cave again."
+			tasks: [{
+				id: "7E143EDA7C5C76BF"
+				item: "thermal:flux_magnet"
+				type: "item"
+			}]
+			title: "Flux Magnet"
+			x: 16.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["017CDA61D45887C6"]
+			id: "03848EEA6452D125"
+			title: "Buffer Tank"
+			subtitle: "Keep a spare fluid cell for the next processing line."
+			x: 18.0d
+			y: 4.5d
+			shape: "square"
+			tasks: [
+				{
+					id: "541BD313DEB72762"
+					type: "item"
+					item: "thermal:fluid_cell"
+				}
+			]
+			rewards: [
+				{
+					id: "620A313BC5F0BA3A"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 6
+				}
+				{
+					id: "61B5C703A67D7A2C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "6122D027FFDE6DAD"
+			title: "Field Service"
+			subtitle: "Pack the drill, saw and a spare capacitor together before leaving the workshop."
+			x: 20.0d
+			y: 4.5d
+			dependencies: ["03848EEA6452D125"]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [
+				{
+					id: "427DDF72E0D4EDD7"
+					type: "item"
+					item: "thermal:flux_drill"
+				}
+				{
+					id: "6C63DECF513E14A2"
+					type: "item"
+					item: "thermal:flux_saw"
+				}
+				{
+					id: "6409C398DA44ACC0"
+					type: "item"
+					item: "thermal:flux_capacitor"
+				}
+			]
+			rewards: [
+				{
+					id: "4156593B6D5A0836"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+				{
+					id: "602476D579D00642"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+		}
+	]
+	title: "Thermal Series"
+}

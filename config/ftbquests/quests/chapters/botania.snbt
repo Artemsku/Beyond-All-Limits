@@ -1,0 +1,988 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "botania"
+	group: ""
+	icon: "botania:lexicon"
+	id: "46415291B1A7FAD8"
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["78A5634158EFFC99"]
+			id: "1489D88224AA5F60"
+			rewards: [{
+				id: "3A557FE24DDD3B11"
+				item: "minecraft:book"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.4d
+			subtitle: "Everything in Botania begins with the Lexica. Craft it, open it and follow the pages."
+			tasks: [{
+				id: "407ECE3DB7B0063D"
+				item: "botania:lexicon"
+				type: "item"
+			}]
+			title: "Lexica Botania"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6C02DBF30D772F08"
+			rewards: [{
+				count: 2
+				id: "4F2B1951C98BC324"
+				item: "botania:red_mystical_flower"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Mystical Flowers grow in every colour across the world. Every Botania recipe starts with petals."
+			tasks: [{
+				count: 4L
+				id: "1BCA1EECCDAB5CF5"
+				item: { Count: 4, id: "botania:white_mystical_flower" }
+				type: "item"
+			}]
+			title: "Mystical Flowers"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "1843400C78D15E92"
+			rewards: [{
+				count: 4
+				id: "0B70128BF27E690D"
+				item: "botania:white_petal"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Fill the Petal Apothecary with water, drop in petals and a seed, then add a livingrock to finish the flower."
+			tasks: [{
+				id: "1F9BF7E828535264"
+				item: "botania:apothecary_default"
+				type: "item"
+			}]
+			title: "Petal Apothecary"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1843400C78D15E92"]
+			id: "2EE7B2B6A3F47041"
+			rewards: [{
+				count: 8
+				id: "55133CD4EC97B96F"
+				item: "minecraft:bone_meal"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Pure Daisy turns wood into Livingwood and stone into Livingrock. These are the bones of the mod."
+			tasks: [{
+				id: "13C498223F10CB66"
+				item: "botania:pure_daisy"
+				type: "item"
+			}]
+			title: "Pure Daisy"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "36B5DF00BD0ED2A9"
+			rewards: [{
+				count: 4
+				id: "058FE71572D54E1D"
+				item: "botania:livingwood_log"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Place logs around a Pure Daisy and wait. Livingwood is used in wands, spreaders and every wooden component."
+			tasks: [{
+				count: 8L
+				id: "5EE9A2D6FC2B2E31"
+				item: { Count: 8, id: "botania:livingwood" }
+				type: "item"
+			}]
+			title: "Livingwood"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "1A02D27C5314AABA"
+			rewards: [{
+				count: 4
+				id: "4FA76D224A39491A"
+				item: "botania:livingrock"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Stone next to a Pure Daisy becomes Livingrock. It is the stone tier of all Botania machinery."
+			tasks: [{
+				count: 8L
+				id: "033DBFFC456BCAD6"
+				item: { Count: 8, id: "botania:livingrock" }
+				type: "item"
+			}]
+			title: "Livingrock"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			id: "1BF8CF305A0CFA0D"
+			rewards: [{
+				count: 4
+				id: "725EF11439049491"
+				item: "botania:livingrock"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.3d
+			subtitle: "The Mana Pool stores the mana that flowers produce. Everything magical flows through it."
+			tasks: [{
+				id: "62DBEB0D607E6D8A"
+				item: "botania:mana_pool"
+				type: "item"
+			}]
+			title: "Mana Pool"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1BF8CF305A0CFA0D"]
+			id: "4822207D6591768C"
+			rewards: [{
+				count: 4
+				id: "3B9DC865C899447A"
+				item: "botania:livingwood"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "A Mana Spreader fires mana into a pool. Point it at the pool and give it a redstone signal to fire."
+			tasks: [{
+				id: "69DBD6BAC05D9487"
+				item: "botania:mana_spreader"
+				type: "item"
+			}]
+			title: "Mana Spreader"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4822207D6591768C"]
+			id: "4F999447B6771A0B"
+			rewards: [{
+				count: 8
+				id: "0FB37B03AAE8FFD2"
+				item: "minecraft:coal"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Endoflame burns fuel to make mana. Drop coal, charcoal or wood beside it - it is your first generator."
+			tasks: [{
+				id: "3B284A32F4FA1181"
+				item: "botania:endoflame"
+				type: "item"
+			}]
+			title: "Endoflame"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1BF8CF305A0CFA0D"]
+			id: "1118AC7C2C92121E"
+			rewards: [{
+				count: 4
+				id: "51E219F574EA67BF"
+				item: "botania:mana_powder"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "A Mana Tablet stores mana in your inventory. Keep one on you for wands and rituals."
+			tasks: [{
+				id: "36A109645598E156"
+				item: "botania:mana_tablet"
+				type: "item"
+			}]
+			title: "Mana Tablet"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1BF8CF305A0CFA0D"]
+			id: "409AB108345876BB"
+			rewards: [{
+				count: 8
+				id: "26B5944A00AC7BFC"
+				item: "botania:manasteel_nugget"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Drop iron into a Mana Pool to infuse it into Manasteel. The first magical metal."
+			tasks: [{
+				count: 4L
+				id: "519DA9839A3EF979"
+				item: { Count: 4, id: "botania:manasteel_ingot" }
+				type: "item"
+			}]
+			title: "Manasteel"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			id: "66165E4888F1AF37"
+			rewards: [{
+				count: 8
+				id: "4DA1F90D10C4A5AC"
+				item: "botania:livingrock"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.3d
+			subtitle: "The Runic Altar combines mana and ingredients into runes. Throw the ingredients on top and supply mana."
+			tasks: [{
+				id: "10E8D0E47331AD58"
+				item: "botania:runic_altar"
+				type: "item"
+			}]
+			title: "Runic Altar"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["66165E4888F1AF37"]
+			id: "561623B3C3A1647A"
+			rewards: [{
+				count: 2
+				id: "4FEB411E8DAE4863"
+				item: "botania:manasteel_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The first rune. Manasteel, mana pearls and a mana diamond go into every advanced Botania recipe."
+			tasks: [{
+				id: "32348B66E2C19987"
+				item: "botania:rune_mana"
+				type: "item"
+			}]
+			title: "Rune of Mana"
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			id: "37ABC52CA346B7D0"
+			rewards: [{
+				id: "20C33D5D9AFC1B8B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "Terrasteel is made on a Terrasteel Plate: drop a Manasteel Ingot, a Mana Pearl and a Mana Diamond, then feed it mana."
+			tasks: [{
+				id: "15CE5894576D2391"
+				item: "botania:terrasteel_ingot"
+				type: "item"
+			}]
+			title: "Terrasteel"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			id: "1D8009FEA04DBF5A"
+			rewards: [{
+				count: 8
+				id: "61D6FD4F91E44B1F"
+				item: "botania:livingwood"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.4d
+			subtitle: "The Alfheim Portal opens the way to the elves. Trade with them for Elementium and Elven knowledge."
+			tasks: [{
+				id: "6020FB6CAC3DEA9B"
+				item: "botania:alfheim_portal"
+				type: "item"
+			}]
+			title: "Alfheim Portal"
+			x: 26.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D8009FEA04DBF5A"]
+			id: "608ED6E1D420D315"
+			rewards: [
+				{
+					id: "05E03A62B02C7613"
+					item: "botania:gaia_ingot"
+					type: "item"
+				}
+				{
+					id: "084F674A593AD003"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			subtitle: "Summon the Gaia Guardian with Gaia Spirits in a Beacon-like ritual. It hits hard - bring Terrasteel gear."
+			tasks: [{
+				entity: "botania:doppleganger"
+				id: "68BE5900430C2D0A"
+				type: "kill"
+				value: 1L
+			}]
+			title: "The Gaia Guardian"
+			x: 28.0d
+			y: 0.0d
+		}
+		{
+			id: "3E11EAE53BA6D506"
+			rewards: [{
+				id: "017203DC195766B9"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Gaia Spirits fuse with Terrasteel and Elementium into Gaia Ingots - the final tier of Botania gear."
+			tasks: [{
+				count: 2L
+				id: "330AD68EFCB5356D"
+				item: { Count: 2, id: "botania:gaia_ingot" }
+				type: "item"
+			}]
+			title: "Gaia Ingot"
+			x: 30.0d
+			y: 0.0d
+		}
+		{
+			id: "690666BEC62BD47F"
+			rewards: [{
+				count: 4
+				id: "1507AB71B08FB806"
+				item: "botania:white_petal"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Hydroangeas make mana from nearby water. They decay after a while, so keep spare petals ready."
+			tasks: [{
+				id: "59F5373697FD7B05"
+				item: "botania:hydroangeas"
+				type: "item"
+			}]
+			title: "Hydroangeas"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			id: "28EFE94ADA70E15E"
+			shape: "square"
+			subtitle: "The Thermalily drinks lava and produces a burst of mana. It needs a cooldown between drinks."
+			tasks: [{
+				id: "415F566B41169D4D"
+				item: "botania:thermalily"
+				type: "item"
+			}]
+			title: "Thermalily"
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			id: "3BC9AC15910EC99B"
+			rewards: [{
+				count: 8
+				id: "0292AC75C26236B0"
+				item: "minecraft:bone_meal"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Agricarnation speeds up crop growth around it. A farmer's best friend."
+			tasks: [{
+				id: "0FD97A9967421082"
+				item: "botania:agricarnation"
+				type: "item"
+			}]
+			title: "Agricarnation"
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4822207D6591768C"]
+			id: "5AF889B9E1569D0D"
+			rewards: [{
+				count: 2
+				id: "5ED28853C9C30384"
+				item: "botania:manasteel_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Orechid turns stone into ore using mana. Place it over a stone platform and let it work."
+			tasks: [{
+				id: "2878C9D074F235AC"
+				item: "botania:orechid"
+				type: "item"
+			}]
+			title: "Orechid"
+			x: 16.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5AF889B9E1569D0D"]
+			id: "1F6705C9EA94C4D1"
+			shape: "square"
+			subtitle: "Marimorphosis creates ores in other biomes - and gives bonus output when placed in the right one."
+			tasks: [{
+				id: "12FE7EF2A0E7ADC8"
+				item: "botania:marimorphosis"
+				type: "item"
+			}]
+			title: "Marimorphosis"
+			x: 18.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["28EFE94ADA70E15E"]
+			id: "5348243E2DD48C41"
+			rewards: [{
+				count: 8
+				id: "01AF29A93D6E13F3"
+				item: "minecraft:gunpowder"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Entropinnyum absorbs explosions and turns them into mana. TNT is now a fuel source."
+			tasks: [{
+				id: "0E1376B20ABE0B28"
+				item: "botania:entropinnyum"
+				type: "item"
+			}]
+			title: "Entropinnyum"
+			x: 20.0d
+			y: 3.0d
+		}
+		{
+			id: "202A37EA08D69601"
+			rewards: [{
+				id: "2F13C4D9355153D4"
+				item: "minecraft:cake"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Kekimurus eats cake and produces a lot of mana. Automate a cake farm and it never stops."
+			tasks: [{
+				id: "0C5C47E6A3AA57CF"
+				item: "botania:kekimurus"
+				type: "item"
+			}]
+			title: "Kekimurus"
+			x: 22.0d
+			y: 3.0d
+		}
+		{
+			id: "3EF0E7ED37936882"
+			rewards: [{
+				count: 4
+				id: "22F80F18F794E109"
+				item: "minecraft:oak_sapling"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Munchdew eats leaves and makes mana. Plant a fast-growing tree farm next to it."
+			tasks: [{
+				id: "7EA9104F0BA9112F"
+				item: "botania:munchdew"
+				type: "item"
+			}]
+			title: "Munchdew"
+			x: 24.0d
+			y: 3.0d
+		}
+		{
+			id: "3C761C14E3431CCD"
+			rewards: [{
+				count: 8
+				id: "7FF32A4288323517"
+				item: "minecraft:slime_ball"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Narslimmus consumes slimes and turns them into mana. Build it over a slime chunk."
+			tasks: [{
+				id: "62884C7CA7CC826B"
+				item: "botania:narslimmus"
+				type: "item"
+			}]
+			title: "Narslimmus"
+			x: 26.0d
+			y: 3.0d
+		}
+		{
+			id: "0858F8EEC969016C"
+			rewards: [{
+				count: 4
+				id: "4FB504E4B621DCE8"
+				item: "minecraft:cooked_beef"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Gourmaryllis eats food and produces mana based on how good the meal is. Steak beats bread."
+			tasks: [{
+				id: "60090662685D9073"
+				item: "botania:gourmaryllis"
+				type: "item"
+			}]
+			title: "Gourmaryllis"
+			x: 28.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0858F8EEC969016C"]
+			id: "45A0CC866C029BD6"
+			rewards: [{
+				id: "36D6536E3C751C88"
+				type: "xp_levels"
+				xp_levels: 6
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "The Dandelifeon runs Conway's Game of Life on a grid of Cellular Blocks. The most complex generator in the mod."
+			tasks: [{
+				id: "50E8C680B2CCABA7"
+				item: "botania:dandelifeon"
+				type: "item"
+			}]
+			title: "Dandelifeon"
+			x: 30.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4822207D6591768C"]
+			id: "4CECFC9A09F698AE"
+			rewards: [{
+				count: 2
+				id: "0A62138F0DACE3D5"
+				item: "minecraft:hopper"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Hopperhock picks up dropped items in a radius. A magical hopper that needs no fuel."
+			tasks: [{
+				id: "4249A4EFC14542BE"
+				item: "botania:hopperhock"
+				type: "item"
+			}]
+			title: "Hopperhock"
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4CECFC9A09F698AE"]
+			id: "625D5D369E74A655"
+			rewards: [{
+				count: 8
+				id: "6065B15D7F382539"
+				item: "minecraft:clay"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Clayconia turns sand into clay. Free clay for bricks, terracotta and everything else."
+			tasks: [{
+				id: "09A6BD8D2419C277"
+				item: "botania:clayconia"
+				type: "item"
+			}]
+			title: "Clayconia"
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["625D5D369E74A655"]
+			id: "3D733C3EC66A2EF2"
+			rewards: [{
+				count: 4
+				id: "7AD53480BDDEB1F7"
+				item: "botania:livingwood"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Rannuncarpus places blocks from a nearby inventory. Automate farms and builds with it."
+			tasks: [{
+				id: "06ED9879CC042552"
+				item: "botania:rannuncarpus"
+				type: "item"
+			}]
+			title: "Rannuncarpus"
+			x: 16.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3D733C3EC66A2EF2"]
+			id: "112ACBC8005E2345"
+			rewards: [{
+				id: "318E514C23A02F4C"
+				item: {
+					Count: 1
+					id: "minecraft:iron_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Bellethorn damages mobs around it. A passive defence for your base."
+			tasks: [{
+				id: "0CFB506633643E34"
+				item: "botania:bellethorn"
+				type: "item"
+			}]
+			title: "Bellethorn"
+			x: 18.0d
+			y: -3.0d
+		}
+		{
+			id: "668CD8C66B25056A"
+			shape: "square"
+			subtitle: "The Dreadthorn kills nearby mobs outright. Stronger than the Bellethorn, and much less friendly."
+			tasks: [{
+				id: "4AC1BEA3AAC128D8"
+				item: "botania:dreadthorn"
+				type: "item"
+			}]
+			title: "Dreadthorn"
+			x: 20.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3D733C3EC66A2EF2"]
+			id: "167D744A3ADE7005"
+			rewards: [{
+				count: 8
+				id: "032DD66F570429AD"
+				item: "minecraft:wheat"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Pollidisiac makes animals breed automatically. A quiet, efficient meat and leather farm."
+			tasks: [{
+				id: "23BC85F0F841B82C"
+				item: "botania:pollidisiac"
+				type: "item"
+			}]
+			title: "Pollidisiac"
+			x: 22.0d
+			y: -3.0d
+		}
+		{
+			id: "2FF78A0E5DA8CD94"
+			rewards: [{
+				count: 4
+				id: "3957A9D83DC096DB"
+				item: "minecraft:blaze_powder"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Exoflame speeds up nearby furnaces and keeps them burning. Mana-powered smelting."
+			tasks: [{
+				id: "757902966AFF8B48"
+				item: "botania:exoflame"
+				type: "item"
+			}]
+			title: "Exoflame"
+			x: 24.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2FF78A0E5DA8CD94"]
+			id: "3DF95B08B089C22D"
+			rewards: [{
+				count: 2
+				id: "0D5942964ECDF36F"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Loonium spawns dungeon loot when fed mana. It is expensive, but the rewards are real."
+			tasks: [{
+				id: "1587FDDB11253821"
+				item: "botania:loonium"
+				type: "item"
+			}]
+			title: "Loonium"
+			x: 26.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3DF95B08B089C22D"]
+			id: "0922F083F572FEA0"
+			shape: "square"
+			subtitle: "The Spectrolus eats wool in a strict colour order and generates a lot of mana. Automate it with a dye farm."
+			tasks: [{
+				id: "1EFC8BAD8F974EB9"
+				item: "botania:spectrolus"
+				type: "item"
+			}]
+			title: "Spectrolus"
+			x: 28.0d
+			y: -3.0d
+		}
+		{
+			id: "7F8BBB9BCF0F3FF9"
+			rewards: [{
+				count: 4
+				id: "15AD955839B66239"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Rosa Arcana converts experience orbs into mana. Stand near it and let it drain your XP."
+			tasks: [{
+				id: "6D62AEC4CA36254B"
+				item: "botania:rosa_arcana"
+				type: "item"
+			}]
+			title: "Rosa Arcana"
+			x: 30.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1118AC7C2C92121E"]
+			id: "0F05FDBB16BD941A"
+			rewards: [{
+				count: 2
+				id: "5507BD2273F93434"
+				item: "botania:manasteel_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A ring that stores extra mana. Wear it alongside a Mana Tablet for a much bigger reserve."
+			tasks: [{
+				id: "5BED49D591B9B3C6"
+				item: "botania:mana_ring"
+				type: "item"
+			}]
+			title: "Mana Ring"
+			x: 14.0d
+			y: -4.5d
+		}
+		{
+			id: "3A22737B6189B402"
+			shape: "square"
+			subtitle: "The Aura Ring slowly regenerates mana. A small effect that adds up over a long expedition."
+			tasks: [{
+				id: "482D85D3D0BB11FC"
+				item: "botania:aura_ring"
+				type: "item"
+			}]
+			title: "Aura Ring"
+			x: 16.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1BF8CF305A0CFA0D"]
+			id: "3CC95F5B3E03DF42"
+			rewards: [{
+				count: 4
+				id: "3A2CBA0AC7577381"
+				item: "botania:white_petal"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Mana Powder is the flour of Botania. Used in runes, petals and almost every crafting recipe."
+			tasks: [{
+				count: 8L
+				id: "3CD596D700EE3022"
+				item: { Count: 8, id: "botania:mana_powder" }
+				type: "item"
+			}]
+			title: "Mana Powder"
+			x: 18.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3CC95F5B3E03DF42"]
+			id: "26B05C40138FBCB5"
+			rewards: [{
+				count: 2
+				id: "336F79BFBC8D66DE"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Throw an Ender Pearl into a Mana Pool to infuse it. Mana Pearls are needed for Terrasteel and runes."
+			tasks: [{
+				id: "08D2701D40350E3C"
+				item: "botania:mana_pearl"
+				type: "item"
+			}]
+			title: "Mana Pearl"
+			x: 20.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["26B05C40138FBCB5"]
+			id: "07A3CCCA32336D6E"
+			rewards: [{
+				id: "68CC1AB6F2182187"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A diamond infused with mana. Stronger than diamond and used in the best Botania equipment."
+			tasks: [{
+				id: "2A5C2D1A70577E38"
+				item: "botania:mana_diamond"
+				type: "item"
+			}]
+			title: "Mana Diamond"
+			x: 22.0d
+			y: -4.5d
+		}
+		{
+			id: "5EF190723F09C653"
+			rewards: [{
+				id: "35B2916DC4787573"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "The Terra Blade fires mana projectiles when swung. One of the most iconic weapons in modded Minecraft."
+			tasks: [{
+				id: "5C33BAA754292118"
+				item: {
+					Count: 1
+					id: "botania:terra_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Terra Blade"
+			x: 24.0d
+			y: -4.5d
+		}
+		{
+			id: "58D6461908275D0C"
+			rewards: [{
+				id: "580952F5FD8F58C3"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "The Terra Shatterer mines in a growing area as it ranks up. Feed it mana and it becomes a tunnel bore."
+			tasks: [{
+				id: "5EF1AF54607B13E3"
+				item: {
+					Count: 1
+					id: "botania:terra_pick"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Terra Shatterer"
+			x: 26.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["4822207D6591768C"]
+			id: "249B0708589B1529"
+			rewards: [{
+				count: 2
+				id: "0C99169A84C08A07"
+				item: "botania:manasteel_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Sparks transfer mana between pools, tablets and machines without spreaders. The wireless network of Botania."
+			tasks: [{
+				count: 2L
+				id: "66AEB0DB583C500B"
+				item: { Count: 2, id: "botania:spark" }
+				type: "item"
+			}]
+			title: "Mana Spark"
+			x: 28.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["07A3CCCA32336D6E"]
+			id: "1F085E7C0D6D8392"
+			rewards: [{
+				id: "0BA1C26F48B7D51D"
+				item: "botania:mana_diamond"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Corporea network is magical item storage. Request items by typing their name near the Index."
+			tasks: [
+				{
+					id: "79A8068CAB71194F"
+					item: "botania:corporea_index"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "661C26A7F0722BC0"
+					item: { Count: 2, id: "botania:corporea_funnel" }
+					type: "item"
+				}
+			]
+			title: "Corporea Index"
+			x: 30.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["07A3CCCA32336D6E"]
+			id: "6DE685547253CD16"
+			rewards: [{
+				count: 8
+				id: "1FCACB5037E9507B"
+				item: "minecraft:glass_bottle"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Brewery makes Botania's own potions. Fill it with mana, ingredients and bottles."
+			tasks: [{
+				id: "664D1004FF84A691"
+				item: "botania:brewery"
+				type: "item"
+			}]
+			title: "Brewery"
+			x: 32.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6DE685547253CD16"]
+			id: "6C85C0F244AB154D"
+			rewards: [{
+				count: 2
+				id: "3A407127F89C426D"
+				item: "botania:brew_vial"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Flasks hold more doses than vials. Brew a few before a boss fight - they do not taste good."
+			tasks: [{
+				id: "29BFCE4FB3454D5D"
+				item: "botania:brew_flask"
+				type: "item"
+			}]
+			title: "Brew Flask"
+			x: 34.0d
+			y: -4.5d
+		}
+	]
+	title: "Botania"
+}

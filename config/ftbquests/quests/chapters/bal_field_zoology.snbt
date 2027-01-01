@@ -1,0 +1,911 @@
+{
+	filename: "bal_field_zoology"
+	id: "65774C298558AAA4"
+	title: "Field Zoology"
+	icon: "minecraft:spyglass"
+	group: "6D5C82B7CE72CAFA"
+	order_index: 27
+	quest_links: []
+	quests: [
+		{
+			id: "6C191CF588AD97AA"
+			title: "Field Zoology • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6411FC134EDED08E"
+					type: "item"
+					item: "minecraft:spyglass"
+				}
+				{
+					id: "63D64269025CCD50"
+					type: "item"
+					item: "minecraft:lead"
+				}
+			]
+			rewards: [
+				{
+					id: "6EA691D9244A40DE"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 4
+				}
+			]
+			subtitle: "Follow a river from forest to sea. Take a spyglass and keep the first trip nonlethal."
+			description: ["Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "minecraft:spyglass"
+			size: 1.3d
+		}
+		{
+			id: "619A66DDC347BC70"
+			title: "Chompy"
+			x: 2.0d
+			y: -7.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6F2B2F725B1EE362"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/crocodile"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67630C3490AD06A7"
+					type: "item"
+					item: "minecraft:lead"
+					count: 2
+				}
+			]
+			subtitle: "Encounter a Crocodile"
+			icon: "alexsmobs:tab_icon"
+			dependencies: ["6C191CF588AD97AA"]
+		}
+		{
+			id: "6B3F969239C73CFC"
+			title: "Cover me with... scutes?"
+			x: 4.0d
+			y: -7.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "690CA8066E320D8B"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/crocodile_chestplate"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "693C6DBEBD153CC0"
+					type: "item"
+					item: "minecraft:cod"
+					count: 6
+				}
+				{
+					id: "64C5247D5F3BB0BD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Craft a crocodile chestplate from many crocodile scutes"
+			icon: "alexsmobs:crocodile_chestplate"
+			dependencies: ["6C191CF588AD97AA"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "62C31CB806DB5727"
+			title: "Turtle-ology Majors Be Like"
+			x: 6.0d
+			y: -7.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6FB2E3195E93FD6D"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/spiked_turtle_shell"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "611DDE277383D3A9"
+					type: "item"
+					item: "minecraft:carrot"
+					count: 8
+				}
+				{
+					id: "68C1F3EB9133CC8F"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Craft a Spiked Turtle Shell"
+			icon: "alexsmobs:spiked_turtle_shell"
+			dependencies: ["6C191CF588AD97AA"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6ABA5E056E402432"
+			title: "Flowers of the Savanna"
+			x: 8.0d
+			y: -7.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "6AF32CA6D6C64CC0"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/acacia_blossom"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A8ADA3877EDBC8E"
+					type: "item"
+					item: "minecraft:hay_block"
+					count: 2
+				}
+				{
+					id: "6E256F12929FC81F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Obtain an Acacia Blossom from breaking Acacia Leaves"
+			description: ["Look up in the savanna. Harvest the canopy before stripping the trunks."]
+			icon: "alexsmobs:acacia_blossom"
+			dependencies: ["6C191CF588AD97AA"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6BAE16949540DC2F"
+			title: "The Biggest Land Mammal"
+			x: 10.0d
+			y: -7.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6EB4534C583C496B"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/tame_elephant_tusked"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "63C788B6D3E788EA"
+					type: "item"
+					item: "minecraft:name_tag"
+				}
+				{
+					id: "6E76BFCEFF8BD08D"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Tame a tusked elephant when it is a baby"
+			icon: "alexsmobs:tab_icon"
+			dependencies: ["6C191CF588AD97AA"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "69B9460A937685DC"
+			title: "Perfect View in the Plains"
+			x: 12.0d
+			y: -7.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6AC5AF1AD4986386"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/bison_spyglass"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6675260DAF8F7514"
+					type: "item"
+					item: "minecraft:lead"
+					count: 2
+				}
+				{
+					id: "692024A7C74079AB"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Observe a Bison through the lens of a Spyglass."
+			icon: "alexsmobs:tab_icon"
+			dependencies: ["6C191CF588AD97AA"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6B3D8A5250CE5358"
+			title: "Nightmare Fuel"
+			x: 2.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "66941B6396EEBB53"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/crimson_mosquito"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "68993824E0AB7E90"
+					type: "item"
+					item: "minecraft:carrot"
+					count: 8
+				}
+			]
+			subtitle: "Encounter a crimson mosquito"
+			icon: "alexsmobs:tab_icon"
+			dependencies: ["6C191CF588AD97AA"]
+		}
+		{
+			id: "6240AB4220664EAD"
+			title: "Destroyer of Chads"
+			x: 4.0d
+			y: -3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6A2D6B655482275A"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/warped_mosco_kill"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D307DE567208C6C"
+					type: "item"
+					item: "minecraft:hay_block"
+					count: 2
+				}
+				{
+					id: "6CC2C2C140F7A00D"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Slay the Warped Mosco, the swole defender of the Warped Forest."
+			icon: "alexsmobs:tab_icon"
+			dependencies: ["6C191CF588AD97AA"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6C853A524D3E42C9"
+			title: "Ender Distancing"
+			x: 6.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6A32AD3B8B677C37"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/enderiophage"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "603682F8B703DBA3"
+					type: "item"
+					item: "minecraft:name_tag"
+				}
+			]
+			description: ["Encounter an Enderiophage, a giant biomechanical construct found in the End Midlands. Be careful not to catch Ender Flu!"]
+			icon: "alexsmobs:tab_icon"
+			dependencies: ["6C191CF588AD97AA"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "695455E5DB76192F"
+			title: "Wormy"
+			x: 8.0d
+			y: -3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6F20A3F4677B2B8B"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/void_worm_kill"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E28DB51EF85E23E"
+					type: "item"
+					item: "minecraft:lead"
+					count: 2
+				}
+				{
+					id: "68404080371D2BF5"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Destroy the Void Worm."
+			icon: "alexsmobs:void_worm_beak"
+			dependencies: ["6C191CF588AD97AA"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "67E20F67A11A670E"
+			title: "Ice Scream"
+			x: 10.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6B7B6E3F1DAECD9F"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/froststalker_kill"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "605958625C5C6F85"
+					type: "item"
+					item: "minecraft:cod"
+					count: 6
+				}
+				{
+					id: "675BF3D803A4D991"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Slay a Froststalker."
+			icon: "alexsmobs:froststalker_horn"
+			dependencies: ["6C191CF588AD97AA"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "639D8FCD3420A376"
+			title: "Undercover Under Covers"
+			x: 12.0d
+			y: -3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "615D978C28206E47"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/breed_froststalker"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6DD255CC9229C5FB"
+					type: "item"
+					item: "minecraft:carrot"
+					count: 8
+				}
+				{
+					id: "625AC066D127F1C8"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Breed two Froststalkers with porkchops."
+			icon: "alexsmobs:tab_icon"
+			dependencies: ["6C191CF588AD97AA"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6E892BA98B256115"
+			title: "Sugar Rush"
+			x: 2.0d
+			y: 0.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "65638EE2BD612F8A"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/breed_hummingbird"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6038248DDF9D7FA7"
+					type: "item"
+					item: "minecraft:name_tag"
+				}
+			]
+			subtitle: "Breed two hummingbirds with flowers"
+			icon: "alexsmobs:tab_icon"
+			dependencies: ["6C191CF588AD97AA"]
+		}
+		{
+			id: "6AFC2FC8F7DA9AD0"
+			title: "Loch-Nether Monster!"
+			x: 4.0d
+			y: 0.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "63E165CE85BE94F8"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/laviathan_spyglass"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6F67D81E444A493C"
+					type: "item"
+					item: "minecraft:lead"
+					count: 2
+				}
+				{
+					id: "65F0D86804194E2A"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Observe a Laviathan through the lens of a Spyglass."
+			icon: "minecraft:spyglass"
+			dependencies: ["6C191CF588AD97AA"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "68629469E1C1E905"
+			title: "Free Willy"
+			x: 6.0d
+			y: 0.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "690984BA48DE3B95"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/orcas_might"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "630772B41DF67906"
+					type: "item"
+					item: "minecraft:cod"
+					count: 6
+				}
+				{
+					id: "6421ED39441A45C4"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Be granted a blessing from a wild Orca"
+			icon: "alexsmobs:tab_icon"
+			dependencies: ["6C191CF588AD97AA"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "61A729F68EF691B7"
+			title: "Save the Whales!"
+			x: 8.0d
+			y: 0.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "673B2D6E0D824C96"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/save_cachalot_whale"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E2388FF3456E1A0"
+					type: "item"
+					item: "minecraft:carrot"
+					count: 8
+				}
+				{
+					id: "6748DFB031DB8E7F"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			description: ["Save a beached Cachalot Whale by pushing it into the water, and then have it reward you by coughing up some Ambergris"]
+			icon: "alexsmobs:tab_icon"
+			dependencies: ["6C191CF588AD97AA"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6EFFF4C11059BF40"
+			title: "The Power of the Sun"
+			x: 10.0d
+			y: 0.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6665670F5981727D"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/sunbird_blessing"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69EF47798A37191F"
+					type: "item"
+					item: "minecraft:hay_block"
+					count: 2
+				}
+				{
+					id: "6BEA847BDBEE8754"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Receive a blessing from the great and noble sunbird"
+			icon: "alexsmobs:tab_icon"
+			dependencies: ["6C191CF588AD97AA"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "63DF1BA4ABBCB397"
+			title: "Eye of the Tiger"
+			x: 12.0d
+			y: 0.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6405790C2CD1B8BA"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/tigers_blessing"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "627C93D95A378269"
+					type: "item"
+					item: "minecraft:name_tag"
+				}
+				{
+					id: "6CB6F318A3BF3A77"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Receive a Tiger's Blessing after feeding it Porkchops, Chicken or other meats."
+			icon: "alexsmobs:tab_icon"
+			dependencies: ["6C191CF588AD97AA"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6648966219CA38DF"
+			title: "The Family Sedan"
+			x: 2.0d
+			y: 3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6BE5E1E8F2117BC6"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/straddle_saddle"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C94B61F0AA94CAC"
+					type: "item"
+					item: "minecraft:cod"
+					count: 6
+				}
+				{
+					id: "65AF87F08D3E3B20"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Craft a Straddlite Saddle. Don't forget the trim!"
+			icon: "alexsmobs:straddle_saddle"
+			dependencies: ["6C191CF588AD97AA"]
+		}
+		{
+			id: "6A4A1701239EE522"
+			title: "Surf Wax America"
+			x: 4.0d
+			y: 3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6A30831BD2B847FF"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/straddleboard"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D469331C013DE41"
+					type: "item"
+					item: "minecraft:carrot"
+					count: 8
+				}
+				{
+					id: "64F7D2C941622EC5"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Craft a Straddleboard from some Netherite and Straddlerite."
+			icon: "alexsmobs:straddleboard"
+			dependencies: ["6C191CF588AD97AA"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "611337DADC063E12"
+			title: "In Memoriam"
+			x: 6.0d
+			y: 3.5d
+			shape: "square"
+			tasks: [
+				{
+					id: "6012505FF0F6BD75"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/tame_gorilla"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6476561D042E80A1"
+					type: "item"
+					item: "minecraft:hay_block"
+					count: 2
+				}
+				{
+					id: "6CECC84FFA5F00DC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Tame a gorilla with bananas"
+			description: ["Bring more bananas than you think you need. Give the troop room between feedings."]
+			icon: "alexsmobs:tab_icon"
+			dependencies: ["6C191CF588AD97AA"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "64332DE78DD3CFEC"
+			title: "Mariachi!"
+			x: 8.0d
+			y: 3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6051ED0287E2A10C"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/la_cucaracha"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67599DC7F50DAE68"
+					type: "item"
+					item: "minecraft:name_tag"
+				}
+				{
+					id: "6B4FE4B045566512"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Give a Maraca to a cockroach and enjoy the show. ¡La Cucaracha!"
+			icon: "alexsmobs:tab_icon"
+			dependencies: ["6C191CF588AD97AA"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6EC9B3CBAEA7725D"
+			title: "Uma Delicia"
+			x: 10.0d
+			y: 3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "63BE4A4C85636182"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/sopa_de_macaco"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6FECE03053528E2A"
+					type: "item"
+					item: "minecraft:lead"
+					count: 2
+				}
+				{
+					id: "60CE06AB04C09494"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Craft sopa de macaco with a banana peel"
+			icon: "citadel:fancy_item"
+			dependencies: ["6C191CF588AD97AA"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6F62F1FF88638A30"
+			title: "Winning Play"
+			x: 12.0d
+			y: 3.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "62C618CF7551150C"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/bald_eagle_challenge"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6BA0BCC735BE2AA4"
+					type: "item"
+					item: "minecraft:cod"
+					count: 6
+				}
+				{
+					id: "60EF6A14AF49BAD4"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Kill any creature from 100 blocks away with an eagle wearing a hood."
+			icon: "alexsmobs:tab_icon"
+			dependencies: ["6C191CF588AD97AA"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6F430ACAEB40A9DB"
+			title: "One Chunk Fish"
+			x: 2.0d
+			y: 7.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "69CB7B4A379D6DA4"
+					type: "advancement"
+					advancement: "alexsmobs:alexsmobs/devils_hole_pupfish_bucket"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6AF2370FC75E63F9"
+					type: "item"
+					item: "minecraft:hay_block"
+					count: 2
+				}
+				{
+					id: "68E9DC54A09034CA"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Capture the rarest fish in a bucket."
+			icon: "alexsmobs:tab_icon"
+			dependencies: ["6C191CF588AD97AA"]
+		}
+		{
+			id: "6134F0F4D20749D7"
+			title: "Animal Ambulance"
+			x: 6.0d
+			y: 2.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6A38A845E479B938"
+					type: "item"
+					item: "minecraft:lead"
+					count: 3
+				}
+				{
+					id: "65AA6EFFA4F4D2BB"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+				{
+					id: "6FF52594DAC088C0"
+					type: "item"
+					item: "minecraft:splash_potion"
+				}
+			]
+			rewards: [
+				{
+					id: "66EFEC26CCCFC6F2"
+					type: "item"
+					item: "minecraft:name_tag"
+				}
+				{
+					id: "632A0829B7CBAE30"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 2
+				}
+			]
+			description: ["Prepare a rescue kit. A splash potion of healing can reach several injured animals. Any splash potion passes the equipment check.", "Milestone: In Memoriam. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:spyglass"
+			dependencies: ["611337DADC063E12"]
+		}
+		{
+			id: "617FE9E1CDC39F8B"
+			title: "The Long Migration"
+			x: 8.0d
+			y: -5.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6D8F6312FBBD902F"
+					type: "item"
+					item: "minecraft:rabbit_hide"
+					count: 4
+				}
+				{
+					id: "6741B569963A283F"
+					type: "item"
+					item: "minecraft:scute"
+				}
+				{
+					id: "6A9952C99FF4FF2D"
+					type: "item"
+					item: "minecraft:turtle_egg"
+				}
+			]
+			rewards: [
+				{
+					id: "6F4D74E1E714DD52"
+					type: "item"
+					item: "minecraft:gold_block"
+					count: 2
+				}
+				{
+					id: "6721D1FDC2DC4678"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			description: ["Gather shed scutes from growing turtles and use Silk Touch for the egg. Leave a breeding pair on the beach.", "Milestone: Flowers of the Savanna. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:spyglass"
+			dependencies: ["6ABA5E056E402432"]
+		}
+	]
+}

@@ -1,0 +1,770 @@
+{
+	filename: "bal_grid_control"
+	id: "6598086FE23FACCA"
+	title: "Grid Control"
+	icon: "minecraft:lightning_rod"
+	group: "61FFF69D318A78C6"
+	order_index: 41
+	quest_links: []
+	quests: [
+		{
+			id: "6C913C0A02C9B964"
+			title: "Grid Control • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "65A45782AD1C61C1"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 12
+				}
+				{
+					id: "6D6D536A879D35EB"
+					type: "item"
+					item: "minecraft:lever"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "67CD9D713C45A161"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 4
+				}
+			]
+			description: ["Write the voltage on each branch before connecting a machine. Build a test circuit separate from the production grid.", "Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "minecraft:lightning_rod"
+			size: 1.3d
+		}
+		{
+			id: "6D7011C0418A1C31"
+			title: "Wiring"
+			x: 2.0d
+			y: -5.25d
+			shape: "square"
+			tasks: [
+				{
+					id: "61251E79C8CC539D"
+					type: "advancement"
+					advancement: "electrodynamics:basicwiring"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6393AD86832D5371"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 8
+				}
+				{
+					id: "64C3F5BBA5814CF1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Make your first wires!"
+			description: ["Run one short length to a single load first. Label the voltage at both ends."]
+			icon: "electrodynamics:wirecopper"
+			dependencies: ["6C913C0A02C9B964"]
+		}
+		{
+			id: "689CE3FC2574812F"
+			title: "Better Wiring"
+			x: 4.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "67F11C68B8B6468F"
+					type: "advancement"
+					advancement: "electrodynamics:betterwiring"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69D54400B9E5027A"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			subtitle: "Make some Silver wires!"
+			icon: "electrodynamics:wiresilver"
+			dependencies: ["6D7011C0418A1C31"]
+		}
+		{
+			id: "6B83B02EEF955CA7"
+			title: "Circuit Breaker"
+			x: 6.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "620EF9B656CF8F7F"
+					type: "advancement"
+					advancement: "electrodynamics:circuitbreaker"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "62E16AD21CF17829"
+					type: "item"
+					item: "minecraft:glass"
+					count: 8
+				}
+			]
+			subtitle: "Make a Circuit Breaker!"
+			icon: "electrodynamics:circuitbreaker"
+			dependencies: ["6D7011C0418A1C31"]
+		}
+		{
+			id: "6AAB8C3DB02A2DFA"
+			title: "Downgrade Transformer"
+			x: 8.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6C8BA89ED16FAA9A"
+					type: "advancement"
+					advancement: "electrodynamics:downgradetransformer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "66B7413965E7C172"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Make a Downgrade Transformer!"
+			icon: "electrodynamics:downgradetransformer"
+			dependencies: ["6D7011C0418A1C31"]
+		}
+		{
+			id: "60B298D95EC21903"
+			title: "Insulation"
+			x: 10.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "686B52C7ACC66441"
+					type: "advancement"
+					advancement: "electrodynamics:insulation"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "694715C5297AFF2C"
+					type: "item"
+					item: "minecraft:quartz"
+					count: 4
+				}
+			]
+			subtitle: "Make some insulation!"
+			icon: "electrodynamics:wireinsulatedcopperblack"
+			dependencies: ["6D7011C0418A1C31"]
+		}
+		{
+			id: "6C1B1E4264999918"
+			title: "Multimetering"
+			x: 12.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6DAC80185E7E77EE"
+					type: "advancement"
+					advancement: "electrodynamics:multimeter"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6456EC3C906CB97F"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 8
+				}
+			]
+			subtitle: "Make a Multimeter!"
+			icon: "electrodynamics:multimeter"
+			dependencies: ["6D7011C0418A1C31"]
+		}
+		{
+			id: "6E23B969DCBFE4FD"
+			title: "Coal Generator"
+			x: 2.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "64360802AE546E4D"
+					type: "advancement"
+					advancement: "electrodynamics:coalgenerator"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "696E92C90B8F382D"
+					type: "item"
+					item: "minecraft:glass"
+					count: 8
+				}
+			]
+			subtitle: "Make a Coal Generator!"
+			icon: "electrodynamics:coalgenerator"
+			dependencies: ["6C913C0A02C9B964"]
+		}
+		{
+			id: "67E930CCC87B1693"
+			title: "Battery Box"
+			x: 4.0d
+			y: -1.75d
+			shape: "square"
+			tasks: [
+				{
+					id: "627A7DA5DBC02686"
+					type: "advancement"
+					advancement: "electrodynamics:batterybox"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6CB059B8CB4B2365"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+				{
+					id: "612A015667274FCD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Make a Battery Box!"
+			description: ["Disconnect the generator and verify that the load still runs. This isolates a faulty battery connection."]
+			icon: "electrodynamics:batterybox"
+			dependencies: ["6E23B969DCBFE4FD"]
+		}
+		{
+			id: "6E9C81BCCEC45B51"
+			title: "Electric Blasting"
+			x: 6.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6E9A6939EB558FD7"
+					type: "advancement"
+					advancement: "electrodynamics:electricarcfurnace"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "680D5DC11BA7EF52"
+					type: "item"
+					item: "minecraft:quartz"
+					count: 4
+				}
+			]
+			subtitle: "Make an Electric Arc Furnace!"
+			icon: "electrodynamics:electricarcfurnace"
+			dependencies: ["6E23B969DCBFE4FD"]
+		}
+		{
+			id: "6F5CEB8CA3158F54"
+			title: "Electric Smelting"
+			x: 8.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6DF6797EA5D176AF"
+					type: "advancement"
+					advancement: "electrodynamics:electricfurnace"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6765D87C62D54744"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 8
+				}
+			]
+			subtitle: "Make an Electric Furnace!"
+			icon: "electrodynamics:electricfurnace"
+			dependencies: ["6E23B969DCBFE4FD"]
+		}
+		{
+			id: "68DF8B29C47E0CA5"
+			title: "Mineral Crushing"
+			x: 10.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "648BAB66D688401C"
+					type: "advancement"
+					advancement: "electrodynamics:mineralcrusher"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "64450D4D625361EB"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			subtitle: "Make a Mineral Crusher!"
+			icon: "electrodynamics:mineralcrusher"
+			dependencies: ["6E23B969DCBFE4FD"]
+		}
+		{
+			id: "6B0A63316CBF9203"
+			title: "Mineral Grinding"
+			x: 12.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "69A8058E08F79935"
+					type: "advancement"
+					advancement: "electrodynamics:mineralgrinder"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E0CCE3FC2B6C61A"
+					type: "item"
+					item: "minecraft:glass"
+					count: 8
+				}
+			]
+			subtitle: "Make a Mineral Grinder!"
+			icon: "electrodynamics:mineralgrinder"
+			dependencies: ["6E23B969DCBFE4FD"]
+		}
+		{
+			id: "6B38E3D664D68B4A"
+			title: "Mining"
+			x: 2.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6434037ADE7C4131"
+					type: "advancement"
+					advancement: "electrodynamics:ores"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "641D5673C9FD79F6"
+					type: "item"
+					item: "minecraft:quartz"
+					count: 4
+				}
+			]
+			subtitle: "Make a Wooden Pickaxe!"
+			icon: "electrodynamics:oretin"
+			dependencies: ["6C913C0A02C9B964"]
+		}
+		{
+			id: "6679BBE1EB3DC563"
+			title: "Raw Fluorite Crystals"
+			x: 4.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "616987050FFB3C89"
+					type: "advancement"
+					advancement: "electrodynamics:rawfluorite"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "60B4A5710664EF7D"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 8
+				}
+			]
+			subtitle: "Find some Raw Fluorite Crystals!"
+			icon: "electrodynamics:raworefluorite"
+			dependencies: ["6B38E3D664D68B4A"]
+		}
+		{
+			id: "67E5919293D4DCD8"
+			title: "Raw Chromite Ore"
+			x: 6.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6CC4E29A57493D24"
+					type: "advancement"
+					advancement: "electrodynamics:raworechromium"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "643A5E3311AAB354"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			subtitle: "Find some Raw Chromite Ore!"
+			icon: "electrodynamics:raworechromium"
+			dependencies: ["6B38E3D664D68B4A"]
+		}
+		{
+			id: "6BDA7870274921C7"
+			title: "Raw Galena Ore"
+			x: 8.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6F4B37C2614ABB7C"
+					type: "advancement"
+					advancement: "electrodynamics:raworelead"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D593D752C028DC2"
+					type: "item"
+					item: "minecraft:glass"
+					count: 8
+				}
+			]
+			subtitle: "Find some Raw Galena Ore!"
+			icon: "electrodynamics:raworelead"
+			dependencies: ["6B38E3D664D68B4A"]
+		}
+		{
+			id: "6DBEB4C122898A35"
+			title: "Raw Lepidolite Ore"
+			x: 10.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "61FF8B23DFB00219"
+					type: "advancement"
+					advancement: "electrodynamics:raworelithium"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6598AF6039E754D0"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Find some Raw Lepidolite Ore!"
+			icon: "electrodynamics:raworelepidolite"
+			dependencies: ["6B38E3D664D68B4A"]
+		}
+		{
+			id: "6383BE9B52FE48EF"
+			title: "Raw Acanthite Ore"
+			x: 12.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6CC309D57C097A52"
+					type: "advancement"
+					advancement: "electrodynamics:raworesilver"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6BF479AB17F1E959"
+					type: "item"
+					item: "minecraft:quartz"
+					count: 4
+				}
+			]
+			subtitle: "Find some Raw Acanthite Ore!"
+			icon: "electrodynamics:raworesilver"
+			dependencies: ["6B38E3D664D68B4A"]
+		}
+		{
+			id: "64FDA81A17AB7E8B"
+			title: "Raw Thorianite Ore"
+			x: 2.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6E18243E19D30E18"
+					type: "advancement"
+					advancement: "electrodynamics:raworethorium"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65952B960823C4EE"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			subtitle: "Find some Raw Thorianite Ore!"
+			icon: "electrodynamics:raworethorium"
+			dependencies: ["6C913C0A02C9B964"]
+		}
+		{
+			id: "6732401663F2C9F8"
+			title: "Raw Cassiterite Ore"
+			x: 4.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "683BEF7D08F888DB"
+					type: "advancement"
+					advancement: "electrodynamics:raworetin"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6686B6E2CCBD7B8E"
+					type: "item"
+					item: "minecraft:glass"
+					count: 8
+				}
+			]
+			subtitle: "Find some Raw Cassiterite Ore!"
+			icon: "electrodynamics:raworetin"
+			dependencies: ["6C913C0A02C9B964"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6FAE08F9DF31A77F"
+			title: "Raw Rutile Ore"
+			x: 6.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "649D1F26D7717283"
+					type: "advancement"
+					advancement: "electrodynamics:raworetitanium"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "618C6B99D2C9D6F9"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Find some Raw Rutile Ore!"
+			icon: "electrodynamics:raworetitanium"
+			dependencies: ["6C913C0A02C9B964"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6A615E601AA1EACF"
+			title: "Raw Uraninite Ore"
+			x: 8.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6F62543B8AD71DB4"
+					type: "advancement"
+					advancement: "electrodynamics:raworeuranium"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6013A7C61D425769"
+					type: "item"
+					item: "minecraft:quartz"
+					count: 4
+				}
+			]
+			subtitle: "Find some Raw Uraninite Ore!"
+			icon: "electrodynamics:raworeuranium"
+			dependencies: ["6C913C0A02C9B964"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6E9EB1346C21684B"
+			title: "Raw Vanadinite Crystals"
+			x: 10.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6940EC6FDC8EFD3E"
+					type: "advancement"
+					advancement: "electrodynamics:raworevanadium"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67961539B45B0CF2"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 8
+				}
+			]
+			subtitle: "Find some Raw Vanadinite Crystals!"
+			icon: "electrodynamics:raworevanadinite"
+			dependencies: ["6C913C0A02C9B964"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6C347CE770DF5BE2"
+			title: "Solar Panel"
+			x: 12.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "64F7EDBBBE00FFB7"
+					type: "advancement"
+					advancement: "electrodynamics:solarpanel"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D855A96B9128655"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			subtitle: "Make a Solar Panel!"
+			icon: "electrodynamics:solarpanel"
+			dependencies: ["6C913C0A02C9B964"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6E60396423683F41"
+			title: "The Fuse Box"
+			x: 2.0d
+			y: -6.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "677643FD68609502"
+					type: "item"
+					item: "minecraft:lever"
+					count: 6
+				}
+				{
+					id: "69128AE1D9DDE149"
+					type: "item"
+					item: "minecraft:redstone_lamp"
+					count: 6
+				}
+				{
+					id: "62805CF61337059D"
+					type: "item"
+					item: "minecraft:copper_block"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "6B90B64833914D71"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+				{
+					id: "60F09F0FA257EEC3"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 3
+				}
+			]
+			subtitle: "Prepare a six-line control board. Test one circuit at a time with the others disconnected."
+			description: ["Milestone: Wiring. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:lightning_rod"
+			dependencies: ["6D7011C0418A1C31"]
+		}
+		{
+			id: "609A8B28FCD3246F"
+			title: "Black Start"
+			x: 4.0d
+			y: -0.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "61C9DBDDE2010FC4"
+					type: "item"
+					item: "minecraft:coal_block"
+					count: 8
+				}
+				{
+					id: "6D73A9E2167EF705"
+					type: "item"
+					item: "createaddition:alternator"
+				}
+				{
+					id: "6D2ED604EC3FBB72"
+					type: "item"
+					item: "createaddition:electric_motor"
+				}
+			]
+			rewards: [
+				{
+					id: "6A8D934CF5B7E18D"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 3
+				}
+				{
+					id: "6484790C582FD0BB"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			description: ["Plan a restart from stored fuel. Keep the motor and alternator on separate circuits to avoid a feedback loop.", "Milestone: Battery Box. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:lightning_rod"
+			dependencies: ["67E930CCC87B1693"]
+		}
+	]
+}

@@ -1,0 +1,805 @@
+{
+	filename: "bal_the_seed_atlas"
+	id: "6C519A9AF106EE35"
+	title: "The Seed Atlas"
+	icon: "minecraft:melon_slice"
+	group: "61801EAF7A062C1F"
+	order_index: 39
+	quest_links: []
+	quests: [
+		{
+			id: "60C62CE629A631D8"
+			title: "The Seed Atlas • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "62645F48B4E98512"
+					type: "item"
+					item: "minecraft:compass"
+				}
+				{
+					id: "6E1CFC773C978105"
+					type: "item"
+					item: "minecraft:oak_sapling"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "68A2B769014FAA49"
+					type: "item"
+					item: "minecraft:leather"
+					count: 3
+				}
+			]
+			subtitle: "Take a different route on each expedition. Keep samples unprocessed until the atlas records them."
+			description: ["Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "minecraft:melon_slice"
+			size: 1.3d
+		}
+		{
+			id: "64446D1E1E4755F4"
+			title: "Forestree Territree"
+			x: 2.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "64CB9E5416F5A916"
+					type: "advancement"
+					advancement: "croptopia:getsapling"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "608870E7168E41F3"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 8
+				}
+			]
+			subtitle: "Gather some fruit and make a tree from it"
+			icon: "croptopia:mango_sapling"
+			dependencies: ["60C62CE629A631D8"]
+		}
+		{
+			id: "6C79F697B1370FB1"
+			title: "Trees of the Dark Side"
+			x: 4.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6DAA721B16E847D9"
+					type: "advancement"
+					advancement: "croptopia:gather_tree_dark_forest"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69E1CDE07AE7A82F"
+					type: "item"
+					item: "minecraft:cocoa_beans"
+					count: 5
+				}
+			]
+			subtitle: "Gather every sapling from a dark forest or variants"
+			icon: "croptopia:cashew_sapling"
+			dependencies: ["64446D1E1E4755F4"]
+		}
+		{
+			id: "6355D59BF49F25AF"
+			title: "Feral Huge Broccoli"
+			x: 6.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6658DCB31FEB80C4"
+					type: "advancement"
+					advancement: "croptopia:gather_tree_jungle"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "689EE6BC920086F6"
+					type: "item"
+					item: "minecraft:pumpkin_seeds"
+					count: 4
+				}
+			]
+			subtitle: "Gather every sapling from a jungle or variants"
+			icon: "croptopia:banana_sapling"
+			dependencies: ["6C79F697B1370FB1"]
+		}
+		{
+			id: "6AEDCB6A432FAB8D"
+			title: "Distinct Shrubs"
+			x: 8.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "636E2676E32A85C9"
+					type: "advancement"
+					advancement: "croptopia:gather_tree_plains"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "692B6F02BE84BAAF"
+					type: "item"
+					item: "minecraft:flower_pot"
+					count: 4
+				}
+			]
+			subtitle: "Gather every sapling from a plains or variants"
+			icon: "croptopia:apple_sapling"
+			dependencies: ["6355D59BF49F25AF"]
+		}
+		{
+			id: "6ED729D6BBDEC2B5"
+			title: "Your Bargain Bin Saplings"
+			x: 10.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "61F17855F8384399"
+					type: "advancement"
+					advancement: "croptopia:gather_tree_forest"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "62D265D0FAD5DD07"
+					type: "item"
+					item: "minecraft:bone_block"
+					count: 2
+				}
+			]
+			subtitle: "Gather every sapling from a forest or variants"
+			icon: "croptopia:cherry_sapling"
+			dependencies: ["6AEDCB6A432FAB8D"]
+		}
+		{
+			id: "613F55740326B807"
+			title: "Streeking Treeathlon"
+			x: 12.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6BF0EA31E7409DBE"
+					type: "advancement"
+					advancement: "croptopia:gather_tree_all"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6114BC4B795C1E7B"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 8
+				}
+				{
+					id: "6E5FED24D15BC734"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Gather every sapling Croptopia has to offer"
+			icon: "croptopia:coconut_sapling"
+			dependencies: ["6ED729D6BBDEC2B5"]
+		}
+		{
+			id: "6F8C2A9C67978E7C"
+			title: "An Extra Seedy Place"
+			x: 2.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6BE808E42EDA7C4F"
+					type: "advancement"
+					advancement: "croptopia:getseeds"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "64F0B40ECCE1C480"
+					type: "item"
+					item: "minecraft:pumpkin_seeds"
+					count: 4
+				}
+			]
+			subtitle: "Break a wild plant to get seeds!"
+			icon: "croptopia:basil_seed"
+			dependencies: ["60C62CE629A631D8"]
+		}
+		{
+			id: "632E457B50AAE82A"
+			title: "Really Plain Seeds"
+			x: 4.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "64F5F665F44A4A50"
+					type: "advancement"
+					advancement: "croptopia:gather_plains"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "617E5DC4B84A10EC"
+					type: "item"
+					item: "minecraft:flower_pot"
+					count: 4
+				}
+			]
+			subtitle: "Gather all the seeds from the plains"
+			icon: "croptopia:broccoli_seed"
+			dependencies: ["6F8C2A9C67978E7C"]
+		}
+		{
+			id: "6108CF87F0808D58"
+			title: "Undried Seeds"
+			x: 6.0d
+			y: -1.75d
+			shape: "square"
+			tasks: [
+				{
+					id: "6D20B5A6BA941F73"
+					type: "advancement"
+					advancement: "croptopia:gather_desert"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6DB11BCAFBDB1DA6"
+					type: "item"
+					item: "minecraft:bone_block"
+					count: 2
+				}
+				{
+					id: "6D359913370510E0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Gather all the seeds from the desert"
+			description: ["Travel along the border of sand and grass. Put collected seeds in a dedicated pouch."]
+			icon: "croptopia:saguaro_seed"
+			dependencies: ["632E457B50AAE82A"]
+		}
+		{
+			id: "67AE09DCDCA777A8"
+			title: "Saplings Lite"
+			x: 8.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "65A91DF91E1F4EC4"
+					type: "advancement"
+					advancement: "croptopia:gather_forest"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B35850A4B20A45B"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 8
+				}
+			]
+			subtitle: "Gather all the seeds from the forest"
+			icon: "croptopia:celery_seed"
+			dependencies: ["6108CF87F0808D58"]
+		}
+		{
+			id: "6B8097CF118CF836"
+			title: "Hot Seeds"
+			x: 10.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "64B08911F1832953"
+					type: "advancement"
+					advancement: "croptopia:gather_savanna"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "684DCBC48D7BCC77"
+					type: "item"
+					item: "minecraft:cocoa_beans"
+					count: 5
+				}
+			]
+			subtitle: "Gather all the seeds from the savanna"
+			icon: "croptopia:yam_seed"
+			dependencies: ["67AE09DCDCA777A8"]
+		}
+		{
+			id: "6F4D7CBF238CA3A8"
+			title: "Wild Seeds"
+			x: 12.0d
+			y: -1.75d
+			shape: "square"
+			tasks: [
+				{
+					id: "68C3D0C6CD9A3AC8"
+					type: "advancement"
+					advancement: "croptopia:gather_jungle"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C075451CB0CC2AD"
+					type: "item"
+					item: "minecraft:pumpkin_seeds"
+					count: 4
+				}
+				{
+					id: "6D2CBB1384A5547E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Gather all the seeds from the jungle"
+			description: ["Work from the rivers inward. A pair of shears and a boat save a long walk back."]
+			icon: "croptopia:coffee_seed"
+			dependencies: ["6B8097CF118CF836"]
+		}
+		{
+			id: "68121C1BEDC17499"
+			title: "Hearty Meal"
+			x: 2.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "68F5B50171BD4478"
+					type: "advancement"
+					advancement: "croptopia:eatcrafted"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6AAB8A535F58DB14"
+					type: "item"
+					item: "minecraft:bone_block"
+					count: 2
+				}
+			]
+			subtitle: "Eat anything crafted"
+			icon: "croptopia:tofuburger"
+			dependencies: ["60C62CE629A631D8"]
+		}
+		{
+			id: "69E9122BB800D6BA"
+			title: "Food Critic"
+			x: 4.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6955D48BB20B2B16"
+					type: "advancement"
+					advancement: "croptopia:gather_food"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A2F4ED5B7EB7843"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 8
+				}
+				{
+					id: "6EEAF95824497264"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Eat everything there is to eat"
+			icon: "croptopia:supreme_pizza"
+			dependencies: ["60C62CE629A631D8"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "60F9C9C7FB7FEFA0"
+			title: "Transcendental Breakfast"
+			x: 6.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6929435E1840A49B"
+					type: "advancement"
+					advancement: "croptopia:transcendental_breakfast"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "62C00C6E67285A0F"
+					type: "item"
+					item: "minecraft:cocoa_beans"
+					count: 5
+				}
+				{
+					id: "64F225DEC1F21920"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Gather the ingredients for something enormous"
+			icon: "croptopia:transcendental_breakfast"
+			dependencies: ["69E9122BB800D6BA"]
+		}
+		{
+			id: "60802103E16E0020"
+			title: "A Bladesmith of The End"
+			x: 8.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "61A49C112FE871D2"
+					type: "advancement"
+					advancement: "ends_delight:get_knife"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "63361A654F7FAB2E"
+					type: "item"
+					item: "minecraft:pumpkin_seeds"
+					count: 4
+				}
+			]
+			subtitle: "Get any kind of knife added by End's Delight"
+			icon: "ends_delight:end_stone_knife"
+			dependencies: ["60C62CE629A631D8"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6BAFED44D25625AC"
+			title: "Leap Upward!"
+			x: 10.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6EA462B9FE86BE8F"
+					type: "advancement"
+					advancement: "ends_delight:consume_enderman_gristle"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6587BD8F9D2A56E6"
+					type: "item"
+					item: "minecraft:flower_pot"
+					count: 4
+				}
+			]
+			subtitle: "Consume Enderman Gristle"
+			icon: "ends_delight:enderman_gristle"
+			dependencies: ["60802103E16E0020"]
+		}
+		{
+			id: "6E5277800922CC93"
+			title: "Wonder How Sharp My Knife Is?"
+			x: 12.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6F184FFBC7676493"
+					type: "advancement"
+					advancement: "ends_delight:get_dragon_tooth_knife"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "698297D2083517F8"
+					type: "item"
+					item: "minecraft:bone_block"
+					count: 2
+				}
+				{
+					id: "6871F0E02E3934BE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "So was mine!"
+			icon: "ends_delight:dragon_tooth_knife"
+			dependencies: ["60802103E16E0020"]
+		}
+		{
+			id: "6B908648AE0F621D"
+			title: "Sadly, Won't Give More FPS"
+			x: 2.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6674DB4EF0C1754B"
+					type: "advancement"
+					advancement: "croptopia:salt"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B149E00770282ED"
+					type: "item"
+					item: "minecraft:cocoa_beans"
+					count: 5
+				}
+			]
+			subtitle: "Find Salt in the depths of nearby rivers"
+			icon: "croptopia:salt"
+			dependencies: ["60C62CE629A631D8"]
+		}
+		{
+			id: "6070F950B0BD5CDF"
+			title: "Oddly tasty sticks"
+			x: 4.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "663570234B670E70"
+					type: "advancement"
+					advancement: "croptopia:cinnamon"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6880CDE0EDCD53C1"
+					type: "item"
+					item: "minecraft:pumpkin_seeds"
+					count: 4
+				}
+			]
+			subtitle: "Strip a cinnamon tree from your local jungle"
+			icon: "croptopia:cinnamon"
+			dependencies: ["6B908648AE0F621D"]
+		}
+		{
+			id: "6212DD636695BF23"
+			title: "Mundane Cocktail"
+			x: 6.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "69ACB75C22099F10"
+					type: "advancement"
+					advancement: "croptopia:gather_drinks"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6DA5C5486D4106AD"
+					type: "item"
+					item: "minecraft:flower_pot"
+					count: 4
+				}
+				{
+					id: "6D450CC88AD53DEF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Drink every drink"
+			icon: "croptopia:beer"
+			dependencies: ["60C62CE629A631D8"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6C52A2BCFEA7E8E2"
+			title: "Watery seeds"
+			x: 8.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "69F08E421DBC124A"
+					type: "advancement"
+					advancement: "croptopia:gather_swamp"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "661BD81A906D7D2A"
+					type: "item"
+					item: "minecraft:bone_block"
+					count: 2
+				}
+			]
+			subtitle: "Gather all the seeds from the swamp"
+			icon: "croptopia:cranberry_seed"
+			dependencies: ["60C62CE629A631D8"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "683B8923A30647A7"
+			title: "A Deadly Weapon For... Crushing"
+			x: 10.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6B73EC58A3AB4DAD"
+					type: "advancement"
+					advancement: "croptopia:mortar_and_pestle"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C2D81934B7BD6EE"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 8
+				}
+			]
+			subtitle: "Make a Mortar and Pestle"
+			icon: "croptopia:mortar_and_pestle"
+			dependencies: ["60C62CE629A631D8"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6B1A263C4CA320C5"
+			title: "It's Time to Cook Dragon Egg!"
+			x: 12.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "670976D31441F1BD"
+					type: "advancement"
+					advancement: "ends_delight:get_non_hatchable_dragon_egg"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6FC68D429EC60DD5"
+					type: "item"
+					item: "minecraft:cocoa_beans"
+					count: 5
+				}
+				{
+					id: "6F4903B809B634AC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Get Non Hatchable Dragon Egg"
+			icon: "ends_delight:non_hatchable_dragon_egg"
+			dependencies: ["60C62CE629A631D8"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "64F836D3AADD9A04"
+			title: "The Jungle Parcel"
+			x: 6.0d
+			y: -3.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "685CAA26B8C66338"
+					type: "item"
+					item: "minecraft:cocoa_beans"
+					count: 16
+				}
+				{
+					id: "611081294FA1B5F7"
+					type: "item"
+					item: "minecraft:melon"
+					count: 4
+				}
+				{
+					id: "68260342F666D39F"
+					type: "item"
+					item: "minecraft:bamboo"
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "66ED9CB98FF6BE2A"
+					type: "item"
+					item: "minecraft:ender_pearl"
+					count: 4
+				}
+				{
+					id: "6A2F6A418947F7B4"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Look along jungle trunks for cocoa. Bring melon blocks so the fruit survives the journey."
+			description: ["Milestone: Undried Seeds. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:melon_slice"
+			dependencies: ["6108CF87F0808D58"]
+		}
+		{
+			id: "6AE91D71342FBA94"
+			title: "The End Market"
+			x: 12.0d
+			y: -0.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6A2203892833C5ED"
+					type: "item"
+					item: "minecraft:chorus_fruit"
+					count: 16
+				}
+				{
+					id: "64A84821413250B2"
+					type: "item"
+					item: "minecraft:popped_chorus_fruit"
+					count: 8
+				}
+				{
+					id: "6B8CB2A1B8288B9C"
+					type: "item"
+					item: "minecraft:end_stone"
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "61A5F690760BB1F4"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 3
+				}
+				{
+					id: "6132FAC02C83D14F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			subtitle: "Split the harvest between fresh produce and the furnace. Bring growing medium for a surface farm."
+			description: ["Milestone: Wild Seeds. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:melon_slice"
+			dependencies: ["6F4D7CBF238CA3A8"]
+		}
+	]
+}

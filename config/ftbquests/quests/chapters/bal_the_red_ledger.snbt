@@ -1,0 +1,326 @@
+{
+	filename: "bal_the_red_ledger"
+	id: "6DBD0B1B2234AEC6"
+	title: "The Red Ledger"
+	icon: "bloodmagic:altar"
+	group: "6616EB3BF5141AC7"
+	order_index: 24
+	quest_links: []
+	quests: [
+		{
+			id: "64C1C9B12461FBA0"
+			title: "The First Offering"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6E6FFE19AFC755A9"
+					type: "item"
+					item: "bloodmagic:altar"
+				}
+				{
+					id: "6CBC61419EB6833C"
+					type: "item"
+					item: "bloodmagic:sacrificialdagger"
+				}
+				{
+					id: "61E7670AEC2E0195"
+					type: "item"
+					item: "minecraft:bread"
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "6DA4D25EEB543CD8"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 8
+				}
+			]
+			subtitle: "Set up the altar near a bed and a food chest. Check your health between offerings."
+			size: 1.3d
+		}
+		{
+			id: "64DD6AE20B8047FB"
+			title: "A Stable Supply"
+			x: 2.0d
+			y: -1.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "673C76BD95B6DF6E"
+					type: "item"
+					item: "bloodmagic:blankslate"
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "64C2E45D7595C1A2"
+					type: "item"
+					item: "minecraft:stone"
+					count: 32
+				}
+			]
+			subtitle: "Feed stone one piece at a time. Watch the altar buffer before starting a larger batch."
+			dependencies: ["64C1C9B12461FBA0"]
+		}
+		{
+			id: "6549F3EDCFB244C5"
+			title: "Personal Account"
+			x: 4.0d
+			y: -1.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "68FFFF185EA05571"
+					type: "item"
+					item: "bloodmagic:weakbloodorb"
+				}
+				{
+					id: "6045D676E765C330"
+					type: "item"
+					item: "minecraft:diamond"
+				}
+			]
+			rewards: [
+				{
+					id: "6EB8BE3B00F197D8"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Bind the orb to your character. Keep a spare diamond and compare the network with the altar buffer."
+			dependencies: ["64DD6AE20B8047FB"]
+		}
+		{
+			id: "63CF48E001D226EB"
+			title: "The Inner Ring"
+			x: 2.0d
+			y: 1.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6FFD294B57ACFEF0"
+					type: "item"
+					item: "bloodmagic:blankrune"
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "62BEB3A9D4145302"
+					type: "item"
+					item: "minecraft:obsidian"
+					count: 6
+				}
+			]
+			subtitle: "Build a ring of eight runes one block below the altar. Check the tier before adding more slates."
+			dependencies: ["64C1C9B12461FBA0"]
+		}
+		{
+			id: "61D3C6F54BB261B2"
+			title: "Second Signature"
+			x: 4.0d
+			y: 1.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "6FD7BABF330E52E2"
+					type: "item"
+					item: "bloodmagic:apprenticebloodorb"
+				}
+				{
+					id: "62FFB99F509E632D"
+					type: "item"
+					item: "bloodmagic:reinforcedslate"
+					count: 6
+				}
+			]
+			rewards: [
+				{
+					id: "63BAA68DC964590E"
+					type: "item"
+					item: "minecraft:glowstone_dust"
+					count: 12
+				}
+			]
+			subtitle: "Prepare six reinforced slates at the second tier. Withdraw each before it processes further."
+			dependencies: ["63CF48E001D226EB"]
+		}
+		{
+			id: "6CFE6CB9AC02A641"
+			title: "A Guard at the Door"
+			x: 6.0d
+			y: 0.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "66B59F3248DE9520"
+					type: "kill"
+					entity: "minecraft:witch"
+					value: 2
+				}
+				{
+					id: "6B8E4E90C7AA1B31"
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 12
+				}
+				{
+					id: "60C210FF235BE199"
+					type: "item"
+					item: "bloodmagic:reinforcedslate"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "6761A3A6C72D61BD"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 2
+				}
+			]
+			subtitle: "Patrol the perimeter after nightfall. Carry four slates back to the gate."
+			dependencies: ["6549F3EDCFB244C5", "61D3C6F54BB261B2"]
+		}
+		{
+			id: "6DFB8570AB33C324"
+			title: "The Third Seal"
+			x: 8.0d
+			y: -1.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "61265BFF4EDC3205"
+					type: "item"
+					item: "bloodmagic:magicianbloodorb"
+				}
+				{
+					id: "6B8D5C6C95CD9594"
+					type: "item"
+					item: "bloodmagic:infusedslate"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "60112922A259251C"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 2
+				}
+			]
+			subtitle: "Raise the altar again and process four infused slates. Keep the next batch separate."
+			dependencies: ["6CFE6CB9AC02A641"]
+		}
+		{
+			id: "60979E83F4FDF210"
+			title: "Cinder Reserve"
+			x: 8.0d
+			y: 1.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "697BABFA18D45D76"
+					type: "item"
+					item: "bloodmagic:lavacrystal"
+				}
+				{
+					id: "603CD551C513D389"
+					type: "kill"
+					entity: "minecraft:blaze"
+					value: 8
+				}
+			]
+			rewards: [
+				{
+					id: "613C170011393B61"
+					type: "item"
+					item: "minecraft:blaze_rod"
+					count: 4
+				}
+			]
+			subtitle: "Try powering a furnace from the soul network. Hunt eight Blazes to stock a backup fuel chest."
+			dependencies: ["6CFE6CB9AC02A641"]
+		}
+		{
+			id: "6762D29BA4118436"
+			title: "Master of Runes"
+			x: 10.0d
+			y: 0.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "658FB469364299F2"
+					type: "item"
+					item: "bloodmagic:masterbloodorb"
+				}
+				{
+					id: "67283DA5442D26FC"
+					type: "item"
+					item: "bloodmagic:demonslate"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "6CF4F7C43B29F225"
+					type: "item"
+					item: "minecraft:emerald_block"
+				}
+				{
+					id: "605C95F4D004D9A4"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			subtitle: "Finish the next altar ring. Prepare demon slates for four separate ritual components."
+			dependencies: ["6DFB8570AB33C324", "60979E83F4FDF210"]
+		}
+		{
+			id: "64E60DF1FA45E97B"
+			title: "Three Schools"
+			x: 12.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "668198760B45AD11"
+					type: "item"
+					item: "bloodmagic:etherealslate"
+				}
+				{
+					id: "6F764C85AC3F457D"
+					type: "item"
+					item: "botania:terrasteel_ingot"
+				}
+				{
+					id: "602E60F3082FEC72"
+					type: "item"
+					item: "ars_nouveau:source_gem"
+					count: 32
+				}
+			]
+			rewards: [
+				{
+					id: "691AAA6BF6CE7400"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+				}
+				{
+					id: "68974688FBDC1005"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+			]
+			description: ["Present the work of three workshops: an ethereal slate, a terrasteel ingot and half a stack of source gems."]
+			dependencies: ["6762D29BA4118436"]
+			size: 1.3d
+		}
+	]
+}

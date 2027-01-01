@@ -1,0 +1,364 @@
+{
+	filename: "bal_network"
+	group: ""
+	icon: "ae2:terminal"
+	id: "63EA7B5F1E536954"
+	order_index: 18
+	quest_links: []
+	quests: [
+		{
+			id: "6775C7F1FC3B1144"
+			x: 0.0d
+			y: 0.0d
+			title: "A Signal in Stone"
+			subtitle: "Track down a meteorite and bring back certus quartz. Save the presses you find."
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [
+				{
+					id: "6F4BF0FB2D522A3F"
+					type: "item"
+					item: "ae2:certus_quartz_crystal"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "6A36F75459DF9240"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "6A05631A20FF8C54"
+			x: 2.0d
+			y: -2.0d
+			title: "Charge Cycle"
+			subtitle: "A charger needs power. Keep a second crystal ready for the next batch."
+			shape: "circle"
+			dependencies: ["6775C7F1FC3B1144"]
+			tasks: [
+				{
+					id: "64492C42B6BCB55E"
+					type: "item"
+					item: "ae2:charger"
+				}
+				{
+					id: "6AFC31CB2E8DDEB4"
+					type: "item"
+					item: "ae2:charged_certus_quartz_crystal"
+				}
+			]
+			rewards: [
+				{
+					id: "65EBAAB9CB0977A0"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "6D37FBF72066CBF2"
+			x: 4.0d
+			y: -2.0d
+			title: "A Reaction in Water"
+			subtitle: "Drop charged certus, redstone and nether quartz together into water. Collect the fluix."
+			shape: "circle"
+			dependencies: ["6A05631A20FF8C54"]
+			tasks: [
+				{
+					id: "6CDAF4273BF239BE"
+					type: "item"
+					item: "ae2:fluix_crystal"
+					count: 6
+				}
+			]
+			rewards: [
+				{
+					id: "6FA8F286E068CE04"
+					type: "item"
+					item: "minecraft:quartz"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "6349D9262A783713"
+			x: 6.0d
+			y: -2.0d
+			title: "Power In"
+			subtitle: "Prepare an energy acceptor and a small energy buffer for the network."
+			shape: "square"
+			dependencies: ["6D37FBF72066CBF2"]
+			tasks: [
+				{
+					id: "63677DC313F6F925"
+					type: "item"
+					item: "ae2:energy_acceptor"
+				}
+				{
+					id: "6B6EAFFBE7BE79F9"
+					type: "item"
+					item: "ae2:energy_cell"
+				}
+			]
+			rewards: [
+				{
+					id: "61673DD21A2CF1FF"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 12
+				}
+				{
+					id: "6A7575259B8EB7DD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "61EB9FE758CA8F62"
+			x: 2.0d
+			y: 0.0d
+			title: "Under Pressure"
+			subtitle: "Build an inscriber. Keep a chest nearby for its reusable presses."
+			shape: "circle"
+			dependencies: ["6775C7F1FC3B1144"]
+			tasks: [
+				{
+					id: "692D1858E5A707AF"
+					type: "item"
+					item: "ae2:inscriber"
+				}
+			]
+			rewards: [
+				{
+					id: "6EAF5762E47758B0"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "637CDC7A08CCBA23"
+			x: 4.0d
+			y: 0.0d
+			title: "Logic First"
+			subtitle: "Combine printed silicon, redstone and a printed logic circuit in the inscriber."
+			shape: "circle"
+			dependencies: ["61EB9FE758CA8F62"]
+			tasks: [
+				{
+					id: "6CBC76787AEC7766"
+					type: "item"
+					item: "ae2:logic_processor"
+					count: 3
+				}
+			]
+			rewards: [
+				{
+					id: "6AC7D4C9CB972057"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "654968A4EA1F7EFC"
+			x: 6.0d
+			y: 0.0d
+			title: "Three Processors"
+			subtitle: "Bring one of each processor. Reserve the engineering processor for expansion."
+			shape: "square"
+			dependencies: ["637CDC7A08CCBA23"]
+			tasks: [
+				{
+					id: "6EBCCF0897654268"
+					type: "item"
+					item: "ae2:logic_processor"
+				}
+				{
+					id: "6AC6AFD81C24B607"
+					type: "item"
+					item: "ae2:calculation_processor"
+				}
+				{
+					id: "6F01FD201FBCDDC0"
+					type: "item"
+					item: "ae2:engineering_processor"
+				}
+			]
+			rewards: [
+				{
+					id: "65A08E7C6341DDAD"
+					type: "item"
+					item: "minecraft:diamond"
+				}
+				{
+					id: "67AFCBD29BD7CA81"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "68F6D7EB51F640D3"
+			x: 2.0d
+			y: 2.0d
+			title: "The First Bay"
+			subtitle: "Prepare a drive before filling the shelves with storage cells."
+			shape: "circle"
+			dependencies: ["6775C7F1FC3B1144"]
+			tasks: [
+				{
+					id: "6FF21745DABC75C8"
+					type: "item"
+					item: "ae2:drive"
+				}
+			]
+			rewards: [
+				{
+					id: "6C1BEB90DAC6467B"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "607B98F83AE55C94"
+			x: 4.0d
+			y: 2.0d
+			title: "Room for Types"
+			subtitle: "Craft two small cells for separate item types. Carry both cells together before installing them."
+			shape: "circle"
+			dependencies: ["68F6D7EB51F640D3"]
+			tasks: [
+				{
+					id: "6587C988204E25C0"
+					type: "item"
+					item: "ae2:item_storage_cell_1k"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "6383AF2F3EB91AE7"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 12
+				}
+			]
+		}
+		{
+			id: "6E21AA59BC5491A2"
+			x: 6.0d
+			y: 2.0d
+			title: "Four Times the Bytes"
+			subtitle: "Craft a larger item cell. Keep a smaller one for assorted spare parts."
+			shape: "square"
+			dependencies: ["607B98F83AE55C94"]
+			tasks: [
+				{
+					id: "6ED91EA04228999E"
+					type: "item"
+					item: "ae2:item_storage_cell_4k"
+				}
+			]
+			rewards: [
+				{
+					id: "66F84BD79178E8CC"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 5
+				}
+				{
+					id: "63324E1F2F021935"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "693009F76A0F2B69"
+			x: 8.0d
+			y: 0.0d
+			title: "The Reading Room"
+			subtitle: "Build a crafting terminal. Attach it to a powered network with a drive."
+			shape: "hexagon"
+			dependencies: ["6349D9262A783713", "654968A4EA1F7EFC", "6E21AA59BC5491A2"]
+			tasks: [
+				{
+					id: "6F0B0A23756BAA9A"
+					type: "item"
+					item: "ae2:crafting_terminal"
+				}
+			]
+			rewards: [
+				{
+					id: "61C861ADC9564C1F"
+					type: "item"
+					item: "minecraft:glowstone_dust"
+					count: 8
+				}
+				{
+					id: "6D2EBE9DE750F8C1"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "667346A4CF59C201"
+			x: 10.0d
+			y: 0.0d
+			title: "First Batch Job"
+			subtitle: "Prepare a pattern provider, assembler and crafting storage. Try automating a chest as your first job."
+			shape: "diamond"
+			size: 1.4d
+			dependencies: ["693009F76A0F2B69"]
+			tasks: [
+				{
+					id: "66E8997ACC66146B"
+					type: "item"
+					item: "ae2:pattern_provider"
+				}
+				{
+					id: "6641E9DFF591EE39"
+					type: "item"
+					item: "ae2:molecular_assembler"
+				}
+				{
+					id: "6BBCF67A6AECD4EF"
+					type: "item"
+					item: "ae2:1k_crafting_storage"
+				}
+			]
+			rewards: [
+				{
+					id: "6E17663BD7684598"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 3
+				}
+				{
+					id: "6DA37F622BDFF582"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 6
+				}
+				{
+					id: "6FF7C302EB87170B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+	]
+	title: "Applied Energistics • The Archive"
+}

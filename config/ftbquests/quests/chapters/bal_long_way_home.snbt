@@ -1,0 +1,871 @@
+{
+	filename: "bal_long_way_home"
+	id: "62AE4C428ABC7F5D"
+	title: "Long Way Home"
+	icon: "minecraft:compass"
+	group: "6D5C82B7CE72CAFA"
+	order_index: 44
+	quest_links: []
+	quests: [
+		{
+			id: "6DD2CCDA4C7EF483"
+			title: "Long Way Home • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6C9316955093F017"
+					type: "item"
+					item: "minecraft:compass"
+				}
+				{
+					id: "6777060779698049"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "65D60ABAE322DF88"
+					type: "item"
+					item: "minecraft:bread"
+					count: 5
+				}
+			]
+			description: ["Choose a base camp before wandering. Mark its coordinates and keep the return supplies in a separate chest.", "Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "minecraft:compass"
+			size: 1.3d
+		}
+		{
+			id: "6D06388CE18C1435"
+			title: "Monster Hunter"
+			x: 2.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "68A1D157A53CE266"
+					type: "advancement"
+					advancement: "minecraft:adventure/kill_a_mob"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B7F351B65F1FC80"
+					type: "item"
+					item: "minecraft:bread"
+					count: 6
+				}
+			]
+			subtitle: "Kill any hostile monster"
+			icon: "minecraft:iron_sword"
+			dependencies: ["6DD2CCDA4C7EF483"]
+		}
+		{
+			id: "67343A0FD7275094"
+			title: "It Spreads"
+			x: 4.0d
+			y: -5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "672AFDF010656603"
+					type: "advancement"
+					advancement: "minecraft:adventure/kill_mob_near_sculk_catalyst"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C1E17CCBE4AF263"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 16
+				}
+				{
+					id: "6BBBFB2FB48EB934"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Kill a mob near a Sculk Catalyst"
+			icon: "minecraft:sculk_catalyst"
+			dependencies: ["6D06388CE18C1435"]
+		}
+		{
+			id: "68215E465DC964DE"
+			title: "Bullseye"
+			x: 6.0d
+			y: -5.25d
+			shape: "square"
+			tasks: [
+				{
+					id: "63820633BDEFBDA8"
+					type: "advancement"
+					advancement: "minecraft:adventure/bullseye"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6494929C8A33BF91"
+					type: "item"
+					item: "minecraft:torch"
+					count: 16
+				}
+				{
+					id: "638F933D242BBD91"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Hit the bullseye of a Target block from at least 30 meters away"
+			description: ["Build a shooting lane longer than 30 blocks. Raise the target and mark a fixed firing line."]
+			icon: "minecraft:target"
+			dependencies: ["6DD2CCDA4C7EF483"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "61C064B4444A7219"
+			title: "Sniper Duel"
+			x: 8.0d
+			y: -5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "64B54015D373D46F"
+					type: "advancement"
+					advancement: "minecraft:adventure/sniper_duel"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6135ABE2B80E0506"
+					type: "item"
+					item: "minecraft:leather"
+					count: 4
+				}
+				{
+					id: "6B276E7753776C93"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Kill a Skeleton from at least 50 meters away"
+			icon: "minecraft:arrow"
+			dependencies: ["6DD2CCDA4C7EF483"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "676ECFB789A949A8"
+			title: "Return to Sender"
+			x: 10.0d
+			y: -5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "66692EDCA800C14B"
+					type: "advancement"
+					advancement: "minecraft:nether/return_to_sender"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "68E7A6955701298F"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 5
+				}
+				{
+					id: "62AF3F0FCE7BF0CE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Destroy a Ghast with a fireball"
+			icon: "minecraft:fire_charge"
+			dependencies: ["6DD2CCDA4C7EF483"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6616B4E738A62096"
+			title: "Uneasy Alliance"
+			x: 12.0d
+			y: -5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "663850239ABEFFDC"
+					type: "advancement"
+					advancement: "minecraft:nether/uneasy_alliance"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "64662C6351C1AC42"
+					type: "item"
+					item: "minecraft:bread"
+					count: 6
+				}
+				{
+					id: "6D92BB90E861A423"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Rescue a Ghast from the Nether, bring it safely home to the Overworld... and then kill it"
+			icon: "minecraft:ghast_tear"
+			dependencies: ["676ECFB789A949A8"]
+		}
+		{
+			id: "68100C03E28F40D2"
+			title: "Ol' Betsy"
+			x: 2.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6EAC18E4BF6A29A0"
+					type: "advancement"
+					advancement: "minecraft:adventure/ol_betsy"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B4579D95C01D52B"
+					type: "item"
+					item: "minecraft:torch"
+					count: 16
+				}
+			]
+			subtitle: "Shoot a Crossbow"
+			icon: "minecraft:crossbow"
+			dependencies: ["6DD2CCDA4C7EF483"]
+		}
+		{
+			id: "699AB3417547493B"
+			title: "Arbalistic"
+			x: 4.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "608090AE82BFA639"
+					type: "advancement"
+					advancement: "minecraft:adventure/arbalistic"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "679B9B753135C6DE"
+					type: "item"
+					item: "minecraft:leather"
+					count: 4
+				}
+				{
+					id: "6B4FE9FB4195EFAE"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Kill five unique mobs with one crossbow shot"
+			icon: "minecraft:crossbow"
+			dependencies: ["68100C03E28F40D2"]
+		}
+		{
+			id: "61363294547C1A3E"
+			title: "Two Birds, One Arrow"
+			x: 6.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "601D58E45B40AA9D"
+					type: "advancement"
+					advancement: "minecraft:adventure/two_birds_one_arrow"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C90530E5B15669F"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 5
+				}
+				{
+					id: "6023252845CC3502"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Kill two Phantoms with a piercing Arrow"
+			icon: "minecraft:crossbow"
+			dependencies: ["68100C03E28F40D2"]
+		}
+		{
+			id: "614BE5DD4522D678"
+			title: "Sneak 100"
+			x: 8.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "69C43FD7E8A97E14"
+					type: "advancement"
+					advancement: "minecraft:adventure/avoid_vibration"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6134DF0FC618F1CA"
+					type: "item"
+					item: "minecraft:bread"
+					count: 6
+				}
+			]
+			subtitle: "Sneak near a Sculk Sensor or Warden to prevent it from detecting you"
+			icon: "minecraft:sculk_sensor"
+			dependencies: ["6DD2CCDA4C7EF483"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6E371B37B80E9DAA"
+			title: "Caves and Cliffs"
+			x: 10.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "66B6D7E6D39591EA"
+					type: "advancement"
+					advancement: "minecraft:adventure/fall_from_world_height"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "62B1C5203D3005F5"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 16
+				}
+			]
+			subtitle: "Free fall from the top of the world (build limit) to the bottom of the world and survive"
+			icon: "minecraft:water_bucket"
+			dependencies: ["6DD2CCDA4C7EF483"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6A89C527C3C5D1B0"
+			title: "Sticky Situation"
+			x: 12.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "61A2BD8778BC77F4"
+					type: "advancement"
+					advancement: "minecraft:adventure/honey_block_slide"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "677DF5E19362A0DE"
+					type: "item"
+					item: "minecraft:torch"
+					count: 16
+				}
+			]
+			subtitle: "Jump into a Honey Block to break your fall"
+			icon: "minecraft:honey_block"
+			dependencies: ["6DD2CCDA4C7EF483"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6B2B0409F911FE32"
+			title: "Surge Protector"
+			x: 2.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6D62A5C10141B4B2"
+					type: "advancement"
+					advancement: "minecraft:adventure/lightning_rod_with_villager_no_fire"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "66527A94D3A40216"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 5
+				}
+			]
+			subtitle: "Protect a Villager from an undesired shock without starting a fire"
+			icon: "minecraft:lightning_rod"
+			dependencies: ["6DD2CCDA4C7EF483"]
+		}
+		{
+			id: "678E6070481D597B"
+			title: "The Power of Books"
+			x: 4.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "65DF650E72383332"
+					type: "advancement"
+					advancement: "minecraft:adventure/read_power_of_chiseled_bookshelf"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "605AD6AC3D976BE7"
+					type: "item"
+					item: "minecraft:bread"
+					count: 6
+				}
+			]
+			subtitle: "Read the power signal of a Chiseled Bookshelf using a Comparator"
+			icon: "minecraft:chiseled_bookshelf"
+			dependencies: ["6DD2CCDA4C7EF483"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6B184B519AC175AB"
+			title: "Fishy Business"
+			x: 6.0d
+			y: 1.75d
+			shape: "square"
+			tasks: [
+				{
+					id: "6D2FA4C4E5065CB7"
+					type: "advancement"
+					advancement: "minecraft:husbandry/fishy_business"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "61B7E22BC733A264"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 16
+				}
+				{
+					id: "61BED706A2999931"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Catch a fish"
+			description: ["Fish under open sky. Reel in when the float drops below the surface."]
+			icon: "minecraft:fishing_rod"
+			dependencies: ["6DD2CCDA4C7EF483"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "682DD3803761258D"
+			title: "Subspace Bubble"
+			x: 8.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "66E9D48BE2914346"
+					type: "advancement"
+					advancement: "minecraft:nether/fast_travel"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A7C27AAD07C6882"
+					type: "item"
+					item: "minecraft:torch"
+					count: 16
+				}
+				{
+					id: "6604E46FAA8874AC"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Use the Nether to travel 7 km in the Overworld"
+			icon: "minecraft:map"
+			dependencies: ["6DD2CCDA4C7EF483"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6CA5CB5FD99D0D42"
+			title: "Hero of the Village"
+			x: 10.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6FB573E0C929D9C1"
+					type: "advancement"
+					advancement: "minecraft:adventure/hero_of_the_village"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "664F9CF384E643D3"
+					type: "item"
+					item: "minecraft:leather"
+					count: 4
+				}
+				{
+					id: "6E504796A5213B5A"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Successfully defend a village from a raid"
+			icon: "minecraft:white_banner"
+			dependencies: ["6DD2CCDA4C7EF483"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6ACD417C32271CEB"
+			title: "Smithing with Style"
+			x: 12.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6203E858EFA3F0DB"
+					type: "advancement"
+					advancement: "minecraft:adventure/trim_with_all_exclusive_armor_patterns"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C70B34DBB7B4D4F"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 5
+				}
+				{
+					id: "67F42DC396159DA1"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Apply these smithing templates at least once: Spire, Snout, Rib, Ward, Silence, Vex, Tide, Wayfinder"
+			icon: "minecraft:silence_armor_trim_smithing_template"
+			dependencies: ["6DD2CCDA4C7EF483"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6CA4227F90243DAA"
+			title: "A Complete Catalogue"
+			x: 2.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6D6806DBCC1CFB63"
+					type: "advancement"
+					advancement: "minecraft:husbandry/complete_catalogue"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "660F7F391B06FF51"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 16
+				}
+				{
+					id: "60A6061914075F05"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Tame all Cat variants!"
+			icon: "minecraft:cod"
+			dependencies: ["6DD2CCDA4C7EF483"]
+		}
+		{
+			id: "6E4AC2D9D2FC2C6E"
+			title: "Serious Dedication"
+			x: 4.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6BDA66B5890C36A8"
+					type: "advancement"
+					advancement: "minecraft:husbandry/obtain_netherite_hoe"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6CD66B35A20EF7CE"
+					type: "item"
+					item: "minecraft:torch"
+					count: 16
+				}
+				{
+					id: "65F302AAB8967088"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Use a Netherite Ingot to upgrade a Hoe, and then reevaluate your life choices"
+			icon: "minecraft:netherite_hoe"
+			dependencies: ["6DD2CCDA4C7EF483"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "63B8506A847961E2"
+			title: "Hot Tourist Destinations"
+			x: 6.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "692DE43A8204313E"
+					type: "advancement"
+					advancement: "minecraft:nether/explore_nether"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "68A9EC39E18BC6A1"
+					type: "item"
+					item: "minecraft:leather"
+					count: 4
+				}
+				{
+					id: "63DB7DA0DA7940D7"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Explore all Nether biomes"
+			icon: "minecraft:netherite_boots"
+			dependencies: ["6DD2CCDA4C7EF483"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6D5F3B95EF886686"
+			title: "Cover Me in Debris"
+			x: 8.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6496A203D36CE151"
+					type: "advancement"
+					advancement: "minecraft:nether/netherite_armor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6183C4DB3E866B28"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 5
+				}
+				{
+					id: "63381B7706800457"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Get a full suit of Netherite armor"
+			icon: "minecraft:netherite_chestplate"
+			dependencies: ["6DD2CCDA4C7EF483"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "63FE9B4030F4D5DD"
+			title: "With Our Powers Combined!"
+			x: 10.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "679A6A803F34E0BC"
+					type: "advancement"
+					advancement: "minecraft:husbandry/froglights"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A690C4419D11269"
+					type: "item"
+					item: "minecraft:bread"
+					count: 6
+				}
+				{
+					id: "68A29797761C39DB"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Have all Froglights in your inventory"
+			icon: "minecraft:verdant_froglight"
+			dependencies: ["6DD2CCDA4C7EF483"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6869FBAE15FB6095"
+			title: "Great View From Up Here"
+			x: 12.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6E4623CA63D829DD"
+					type: "advancement"
+					advancement: "minecraft:end/levitate"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "60AAD818ACCEC53F"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 16
+				}
+				{
+					id: "6F7E00368C0E2EE7"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Levitate up 50 blocks from the attacks of a Shulker"
+			icon: "minecraft:shulker_shell"
+			dependencies: ["6DD2CCDA4C7EF483"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6E122CB970A25A5B"
+			title: "Letters from the Road"
+			x: 6.0d
+			y: -6.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "67ADF2C3617DEFBA"
+					type: "advancement"
+					advancement: "minecraft:adventure/sleep_in_bed"
+					criterion: ""
+				}
+				{
+					id: "6D1DA6C024006D8F"
+					type: "item"
+					item: "minecraft:compass"
+				}
+				{
+					id: "64E4186E4EA0E012"
+					type: "item"
+					item: "minecraft:map"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "6030C3FD0AF31A93"
+					type: "item"
+					item: "minecraft:ender_pearl"
+					count: 4
+				}
+				{
+					id: "63AE66FFF6A35BE7"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Sleep away from home and prepare four blank maps. The bed advancement checks sleep, not distance."
+			description: ["Milestone: Bullseye. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:compass"
+			dependencies: ["68215E465DC964DE"]
+		}
+		{
+			id: "6EA43F69124C1707"
+			title: "The Rescue Party"
+			x: 6.0d
+			y: 3.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6C940EEB7D2D2C01"
+					type: "advancement"
+					advancement: "minecraft:adventure/totem_of_undying"
+					criterion: ""
+				}
+				{
+					id: "6DB785CFEE029975"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 4
+				}
+				{
+					id: "691DE5EA3A03F495"
+					type: "item"
+					item: "minecraft:ender_pearl"
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "656F3E4D01299004"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 3
+				}
+				{
+					id: "62AD930F281B0436"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			subtitle: "Survive with a totem and build a second chance kit. Keep it in the off hand when travelling."
+			description: ["Milestone: Fishy Business. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:compass"
+			dependencies: ["6B184B519AC175AB"]
+		}
+	]
+}

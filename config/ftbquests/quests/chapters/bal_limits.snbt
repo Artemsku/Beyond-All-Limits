@@ -1,0 +1,452 @@
+{
+	filename: "bal_limits"
+	group: ""
+	icon: "minecraft:beacon"
+	id: "62442F5138162237"
+	order_index: 21
+	quest_links: []
+	quests: [
+		{
+			id: "602FBB63C3E11742"
+			x: 0.0d
+			y: 0.0d
+			title: "The Four Seals"
+			subtitle: "Finish Flight School, The Archive, The Travelling Kitchen and Bounty Board. Bring a star to light the hall."
+			shape: "hexagon"
+			size: 1.4d
+			dependencies: ["660884EA59F34ECD", "667346A4CF59C201", "6CA028D7A1581AD3", "68FD4B6B99A7CABC"]
+			tasks: [
+				{
+					id: "633332534C4A32E0"
+					type: "item"
+					item: "minecraft:nether_star"
+				}
+			]
+			rewards: [
+				{
+					id: "6336DC28E97964A5"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 5
+				}
+				{
+					id: "618F4417D7F8B0C4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "6913530DEE13B7DB"
+			x: 2.0d
+			y: -2.0d
+			title: "Factory Order"
+			subtitle: "Prepare a batch of precision mechanisms and a matching set of logic processors."
+			shape: "circle"
+			dependencies: ["602FBB63C3E11742"]
+			tasks: [
+				{
+					id: "63EA0C4FA8913DD7"
+					type: "item"
+					item: "create:precision_mechanism"
+					count: 8
+				}
+				{
+					id: "6BD1C236E0A87100"
+					type: "item"
+					item: "ae2:logic_processor"
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "6981CAC55EB7FF98"
+					type: "item"
+					item: "minecraft:gold_block"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "69D56CAF2568ACCF"
+			x: 4.0d
+			y: -2.0d
+			title: "Triple Shift"
+			subtitle: "Supply steel, brass and desh for a workshop on the Moon."
+			shape: "circle"
+			dependencies: ["6913530DEE13B7DB"]
+			tasks: [
+				{
+					id: "6CB145D94BEA5D8B"
+					type: "item"
+					item: "immersiveengineering:ingot_steel"
+					count: 16
+				}
+				{
+					id: "6415237CD4F63748"
+					type: "item"
+					item: "create:brass_ingot"
+					count: 16
+				}
+				{
+					id: "64C52FB7780C31CD"
+					type: "item"
+					item: "ad_astra:desh_ingot"
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "6EFBAB612ED738F4"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 4
+				}
+				{
+					id: "6D2445E8D9BD330A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+		}
+		{
+			id: "65C1B4034E885AA2"
+			x: 6.0d
+			y: -2.0d
+			title: "A Mobile Archive"
+			subtitle: "Prepare a portable storage cell and a pair of docking connectors for the cargo ship."
+			shape: "square"
+			dependencies: ["69D56CAF2568ACCF"]
+			tasks: [
+				{
+					id: "64B1C39639E36EDB"
+					type: "item"
+					item: "ae2:portable_item_cell_1k"
+				}
+				{
+					id: "68CB3F387761FEBC"
+					type: "item"
+					item: "simulated:docking_connector"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "6DEAA90F100065DB"
+					type: "item"
+					item: "minecraft:shulker_shell"
+					count: 4
+				}
+				{
+					id: "6B8992A89DA529F5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "6618DDE579CFEE47"
+			x: 2.0d
+			y: 0.0d
+			title: "A Living Circuit"
+			subtitle: "Collect three forms of magical material. Store them away from active mana pools."
+			shape: "circle"
+			dependencies: ["602FBB63C3E11742"]
+			tasks: [
+				{
+					id: "6A8AA147A91019F6"
+					type: "item"
+					item: "botania:manasteel_ingot"
+					count: 8
+				}
+				{
+					id: "6D3BC832500529E5"
+					type: "item"
+					item: "ars_nouveau:source_gem"
+					count: 8
+				}
+				{
+					id: "6E9445AA11D0D439"
+					type: "item"
+					item: "botania:livingwood_log"
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "6413C5D12C5AFE5E"
+					type: "item"
+					item: "minecraft:amethyst_block"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "670761A3184BE3C2"
+			x: 4.0d
+			y: 0.0d
+			title: "The Green Foundry"
+			subtitle: "Bring terrasteel and an engineering processor together for the research bench."
+			shape: "circle"
+			dependencies: ["6618DDE579CFEE47"]
+			tasks: [
+				{
+					id: "68D8C11CF6AC55AF"
+					type: "item"
+					item: "botania:terrasteel_ingot"
+					count: 2
+				}
+				{
+					id: "6766E233346AE212"
+					type: "item"
+					item: "ae2:engineering_processor"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "68AAAE9CD50EC850"
+					type: "item"
+					item: "minecraft:emerald_block"
+				}
+				{
+					id: "60326B5513995C73"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+		}
+		{
+			id: "6D27C04222E3D1CD"
+			x: 6.0d
+			y: 0.0d
+			title: "A Different Sky"
+			subtitle: "Defeat both the Twilight Lich and the Slider."
+			shape: "square"
+			dependencies: ["670761A3184BE3C2"]
+			tasks: [
+				{
+					id: "621ECC11BF7AB59B"
+					type: "kill"
+					entity: "twilightforest:lich"
+					value: 1
+				}
+				{
+					id: "676C22F2E1866C7A"
+					type: "kill"
+					entity: "aether:slider"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "617F8E06E6B04010"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 5
+				}
+				{
+					id: "63920DBC2612E568"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "6D46F524EE95258E"
+			x: 2.0d
+			y: 2.0d
+			title: "Relief Supplies"
+			subtitle: "Pack sixteen portions of rice, eight sandwiches and a stack of torches for a stranded crew."
+			shape: "circle"
+			dependencies: ["602FBB63C3E11742"]
+			tasks: [
+				{
+					id: "676A469B05F20C09"
+					type: "item"
+					item: "farmersdelight:rice"
+					count: 16
+				}
+				{
+					id: "6D6146765165B479"
+					type: "item"
+					item: "farmersdelight:bacon_sandwich"
+					count: 8
+				}
+				{
+					id: "630849A410D47C7A"
+					type: "item"
+					item: "minecraft:torch"
+					count: 64
+				}
+			]
+			rewards: [
+				{
+					id: "6A006844983F1FC7"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "638A4FE8C9899A85"
+			x: 4.0d
+			y: 2.0d
+			title: "An Emergency Landing"
+			subtitle: "Assemble a survival kit for a return trip through the End."
+			shape: "circle"
+			dependencies: ["6D46F524EE95258E"]
+			tasks: [
+				{
+					id: "689BDDFED4CA6672"
+					type: "item"
+					item: "minecraft:elytra"
+				}
+				{
+					id: "65C14B329D4142C0"
+					type: "item"
+					item: "minecraft:firework_rocket"
+					count: 48
+				}
+				{
+					id: "6C089B587732C17A"
+					type: "item"
+					item: "minecraft:ender_chest"
+				}
+			]
+			rewards: [
+				{
+					id: "66620412373EE1BA"
+					type: "item"
+					item: "minecraft:phantom_membrane"
+					count: 6
+				}
+				{
+					id: "6B7265C857F23F1F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+		}
+		{
+			id: "67D71A2740B12E21"
+			x: 6.0d
+			y: 2.0d
+			title: "A Second Sunrise"
+			subtitle: "Defeat the Ender Dragon after unlocking this contract. Use four end crystals to call it back if needed."
+			shape: "square"
+			dependencies: ["638A4FE8C9899A85"]
+			tasks: [
+				{
+					id: "6CD62E68D2EBFED9"
+					type: "kill"
+					entity: "minecraft:ender_dragon"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "60AB60D026BB5422"
+					type: "item"
+					item: "minecraft:dragon_breath"
+					count: 8
+				}
+				{
+					id: "6EC2183E81001808"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+		}
+		{
+			id: "6D8BF2CDA5C617BD"
+			x: 8.0d
+			y: 0.0d
+			title: "Bring the Crew Home"
+			subtitle: "Bring a beacon, an advanced processor and a smart propeller to the launch site."
+			shape: "hexagon"
+			dependencies: ["65C1B4034E885AA2", "6D27C04222E3D1CD", "67D71A2740B12E21"]
+			tasks: [
+				{
+					id: "6A9F1DC79DF97FDF"
+					type: "item"
+					item: "minecraft:beacon"
+				}
+				{
+					id: "65A49E922C4584EB"
+					type: "item"
+					item: "ae2:engineering_processor"
+				}
+				{
+					id: "6341F7892B129F8E"
+					type: "item"
+					item: "aeronautics:smart_propeller"
+				}
+			]
+			rewards: [
+				{
+					id: "64E4EB6EABCCF05E"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+				}
+				{
+					id: "6697A33E5D3DD9AB"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+		}
+		{
+			id: "6CCD06EB70ACA2E4"
+			x: 10.0d
+			y: 0.0d
+			title: "Beyond All Limits"
+			subtitle: "Present the four keepsakes together. You keep every item. Put them on display at the first base you built."
+			shape: "diamond"
+			size: 1.4d
+			dependencies: ["6D8BF2CDA5C617BD"]
+			tasks: [
+				{
+					id: "602704CD7C9714FE"
+					type: "item"
+					item: "aeronautics:aviators_goggles"
+				}
+				{
+					id: "669A0E89AA305374"
+					type: "item"
+					item: "ae2:crafting_terminal"
+				}
+				{
+					id: "620CC0DE2839074A"
+					type: "item"
+					item: "farmersdelight:apple_pie"
+				}
+				{
+					id: "62071BD102FC22BD"
+					type: "item"
+					item: "cataclysm:void_eye"
+				}
+			]
+			rewards: [
+				{
+					id: "6252AF3396C89558"
+					type: "item"
+					item: "minecraft:nether_star"
+				}
+				{
+					id: "6A69E0CEC4E6C17F"
+					type: "item"
+					item: "minecraft:enchanted_golden_apple"
+					count: 2
+				}
+				{
+					id: "60EE4EB8779F5E0E"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+		}
+	]
+	title: "Beyond All Limits • Final Contracts"
+}

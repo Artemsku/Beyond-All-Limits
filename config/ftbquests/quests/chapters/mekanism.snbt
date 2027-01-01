@@ -1,0 +1,735 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mekanism"
+	group: ""
+	icon: "mekanism:metallurgic_infuser"
+	id: "311188A7B38F5330"
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["520BDFBF9F077C4F"]
+			id: "28A855136823B391"
+			rewards: [{
+				count: 2
+				id: "21F2944287175045"
+				item: "mekanism:ingot_osmium"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.3d
+			subtitle: "Osmium is Mekanism's signature metal. It spawns underground and is needed for almost every machine."
+			tasks: [{
+				count: 4L
+				id: "4C2FB6118A4A2C68"
+				item: { Count: 4, id: "mekanism:raw_osmium" }
+				type: "item"
+			}]
+			title: "Osmium"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["28A855136823B391"]
+			id: "1A61EBF8F473CA7F"
+			rewards: [{
+				count: 2
+				id: "1D4B54EA7225999B"
+				item: "mekanism:ingot_osmium"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.3d
+			subtitle: "The Infuser combines items with an infusion type - Redstone, Carbon, Diamond and more. It is the heart of the mod."
+			tasks: [{
+				id: "2955CEBCD10E4EC6"
+				item: "mekanism:metallurgic_infuser"
+				type: "item"
+			}]
+			title: "Metallurgic Infuser"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "18A537983EF26546"
+			rewards: [{
+				count: 2
+				id: "72636CB048150348"
+				item: "mekanism:dust_steel"
+				type: "item"
+			}]
+			subtitle: "Infuse iron with Carbon to make enriched iron, then smelt it into steel. Steel casings gate the mid game."
+			tasks: [{
+				count: 2L
+				id: "5638CFED57EF0C7A"
+				item: { Count: 2, id: "mekanism:ingot_steel" }
+				type: "item"
+			}]
+			title: "Steel"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["18A537983EF26546"]
+			id: "39E7EF9ACF80F205"
+			rewards: [{
+				count: 2
+				id: "4027F070FE04E7E6"
+				item: "mekanism:ingot_osmium"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Enrichment Chamber doubles ore yields and makes enriched materials. Build it before you mine much more."
+			tasks: [{
+				id: "7A09BD38F1E25979"
+				item: "mekanism:enrichment_chamber"
+				type: "item"
+			}]
+			title: "Enrichment Chamber"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["18A537983EF26546"]
+			id: "50D4A56486D92D1C"
+			rewards: [{
+				count: 2
+				id: "0E822D3A4524E280"
+				item: "mekanism:ingot_steel"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "An electric furnace. It smelts faster than a vanilla furnace and runs on Forge Energy."
+			tasks: [{
+				id: "134CDD8975DD8748"
+				item: "mekanism:energized_smelter"
+				type: "item"
+			}]
+			title: "Energized Smelter"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["18A537983EF26546"]
+			id: "05394117CC2BD0CE"
+			rewards: [{
+				count: 2
+				id: "394C1FBEEAFF389E"
+				item: "mekanism:ingot_osmium"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Crusher turns ores into dirty dusts, which wash into even more output. The first step of ore tripling."
+			tasks: [{
+				id: "326C4B83D6A280AD"
+				item: "mekanism:crusher"
+				type: "item"
+			}]
+			title: "Crusher"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["39E7EF9ACF80F205"]
+			id: "4B322B7A087C3CBC"
+			rewards: [{
+				count: 2
+				id: "00493DD122CD2D4C"
+				item: "mekanism:ingot_osmium"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Control Circuits are the electronics of Mekanism. Every machine above the starter tier needs them."
+			tasks: [{
+				id: "40E11FAA193262ED"
+				item: "mekanism:basic_control_circuit"
+				type: "item"
+			}]
+			title: "Basic Control Circuit"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B322B7A087C3CBC"]
+			id: "069DC35DD9BFEB14"
+			rewards: [{
+				count: 2
+				id: "5BE916DD3A95BCAE"
+				item: "mekanism:basic_control_circuit"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Energy Cubes buffer power for your machines. Upgrade them to Elite and Ultimate for huge capacities."
+			tasks: [{
+				id: "4B5A6478E1EFA78B"
+				item: "mekanism:basic_energy_cube"
+				type: "item"
+			}]
+			title: "Energy Cube"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B322B7A087C3CBC"]
+			id: "19727D0173E24A25"
+			rewards: [{
+				count: 2
+				id: "62E9544C2BF260B6"
+				item: "mekanism:ingot_steel"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Universal Cables move energy between generators, cubes and machines. Configure them with a Configurator."
+			tasks: [{
+				count: 8L
+				id: "1D73F228781F4F94"
+				item: { Count: 8, id: "mekanism:basic_universal_cable" }
+				type: "item"
+			}]
+			title: "Universal Cable"
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["069DC35DD9BFEB14"]
+			id: "086CB2E08E5E07AD"
+			rewards: [{
+				id: "76189EE658639944"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "The Digital Miner mines selected blocks in a radius without touching the rest. A game changer for resources."
+			tasks: [{
+				id: "2E03EFE7076B421B"
+				item: "mekanism:digital_miner"
+				type: "item"
+			}]
+			title: "Digital Miner"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["086CB2E08E5E07AD"]
+			id: "77F1F7AC07F4D547"
+			rewards: [{
+				id: "7DFA63EA95645415"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "A multitool that mines at insane speed and doubles as a weapon. It runs on Forge Energy."
+			tasks: [{
+				id: "1DDB16086CC1DB2A"
+				item: "mekanism:atomic_disassembler"
+				type: "item"
+			}]
+			title: "Atomic Disassembler"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["086CB2E08E5E07AD"]
+			id: "688F35324BA3CD19"
+			rewards: [{
+				count: 2
+				id: "03E11243B8409C2D"
+				item: "mekanism:basic_control_circuit"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Mekanism Jetpack runs on Forge Energy instead of fuel. Charge it and fly."
+			tasks: [{
+				id: "7363B83611BBA823"
+				item: "mekanism:jetpack"
+				type: "item"
+			}]
+			title: "Jetpack"
+			x: 14.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["069DC35DD9BFEB14"]
+			id: "359D715D6368E1D3"
+			shape: "square"
+			size: 1.3d
+			subtitle: "Build a Teleporter frame, link the pads, and step through. Distance costs energy."
+			tasks: [
+				{
+					id: "391A67C0BF86E70E"
+					item: "mekanism:teleporter"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0BFD669F90B7F7AA"
+					item: { Count: 2, id: "mekanism:teleporter_frame" }
+					type: "item"
+				}
+			]
+			title: "Teleporter"
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["359D715D6368E1D3"]
+			id: "4A6C27352B53AC3C"
+			rewards: [{
+				count: 2
+				id: "361BA013D40E8694"
+				item: "mekanism:basic_control_circuit"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Entangloporter moves items, fluids, gas and energy between dimensions. Set both ends to the same frequency."
+			tasks: [{
+				id: "773935E433E25955"
+				item: "mekanism:quantum_entangloporter"
+				type: "item"
+			}]
+			title: "Quantum Entangloporter"
+			x: 14.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["086CB2E08E5E07AD"]
+			id: "42E7A904B7EBACD2"
+			shape: "square"
+			size: 1.3d
+			subtitle: "An Induction Matrix is a multiblock battery for the late game. Cells store, providers move power in and out."
+			tasks: [
+				{
+					id: "045BCD9987859725"
+					item: "mekanism:basic_induction_cell"
+					type: "item"
+				}
+				{
+					id: "048A085C0F4B3F93"
+					item: "mekanism:basic_induction_provider"
+					type: "item"
+				}
+			]
+			title: "Induction Matrix"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["086CB2E08E5E07AD"]
+			id: "20D161D3DEE48E75"
+			rewards: [{
+				count: 2
+				id: "723247F812F01A24"
+				item: "mekanism:basic_control_circuit"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "QIO is Mekanism's wireless storage network. Start with a Drive Array and a Dashboard."
+			tasks: [{
+				id: "55E433A78A9FDDBB"
+				item: "mekanism:qio_drive_array"
+				type: "item"
+			}]
+			title: "QIO Drive Array"
+			x: 16.0d
+			y: 1.5d
+		}
+		{
+			id: "6811377D15071900"
+			shape: "square"
+			subtitle: "The Dashboard is the terminal of your QIO network. Insert drives and search your entire storage."
+			tasks: [{
+				id: "150FB544FBAA543B"
+				item: "mekanism:qio_dashboard"
+				type: "item"
+			}]
+			title: "QIO Dashboard"
+			x: 16.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["42E7A904B7EBACD2"]
+			id: "54B060CBC40BE90E"
+			rewards: [{
+				id: "608B21689C8F5F56"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "The MekaSuit is modular power armour. It can fly, breathe underwater and survive almost anything - with the right modules."
+			tasks: [{
+				id: "2A5AE4E59EF9BA57"
+				item: "mekanism:mekasuit_helmet"
+				type: "item"
+			}]
+			title: "MekaSuit"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["54B060CBC40BE90E"]
+			id: "2183BDAA86AB530C"
+			rewards: [{
+				id: "57F3E6EDAC4D0819"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Antimatter is made in the Supercritical Phase Shifter. It is the endgame of Mekanism - and it is not stable."
+			tasks: [{
+				id: "1F0983F40EFC800B"
+				item: "mekanism:pellet_antimatter"
+				type: "item"
+			}]
+			title: "Antimatter"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["18A537983EF26546"]
+			id: "22E5E116615810DC"
+			rewards: [{
+				count: 2
+				id: "34CD8572BA1D0D91"
+				item: "mekanism:ingot_steel"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Heat Generator burns fuel for a small, steady trickle of energy. A good first generator."
+			tasks: [{
+				id: "1851970703262B04"
+				item: "mekanismgenerators:heat_generator"
+				type: "item"
+			}]
+			title: "Heat Generator"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["22E5E116615810DC"]
+			id: "22F17F59C8236671"
+			shape: "square"
+			subtitle: "Wind Generators produce more power the higher you place them. Build a tower and forget about fuel."
+			tasks: [{
+				id: "1F374B2B9B38D6C9"
+				item: "mekanismgenerators:wind_generator"
+				type: "item"
+			}]
+			title: "Wind Generator"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["22F17F59C8236671"]
+			id: "4E07F71F4FC77C8E"
+			shape: "square"
+			subtitle: "Solar Generators only work during the day and in clear weather. Cheap, clean and unreliable."
+			tasks: [{
+				id: "5C11BB9A0021998F"
+				item: "mekanismgenerators:solar_generator"
+				type: "item"
+			}]
+			title: "Solar Generator"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			id: "51F9E887B458BE54"
+			rewards: [{
+				count: 2
+				id: "5D010401C6B37C17"
+				item: "mekanism:basic_control_circuit"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Burns hydrogen or ethylene for serious power. Pair it with an Electrolytic Separator."
+			tasks: [{
+				id: "5EFE6DA1E3984425"
+				item: "mekanismgenerators:gas_burning_generator"
+				type: "item"
+			}]
+			title: "Gas-Burning Generator"
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["51F9E887B458BE54"]
+			id: "60DC9FAF43E88B75"
+			rewards: [{
+				id: "02A477508C06A492"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "A Fusion Reactor is a huge multiblock that produces enormous power from deuterium and tritium. The ultimate generator."
+			tasks: [{
+				id: "60C17C519C6B0349"
+				item: "mekanismgenerators:fusion_reactor_controller"
+				type: "item"
+			}]
+			title: "Fusion Reactor"
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			id: "1381ACFA91F57343"
+			rewards: [{
+				count: 4
+				id: "6CE4A42B9E6396BF"
+				item: "mekanism:dust_obsidian"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Infuse obsidian dust with Diamond to make Refined Obsidian - the toughest material in the mod."
+			tasks: [{
+				id: "248D75F8DF999401"
+				item: "mekanism:ingot_refined_obsidian"
+				type: "item"
+			}]
+			title: "Refined Obsidian"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			id: "4F004A031000B21B"
+			rewards: [{
+				count: 2
+				id: "680B9C61B3BB458E"
+				item: "mekanism:ingot_osmium"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Chemical Infuser combines two gases into a third. Sulfur Dioxide and Oxygen make Sulfur Trioxide, for example."
+			tasks: [{
+				id: "49F8DE5F8A645E3B"
+				item: "mekanism:chemical_infuser"
+				type: "item"
+			}]
+			title: "Chemical Infuser"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4F004A031000B21B"]
+			id: "59E325FE51C436F9"
+			rewards: [{
+				count: 2
+				id: "7920E83F3EA64541"
+				item: "mekanism:basic_control_circuit"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Splits water into hydrogen and oxygen. Hydrogen fuels Gas-Burning Generators and makes Deuterium."
+			tasks: [{
+				id: "14C4E42ABFCCDED5"
+				item: "mekanism:electrolytic_separator"
+				type: "item"
+			}]
+			title: "Electrolytic Separator"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			id: "7A833EE412448E8E"
+			rewards: [{
+				count: 2
+				id: "108D05A294656A4A"
+				item: "mekanism:ingot_steel"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The PRC combines items, fluids and gases under pressure. It makes substrates and many advanced materials."
+			tasks: [{
+				id: "56FCACAD8C5E30F0"
+				item: "mekanism:pressurized_reaction_chamber"
+				type: "item"
+			}]
+			title: "Pressurized Reaction Chamber"
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7A833EE412448E8E"]
+			id: "5546390F38E3C5A8"
+			rewards: [{
+				count: 4
+				id: "3893C98EBBF16733"
+				item: "mekanism:ingot_steel"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.3d
+			subtitle: "A multiblock that turns water into brine. Brine is the source of lithium and the gateway to fission."
+			tasks: [{
+				id: "5683AA30F2044ACD"
+				item: "mekanism:thermal_evaporation_controller"
+				type: "item"
+			}]
+			title: "Thermal Evaporation Plant"
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7A833EE412448E8E"]
+			id: "3F4D2496DB7D97A2"
+			rewards: [{
+				id: "780DDC47BDCCD047"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "The SPS is a colossal multiblock that turns polonium into antimatter. Bring an insane amount of energy."
+			tasks: [{
+				count: 4L
+				id: "7E8766104E73C693"
+				item: { Count: 4, id: "mekanism:sps_casing" }
+				type: "item"
+			}]
+			title: "Supercritical Phase Shifter"
+			x: 14.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["18A537983EF26546"]
+			id: "377BCE68A0091295"
+			rewards: [{
+				count: 2
+				id: "20DE21AAF302272C"
+				item: "mekanism:ingot_steel"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Steel Casings are the frame of almost every Mekanism machine. Craft a stack before you build a factory."
+			tasks: [{
+				count: 2L
+				id: "68410188CFB9B5AC"
+				item: { Count: 2, id: "mekanism:steel_casing" }
+				type: "item"
+			}]
+			title: "Steel Casing"
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			id: "78AE6001D42C3273"
+			rewards: [{
+				count: 4
+				id: "29EF604BDCB2337A"
+				item: "mekanism:dust_iron"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Infuse iron dust with Carbon. Enriched Iron becomes Steel and many advanced components."
+			tasks: [{
+				count: 4L
+				id: "2A44022386EDA39D"
+				item: { Count: 4, id: "mekanism:enriched_iron" }
+				type: "item"
+			}]
+			title: "Enriched Iron"
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["4B322B7A087C3CBC"]
+			id: "40149F3D9F2B6388"
+			rewards: [{
+				count: 2
+				id: "401FD9345B3B3F28"
+				item: "mekanism:basic_control_circuit"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Crystallizer turns clean slurry into crystals. Part of the full ore-quadrupling line."
+			tasks: [{
+				id: "3F4EA66A3BF60D8F"
+				item: "mekanism:chemical_crystallizer"
+				type: "item"
+			}]
+			title: "Chemical Crystallizer"
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["40149F3D9F2B6388"]
+			id: "5947E7751FF984E7"
+			rewards: [{
+				count: 2
+				id: "09E085215E541E18"
+				item: "mekanism:ingot_osmium"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Washer cleans dirty slurry with water so it can be crystallized. Pair it with a Crusher."
+			tasks: [{
+				id: "1DF7E3EA661CE3AA"
+				item: "mekanism:chemical_washer"
+				type: "item"
+			}]
+			title: "Chemical Washer"
+			x: 10.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7A833EE412448E8E"]
+			id: "48C28239AB94A0F9"
+			rewards: [{
+				count: 2
+				id: "63F9509CD71C8353"
+				item: "mekanism:ingot_steel"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Activator uses sunlight to energize materials. It is the gateway to polonium and antimatter."
+			tasks: [{
+				id: "5B4D853ADC21097C"
+				item: "mekanism:solar_neutron_activator"
+				type: "item"
+			}]
+			title: "Solar Neutron Activator"
+			x: 12.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["069DC35DD9BFEB14"]
+			id: "5EBDBA5A8AB5635C"
+			rewards: [
+				{
+					count: 4
+					id: "4A21700BD4A05F49"
+					item: "mekanism:basic_control_circuit"
+					type: "item"
+				}
+				{
+					id: "00CBF42B858B9317"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "The Ultimate Energy Cube buffers millions of FE. The centrepiece of a serious Mekanism base."
+			tasks: [{
+				id: "59B1529A4356088E"
+				item: "mekanism:ultimate_energy_cube"
+				type: "item"
+			}]
+			title: "Ultimate Energy Cube"
+			x: 14.0d
+			y: 4.5d
+		}
+	]
+	title: "Mekanism"
+}

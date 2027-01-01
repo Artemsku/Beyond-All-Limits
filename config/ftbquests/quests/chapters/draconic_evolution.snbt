@@ -1,0 +1,697 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "draconic_evolution"
+	group: ""
+	icon: "draconicevolution:draconium_core"
+	id: "2E14D1750BE8C182"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2EE990867AC18209"]
+			id: "4A6B0575FC01E065"
+			rewards: [{
+				count: 8
+				id: "7D08B93BA50CC945"
+				item: "draconicevolution:draconium_dust"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Draconium Ore spawns underground, in the Nether and in the End. Everything in this chapter starts with dust."
+			tasks: [{
+				count: 4L
+				id: "5900DF248A0224ED"
+				item: { Count: 4, id: "draconicevolution:draconium_dust" }
+				type: "item"
+			}]
+			title: "Draconium Dust"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A6B0575FC01E065"]
+			id: "13CCD54A47A29AF6"
+			rewards: [{
+				count: 6
+				id: "660177C463148582"
+				item: "draconicevolution:draconium_dust"
+				type: "item"
+			}]
+			subtitle: "Smelt Draconium Dust. From now on, ingots are your basic currency."
+			tasks: [{
+				count: 4L
+				id: "6196FAA56BA4C48E"
+				item: { Count: 4, id: "draconicevolution:draconium_ingot" }
+				type: "item"
+			}]
+			title: "Draconium Ingot"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "7009951EADE3102A"
+			rewards: [{
+				count: 4
+				id: "14431281111CC593"
+				item: "draconicevolution:draconium_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Four Draconium Ingots, four Gold Ingots and a Diamond. The heart of every machine."
+			tasks: [{
+				count: 2L
+				id: "7BC6D5BC383D779D"
+				item: { Count: 2, id: "draconicevolution:draconium_core" }
+				type: "item"
+			}]
+			title: "Draconium Core"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7009951EADE3102A"]
+			id: "6AD944817006BD35"
+			rewards: [{
+				count: 4
+				id: "27079C0ED5541CDD"
+				item: "draconicevolution:draconium_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.3d
+			subtitle: "The core of all fusion crafting. Put the catalyst on top, place injectors around it, charge it with Energy Pylons and right-click to craft."
+			tasks: [{
+				id: "7396C411417F1643"
+				item: "draconicevolution:crafting_core"
+				type: "item"
+			}]
+			title: "Fusion Crafting Core"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7009951EADE3102A"]
+			id: "2786714F60783442"
+			rewards: [{
+				count: 4
+				id: "3D75553E49AB0976"
+				item: "draconicevolution:draconium_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Right-click an injector with an item to load it. Most recipes need at least two injectors, placed a few blocks away from the core."
+			tasks: [{
+				id: "21DF6BC03D7DF019"
+				item: "draconicevolution:basic_crafting_injector"
+				type: "item"
+			}]
+			title: "Basic Fusion Injector"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"6AD944817006BD35"
+				"2786714F60783442"
+				"41870D862BF41E34"
+			]
+			id: "040A406080A3E5B0"
+			rewards: [
+				{
+					count: 4
+					id: "4F153398ADFBDB2F"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "2DF8A0EB7C871E70"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "Four Draconium Ingots, four Draconium Cores and a Nether Star. The first real tier jump."
+			tasks: [{
+				id: "7E993A0D91DD7CD3"
+				item: "draconicevolution:wyvern_core"
+				type: "item"
+			}]
+			title: "Wyvern Core"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6AD944817006BD35"
+				"2786714F60783442"
+			]
+			id: "121BE8CFBA8E8850"
+			rewards: [{
+				count: 4
+				id: "67B61C60F2C55D20"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Your first fusion craft: a chest with a built-in furnace, crafting grid and huge storage."
+			tasks: [{
+				id: "0F7268BDB6D9C019"
+				item: "draconicevolution:draconium_chest"
+				type: "item"
+			}]
+			title: "Draconium Chest"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7009951EADE3102A"]
+			id: "52904B2E97F7F3D8"
+			rewards: [{
+				count: 4
+				id: "3A53C7DFAFD6B6ED"
+				item: "minecraft:redstone_block"
+				type: "item"
+			}]
+			subtitle: "A crafting-table component used in generators, tools, capacitors and the Energy Core."
+			tasks: [{
+				id: "65EBD8956B9ED3E0"
+				item: "draconicevolution:wyvern_energy_core"
+				type: "item"
+			}]
+			title: "Wyvern Energy Controller"
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7009951EADE3102A"]
+			id: "7D918BEA99D2E440"
+			rewards: [{
+				count: 8
+				id: "11CD4D11CB979505"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Burns fuel for a steady stream of energy. Good enough to charge early fusion crafts."
+			tasks: [{
+				id: "0ED7F5F48247B46E"
+				item: "draconicevolution:generator"
+				type: "item"
+			}]
+			title: "Draconic Generator"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"52904B2E97F7F3D8"
+				"040A406080A3E5B0"
+			]
+			id: "3C7BBD4108E36A73"
+			rewards: [{
+				id: "4D140719A599C3B1"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "square"
+			size: 1.4d
+			subtitle: "The Energy Core is a multiblock: a core surrounded by Energy Core Stabilizers. Open its GUI and press Assemble Core."
+			tasks: [{
+				id: "2ADC5F3AFCE9D5F9"
+				item: "draconicevolution:energy_core"
+				type: "item"
+			}]
+			title: "Energy Core"
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			id: "7142B4EF5B01FDEC"
+			rewards: [{
+				id: "68BB7CEC74D0F2F7"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			shape: "square"
+			subtitle: "A stable core needs at least four stabilizers - a ring around the core. Bigger cores need more."
+			tasks: [{
+				count: 2L
+				id: "2836EAB8C151827C"
+				item: { Count: 2, id: "draconicevolution:energy_core_stabilizer" }
+				type: "item"
+			}]
+			title: "Energy Core Stabilizer"
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			id: "5D0EDCCCB076738D"
+			rewards: [{
+				count: 4
+				id: "1E8F476070CA9EA2"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Pylons wire an Energy Core to your machines. Right-click the pylon to link it to the core."
+			tasks: [{
+				count: 2L
+				id: "27F8AFF4511B3CEF"
+				item: { Count: 2, id: "draconicevolution:energy_pylon" }
+				type: "item"
+			}]
+			title: "Energy Pylon"
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["52904B2E97F7F3D8"]
+			id: "0A312D08FD375C7E"
+			rewards: [{
+				id: "27AC32BDFF4C8568"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			shape: "square"
+			subtitle: "Kills mobs in front of it and collects the drops. Feed it with a hopper and stand back."
+			tasks: [{
+				id: "6824BB85E86D093F"
+				item: "draconicevolution:grinder"
+				type: "item"
+			}]
+			title: "Draconic Grinder"
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			id: "51E840B9100B5786"
+			rewards: [{
+				id: "1D504A0F01EB9AF8"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			shape: "square"
+			subtitle: "Moves enchantments from items onto books. Cheaper than losing a good tool."
+			tasks: [{
+				id: "2192DC702FD667B5"
+				item: "draconicevolution:disenchanter"
+				type: "item"
+			}]
+			title: "Disenchanter"
+			x: 14.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["52904B2E97F7F3D8"]
+			id: "6F6C2E08652DE89C"
+			rewards: [{
+				id: "78FA57FAC9944916"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "A portable battery. Charge it from an Energy Pylon and take your power with you."
+			tasks: [{
+				id: "007ED6FD0C707E82"
+				item: "draconicevolution:wyvern_capacitor"
+				type: "item"
+			}]
+			title: "Wyvern Capacitor"
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"040A406080A3E5B0"
+				"52904B2E97F7F3D8"
+			]
+			id: "46348642096F1CF2"
+			rewards: [{
+				id: "1171852CE47D2F31"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.2d
+			subtitle: "The first fusion-crafted weapon. It stores energy and gets stronger as you upgrade it with modules."
+			tasks: [{
+				id: "5E29A0CF15C10417"
+				item: "draconicevolution:wyvern_sword"
+				type: "item"
+			}]
+			title: "Wyvern Sword"
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["040A406080A3E5B0"]
+			id: "447ADF20670CD073"
+			rewards: [{
+				count: 8
+				id: "5C1446387F405B96"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Required for Wyvern-tier fusion. Upgrade your injectors one by one with the fusion core."
+			tasks: [{
+				id: "37C39E6B81EE8418"
+				item: "draconicevolution:wyvern_crafting_injector"
+				type: "item"
+			}]
+			title: "Wyvern Fusion Injector"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["447ADF20670CD073"]
+			id: "01D2D36720CCFFAB"
+			rewards: [{
+				count: 4
+				id: "125A8AC16CDF40F5"
+				item: "draconicevolution:draconium_block"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "Fuse four Draconium Blocks with a Dragon Heart. The Ender Dragon drops the heart - you may need to summon it again."
+			tasks: [{
+				id: "15A69D2CD3FB97D5"
+				item: "draconicevolution:awakened_draconium_block"
+				type: "item"
+			}]
+			title: "Awakened Draconium"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["447ADF20670CD073"]
+			id: "20AE1A9FAD517119"
+			rewards: [{
+				id: "145220B76ABC9F77"
+				type: "xp_levels"
+				xp_levels: 6
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "Four Wyvern Cores, four Awakened Ingots and a Nether Star, fused at Wyvern tier. Decompress Awakened Blocks into ingots first."
+			tasks: [{
+				id: "13B0309645E37337"
+				item: "draconicevolution:awakened_core"
+				type: "item"
+			}]
+			title: "Draconic Core"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["20AE1A9FAD517119"]
+			id: "60FAE224691C271C"
+			rewards: [{
+				count: 8
+				id: "263CDD25998A4075"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Unlocks Draconic-tier fusion: armour, energy controllers and the Draconic Sword."
+			tasks: [{
+				id: "6E8900B7AE231982"
+				item: "draconicevolution:awakened_crafting_injector"
+				type: "item"
+			}]
+			title: "Draconic Fusion Injector"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["20AE1A9FAD517119"]
+			id: "29B41FB3766427AD"
+			rewards: [{
+				id: "16FD94205C2CD336"
+				type: "xp_levels"
+				xp_levels: 6
+			}]
+			shape: "square"
+			subtitle: "Draconic armour is modular: install upgrades to fly, breathe underwater or survive the Chaos Guardian."
+			tasks: [{
+				id: "5A4EA9000F7015E6"
+				item: "draconicevolution:draconic_chestpiece"
+				type: "item"
+			}]
+			title: "Draconic Chestpiece"
+			x: 14.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["20AE1A9FAD517119"]
+			id: "1DB34FC0DB2D334C"
+			rewards: [{
+				count: 4
+				id: "2305C151F05A1EB3"
+				item: "draconicevolution:awakened_draconium_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A stronger energy controller for the higher tiers of fusion crafting."
+			tasks: [{
+				id: "4F96BD0AF821E1E8"
+				item: "draconicevolution:draconic_energy_core"
+				type: "item"
+			}]
+			title: "Draconic Energy Controller"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["60FAE224691C271C"]
+			id: "030669B6478E6A1E"
+			rewards: [{
+				id: "68B7E6965029774A"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "Upgrade the Wyvern Sword with Awakened Ingots and a Draconic Energy Controller."
+			tasks: [{
+				id: "583C777F962FD77F"
+				item: "draconicevolution:draconic_sword"
+				type: "item"
+			}]
+			title: "Draconic Sword"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["030669B6478E6A1E"]
+			id: "305977491C91D706"
+			rewards: [
+				{
+					count: 2
+					id: "1BD60C7AAAC27FEE"
+					item: "draconicevolution:small_chaos_frag"
+					type: "item"
+				}
+				{
+					id: "022400AD34906CAE"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "The Chaos Guardian rules the floating Chaos Islands in the End. Its laser ignores normal armour - bring Draconic gear and a lot of power."
+			tasks: [{
+				entity: "draconicevolution:draconic_guardian"
+				id: "24AABA041E160CCA"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Defeat the Chaos Guardian"
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["60FAE224691C271C"]
+			id: "1B2D225898938C1C"
+			rewards: [{
+				id: "41C5D957ED1B9805"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Fuse Awakened Ingots, Draconic Cores and Large Chaos Fragments at Draconic tier."
+			tasks: [{
+				id: "2F27738B110709BC"
+				item: "draconicevolution:chaotic_core"
+				type: "item"
+			}]
+			title: "Chaotic Core"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			id: "0414EB93E016D6F0"
+			rewards: [{
+				count: 4
+				id: "6BFD74B4A2C5EEF2"
+				item: "draconicevolution:awakened_draconium_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The final energy controller. Needed for Chaotic-tier crafting."
+			tasks: [{
+				id: "5EB9F80E87A752E7"
+				item: "draconicevolution:chaotic_energy_core"
+				type: "item"
+			}]
+			title: "Chaotic Energy Controller"
+			x: 26.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1B2D225898938C1C"]
+			id: "76CE67EC21EEEDD1"
+			rewards: [{
+				id: "201A57DE3C9F22BC"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "diamond"
+			size: 1.6d
+			subtitle: "The end of the Draconic Evolution progression. Chaos itself, in sword form."
+			tasks: [{
+				id: "54082E3A1CF18DC6"
+				item: "draconicevolution:chaotic_sword"
+				type: "item"
+			}]
+			title: "Chaotic Sword"
+			x: 26.0d
+			y: 0.0d
+		}
+		{
+			id: "32E665FB4291B25A"
+			rewards: [{
+				count: 4
+				id: "5D20C06C04ED11DC"
+				item: "draconicevolution:draconium_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Nine ingots compressed into one block. Storage, decoration and Awakened Draconium all start here."
+			tasks: [{
+				id: "2CFECD99638E0E4D"
+				item: "draconicevolution:draconium_block"
+				type: "item"
+			}]
+			title: "Draconium Block"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["040A406080A3E5B0"]
+			id: "5C35BE5F43C3E5B4"
+			rewards: [{
+				id: "789A7123D80B7597"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "square"
+			subtitle: "A fusion-crafted pickaxe with its own energy buffer. It mines fast and can be upgraded with modules."
+			tasks: [{
+				id: "249F0EC23DD20505"
+				item: "draconicevolution:wyvern_pickaxe"
+				type: "item"
+			}]
+			title: "Wyvern Pickaxe"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["040A406080A3E5B0"]
+			id: "12882B7E0A871E30"
+			rewards: [{
+				id: "273F41836545CE19"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "square"
+			subtitle: "The first tier of Draconic armour. Install upgrades to fly, sprint faster or survive harsh places."
+			tasks: [{
+				id: "1DF05EE3EF27DAFC"
+				item: "draconicevolution:wyvern_chestpiece"
+				type: "item"
+			}]
+			title: "Wyvern Chestpiece"
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["040A406080A3E5B0"]
+			id: "0E2DA1DA35F76381"
+			rewards: [{
+				id: "5C1C1CFEE0F40267"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "square"
+			subtitle: "The Wyvern Bow draws energy instead of arrows. Charge it and fire."
+			tasks: [{
+				id: "29C6EC85C52AC86C"
+				item: "draconicevolution:wyvern_bow"
+				type: "item"
+			}]
+			title: "Wyvern Bow"
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["60FAE224691C271C"]
+			id: "7BE5432E1733449F"
+			rewards: [{
+				id: "64D8B224051D062D"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Upgrade the Wyvern Pickaxe with Awakened Ingots. It cuts through almost anything."
+			tasks: [{
+				id: "128A2600026822F8"
+				item: "draconicevolution:draconic_pickaxe"
+				type: "item"
+			}]
+			title: "Draconic Pickaxe"
+			x: 16.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["60FAE224691C271C"]
+			id: "64FFF1F2D8682749"
+			rewards: [{
+				id: "3E714E1B56211F8B"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Draconic Bow hits harder and stores more energy. A fine weapon before the Chaos Guardian."
+			tasks: [{
+				id: "6F024F4F04C628C5"
+				item: "draconicevolution:draconic_bow"
+				type: "item"
+			}]
+			title: "Draconic Bow"
+			x: 18.0d
+			y: 3.0d
+		}
+	]
+	title: "Draconic Evolution"
+}

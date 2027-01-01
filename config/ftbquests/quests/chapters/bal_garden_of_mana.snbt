@@ -1,0 +1,889 @@
+{
+	filename: "bal_garden_of_mana"
+	id: "62F16869EEC804B3"
+	title: "Garden of Mana"
+	icon: "botania:manasteel_ingot"
+	group: "6616EB3BF5141AC7"
+	order_index: 47
+	quest_links: []
+	quests: [
+		{
+			id: "6ED24D3DB9D6A022"
+			title: "Garden of Mana • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "670D23A7808E9BD9"
+					type: "item"
+					item: "minecraft:book"
+				}
+				{
+					id: "6FC189E44A114123"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 6
+				}
+			]
+			rewards: [
+				{
+					id: "6331C2A3E56438C2"
+					type: "item"
+					item: "minecraft:torch"
+					count: 8
+				}
+			]
+			description: ["Keep the mana pool and source jars on opposite sides of the workshop. Compare how they respond to the same harvest.", "Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "botania:manasteel_ingot"
+			size: 1.3d
+		}
+		{
+			id: "63525D9D4BE27AE8"
+			title: "At the Mercy of a Dream"
+			x: 2.0d
+			y: -5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6D68BAE1011CFF3B"
+					type: "advancement"
+					advancement: "botania:challenge/gaia_guardian_hardmode"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6232EBDCC2AFEE11"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 8
+				}
+				{
+					id: "642B118354E513F5"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Summon and slay an empowered Gaia Guardian in a Ritual of Gaia II"
+			icon: "botania:life_essence"
+			dependencies: ["6ED24D3DB9D6A022"]
+		}
+		{
+			id: "655837C9D78BCC98"
+			title: "Angel of Death"
+			x: 4.0d
+			y: -5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6D028DAA15A5D358"
+					type: "advancement"
+					advancement: "botania:challenge/flugel_eye"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "63EA8E187E3932FA"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 6
+				}
+				{
+					id: "6F519772AA3FCB7A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Be rewarded the Eye of the Flügel for a heroic feat"
+			icon: "botania:flugel_eye"
+			dependencies: ["63525D9D4BE27AE8"]
+		}
+		{
+			id: "6D1BC14854B2DDB1"
+			title: "Innocentia"
+			x: 6.0d
+			y: -5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "62C12A77C2865A36"
+					type: "advancement"
+					advancement: "botania:challenge/infinite_fruit"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6CACD9ED86423D0C"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 6
+				}
+				{
+					id: "6466AE9D60E4CA8E"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Be rewarded The Fruit of Grisaia for a heroic feat"
+			icon: "botania:infinite_fruit"
+			dependencies: ["63525D9D4BE27AE8"]
+		}
+		{
+			id: "616B25864A7CA183"
+			title: "A Fake, Fake Psychotropic"
+			x: 8.0d
+			y: -5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6381A59C92AE3770"
+					type: "advancement"
+					advancement: "botania:challenge/king_key"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C679DB8DE3B1D8A"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 3
+				}
+				{
+					id: "6FBDC40DAE930F30"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Be rewarded the Key of the King's Law for a heroic feat"
+			icon: "botania:king_key"
+			dependencies: ["63525D9D4BE27AE8"]
+		}
+		{
+			id: "64B6C994BE64A885"
+			title: "Arithmetic"
+			x: 10.0d
+			y: -5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6991A434488C8145"
+					type: "advancement"
+					advancement: "botania:challenge/loki_ring"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6260CB11B705E233"
+					type: "item"
+					item: "minecraft:glowstone_dust"
+					count: 6
+				}
+				{
+					id: "6E9BFD9D673871EE"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Be rewarded the Ring of Loki for a heroic feat"
+			icon: "botania:loki_ring"
+			dependencies: ["63525D9D4BE27AE8"]
+		}
+		{
+			id: "673BCB100ED88A5A"
+			title: "Hand in Hand"
+			x: 12.0d
+			y: -5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6D314D50095B352D"
+					type: "advancement"
+					advancement: "botania:challenge/loki_ring_many"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69057B858969B75B"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 8
+				}
+				{
+					id: "6BF23E48190AE947"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Place over 255 additional blocks at once with the Ring of Loki"
+			icon: "botania:loki_ring"
+			dependencies: ["64B6C994BE64A885"]
+		}
+		{
+			id: "6D9889725E8011D9"
+			title: "Lost Time Memory"
+			x: 2.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "638AA77F62E576A2"
+					type: "advancement"
+					advancement: "botania:challenge/odin_ring"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D10E59452251941"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 6
+				}
+				{
+					id: "6EDD3A04A923DA1D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Be rewarded the Ring of Odin for a heroic feat"
+			icon: "botania:odin_ring"
+			dependencies: ["6ED24D3DB9D6A022"]
+		}
+		{
+			id: "674C00941FD0EEAD"
+			title: "Decorator"
+			x: 4.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "655FE015E9B9F519"
+					type: "advancement"
+					advancement: "botania:challenge/pinkinator"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B6C7A72C5DB78B3"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 3
+				}
+				{
+					id: "695E8FA61E1DC825"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Put to use The Pinkinator"
+			icon: "botania:pinkinator"
+			dependencies: ["6ED24D3DB9D6A022"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6411E4937C229043"
+			title: "One Step Layered"
+			x: 6.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6EDDE442A83ECDE5"
+					type: "advancement"
+					advancement: "botania:challenge/thor_ring"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "612DB27653CBB8B5"
+					type: "item"
+					item: "minecraft:glowstone_dust"
+					count: 6
+				}
+				{
+					id: "60969F1D48CAD325"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Be rewarded the Ring of Thor for a heroic feat"
+			icon: "botania:thor_ring"
+			dependencies: ["6ED24D3DB9D6A022"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6DFC46668D092C97"
+			title: "To Die For"
+			x: 8.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6F4DEE58681DCD96"
+					type: "advancement"
+					advancement: "ars_nouveau:eat_bombegranate"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "61B6D9E8F32EC94C"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 8
+				}
+			]
+			subtitle: "Eat a Bombegranate"
+			icon: "ars_nouveau:bombegranate_pod"
+			dependencies: ["6ED24D3DB9D6A022"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "606200B7428E1220"
+			title: "That's Why I Baked Bread"
+			x: 10.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "67105D8E94E6BDCE"
+					type: "advancement"
+					advancement: "botania:challenge/alf_portal_bread"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "669F0FE432A1C8A5"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 6
+				}
+				{
+					id: "6A0B74337E4CD03A"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Send the elves bread"
+			icon: "minecraft:bread"
+			dependencies: ["6ED24D3DB9D6A022"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "65F788A8F627B753"
+			title: "King"
+			x: 12.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "65944A023C41CE5A"
+					type: "advancement"
+					advancement: "botania:challenge/all_loonium_mobs"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69414BD72754E592"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 6
+				}
+				{
+					id: "61C79A16CCB3E8A9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Kill one of every Loonium-spawned monster"
+			icon: "botania:loonium"
+			dependencies: ["6ED24D3DB9D6A022"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "648C5FE66C159452"
+			title: "Mythologia's End"
+			x: 2.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6F5D0763D7F64E76"
+					type: "advancement"
+					advancement: "botania:challenge/gaia_guardian_no_armor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A3C716453F38CEA"
+					type: "item"
+					item: "minecraft:glowstone_dust"
+					count: 6
+				}
+				{
+					id: "6460C7BC6C9E2DA2"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Slay a Gaia Guardian without wearing any armor at any point during the fight"
+			icon: "minecraft:player_head"
+			dependencies: ["6ED24D3DB9D6A022"]
+		}
+		{
+			id: "610508BFA12F0806"
+			title: "Out of Step"
+			x: 4.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "69B3470025A5EC39"
+					type: "advancement"
+					advancement: "botania:challenge/l20_shard_use"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "683DC6012BED7981"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 8
+				}
+				{
+					id: "6FDEFA8DDD5293D7"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Raise the ground up to the sky with a Power XX Shard of Laputa"
+			icon: "botania:laputa_shard"
+			dependencies: ["6ED24D3DB9D6A022"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "605E250FA263D5DA"
+			title: "Deja Vu"
+			x: 6.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "631EED79EC351233"
+					type: "advancement"
+					advancement: "botania:challenge/old_flower_pickup"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "60B463C27C06E689"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 6
+				}
+				{
+					id: "6F3264EE8EFE3619"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Discover the Daybloom Motif or Nightshade Motif"
+			icon: "botania:daybloom_motif"
+			dependencies: ["6ED24D3DB9D6A022"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6101B1469CD16F9B"
+			title: "Invader Girl"
+			x: 8.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6B77F73BA8ADAFDB"
+					type: "advancement"
+					advancement: "botania:challenge/super_corporea_request"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69E1299E57CB967C"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 6
+				}
+				{
+					id: "6BA7CEF524A44548"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Successfully request 65,536 of a single item in a Corporea Index"
+			icon: "botania:corporea_index"
+			dependencies: ["6ED24D3DB9D6A022"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6AF689E05449F056"
+			title: "You're Grounded"
+			x: 10.0d
+			y: 1.75d
+			shape: "square"
+			tasks: [
+				{
+					id: "6F6B5D68073C0423"
+					type: "advancement"
+					advancement: "ars_nouveau:ritual_gravity"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "60F3C6C580F050C5"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 3
+				}
+				{
+					id: "6720FD1E9004538D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Be affected by a Ritual of Gravity"
+			description: ["Cast in a test yard. Keep a second player or a tame animal outside the ritual area."]
+			icon: "ars_nouveau:ritual_gravity"
+			dependencies: ["6ED24D3DB9D6A022"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "60914A88FFD6B576"
+			title: "Lightning in a Bottle"
+			x: 12.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6AB403B1597C28A0"
+					type: "advancement"
+					advancement: "ars_nouveau:catch_lightning"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "60087BA68F6B27FE"
+					type: "item"
+					item: "minecraft:glowstone_dust"
+					count: 6
+				}
+				{
+					id: "6EE053CA570D5F8E"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Catch a lightning bolt in a containment jar."
+			icon: "minecraft:lightning_rod"
+			dependencies: ["6ED24D3DB9D6A022"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6132A7A352890E0B"
+			title: "Honey I Shrunk the Starbuncle"
+			x: 2.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "68F14B2134C82D71"
+					type: "advancement"
+					advancement: "ars_nouveau:shrunk_starbuncle"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67812D429A84959E"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 6
+				}
+				{
+					id: "6A8F37FDDE094D55"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Put a Starbuncle in a Containment Jar"
+			icon: "ars_nouveau:starbuncle_charm"
+			dependencies: ["6ED24D3DB9D6A022"]
+		}
+		{
+			id: "6D4358AD6463FAE5"
+			title: "Time in a Bottle"
+			x: 4.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6C32576728916F51"
+					type: "advancement"
+					advancement: "ars_nouveau:time_in_a_bottle"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6063D50B581A4258"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 6
+				}
+				{
+					id: "6F8C472DC766F3A2"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Put a clock in a containment jar"
+			icon: "minecraft:clock"
+			dependencies: ["6ED24D3DB9D6A022"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6C3BF4150A6CBB9C"
+			title: "Rotten Heresy and Chocolate"
+			x: 6.0d
+			y: 5.25d
+			shape: "square"
+			tasks: [
+				{
+					id: "662B35102654F538"
+					type: "advancement"
+					advancement: "botania:main/mana_cookie_eat"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "60DFD32F489A4D8A"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 3
+				}
+				{
+					id: "6AEBC31771C7F0F9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Infuse and eat a delicious Biscuit of Totality"
+			description: ["Set aside one biscuit for the pool. Check which item comes back before eating it."]
+			icon: "botania:mana_cookie"
+			dependencies: ["6ED24D3DB9D6A022"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6F6A7936153FC181"
+			title: "Wait, it can fly?"
+			x: 8.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "677E718A20B3FF7F"
+					type: "advancement"
+					advancement: "ars_nouveau:wilden_explosion"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67CF550E6F6ABB91"
+					type: "item"
+					item: "minecraft:glowstone_dust"
+					count: 6
+				}
+				{
+					id: "6E77051525BAB8B7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Witness an explosive divebomb"
+			icon: "ars_nouveau:wilden_tribute"
+			dependencies: ["6ED24D3DB9D6A022"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6E703596AFC30074"
+			title: "Thinking with...wrong game"
+			x: 10.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6DEDEAEAED7D721D"
+					type: "advancement"
+					advancement: "ars_nouveau:create_portal"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6212E3940F945ACB"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 8
+				}
+				{
+					id: "6E17ADA397B6BC52"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Create a Warp Portal"
+			icon: "ars_nouveau:creative_source_jar"
+			dependencies: ["6ED24D3DB9D6A022"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "646C5EE393869116"
+			title: "Thinking with Prisms"
+			x: 12.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6F2858F324C0770C"
+					type: "advancement"
+					advancement: "ars_nouveau:prismatic"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "692C0937B846D418"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 6
+				}
+				{
+					id: "667D65A4DFD400B8"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Redirect a Spell using a Prism four or more times"
+			icon: "ars_nouveau:spell_prism"
+			dependencies: ["6ED24D3DB9D6A022"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6DCD7A7331197081"
+			title: "Botanical Exchange"
+			x: 6.0d
+			y: 4.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6CFC751BD7E6540D"
+					type: "item"
+					item: "botania:livingrock"
+					count: 16
+				}
+				{
+					id: "6F7304F81E87AC4C"
+					type: "item"
+					item: "ars_nouveau:source_gem"
+					count: 12
+				}
+			]
+			rewards: [
+				{
+					id: "63F94434B955DB5D"
+					type: "item"
+					item: "minecraft:name_tag"
+				}
+				{
+					id: "6D1E7C320FBBB864"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 2
+				}
+			]
+			subtitle: "Prepare a stone garden with crystal markers. Avoid covering the blocks around the Pure Daisy."
+			description: ["Milestone: Rotten Heresy and Chocolate. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "botania:manasteel_ingot"
+			dependencies: ["6C3BF4150A6CBB9C"]
+		}
+		{
+			id: "6C6F412BE2A23FDC"
+			title: "Two Wells"
+			x: 10.0d
+			y: 3.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "63D4D3E600E73463"
+					type: "item"
+					item: "botania:terrasteel_ingot"
+				}
+				{
+					id: "6DF7E5CC2918A852"
+					type: "item"
+					item: "ars_nouveau:source_jar"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "6D7C4F113C2DE85B"
+					type: "item"
+					item: "minecraft:gold_block"
+					count: 2
+				}
+				{
+					id: "69892EBEB5EC1A18"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			description: ["Bring the first terrasteel and four source jars together. Keep the mana supply intact until the infusion ends.", "Milestone: You're Grounded. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "botania:manasteel_ingot"
+			dependencies: ["6AF689E05449F056"]
+		}
+	]
+}

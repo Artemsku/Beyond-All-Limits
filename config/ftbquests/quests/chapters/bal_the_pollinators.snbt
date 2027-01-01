@@ -1,0 +1,723 @@
+{
+	filename: "bal_the_pollinators"
+	id: "6CD9AD262368AB34"
+	title: "The Pollinators"
+	icon: "minecraft:bee_nest"
+	group: "6D5C82B7CE72CAFA"
+	order_index: 34
+	quest_links: []
+	quests: [
+		{
+			id: "6AED78AAA8D868C6"
+			title: "The Pollinators • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "65B6C67D4E94187E"
+					type: "item"
+					item: "minecraft:campfire"
+				}
+				{
+					id: "6206F758D9FA59EC"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "64E1B074A79E7041"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 4
+				}
+			]
+			description: ["Start with a sheltered enclosure. Check a species' flowering requirement before moving it into production.", "Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "minecraft:bee_nest"
+			size: 1.3d
+		}
+		{
+			id: "6E2AB6CF0DE1B698"
+			title: "Careful does it."
+			x: 2.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "621D8397D499D82D"
+					type: "advancement"
+					advancement: "productivebees:husbandry/bee_cage"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6592570EB145225D"
+					type: "item"
+					item: "minecraft:poppy"
+					count: 8
+				}
+			]
+			subtitle: "Craft a Bee Cage"
+			icon: "productivebees:bee_cage"
+			dependencies: ["6AED78AAA8D868C6"]
+		}
+		{
+			id: "64E0CCF0E10459B5"
+			title: "Clear Their Head."
+			x: 4.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "66F539855EF3BA8B"
+					type: "advancement"
+					advancement: "productivebees:husbandry/bee_cage/calm_bee"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "62DE1CE0778E65B3"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 8
+				}
+			]
+			subtitle: "Use a Honey Treat on an angry bee to calm it down."
+			icon: "productivebees:honey_treat"
+			dependencies: ["6E2AB6CF0DE1B698"]
+		}
+		{
+			id: "658CE33116D3C6DF"
+			title: "Catchy"
+			x: 6.0d
+			y: -5.25d
+			shape: "square"
+			tasks: [
+				{
+					id: "6BD233DF2E2CFF73"
+					type: "advancement"
+					advancement: "productivebees:husbandry/bee_cage/catch_any_bee"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69D5450C19A4D03D"
+					type: "item"
+					item: "minecraft:campfire"
+					count: 2
+				}
+				{
+					id: "6C6887C59EEDF0CA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Catch a bee in a bee cage"
+			description: ["Carry an empty cage to the nest. Wait for the bee to emerge rather than breaking its home."]
+			icon: "productivebees:bee_cage"
+			dependencies: ["6E2AB6CF0DE1B698"]
+		}
+		{
+			id: "613E0D720F5FEC54"
+			title: "Locate the Buzz."
+			x: 8.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6CD34C2C6C9ADE5A"
+					type: "advancement"
+					advancement: "productivebees:husbandry/bee_cage/nest_locator"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B7D2E6A9339DA6B"
+					type: "item"
+					item: "minecraft:sugar"
+					count: 12
+				}
+			]
+			subtitle: "Craft a Nest Locator"
+			icon: "productivebees:nest_locator"
+			dependencies: ["6E2AB6CF0DE1B698"]
+		}
+		{
+			id: "6FDEC669FB00FEE3"
+			title: "Solitary"
+			x: 10.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6F504778187E7533"
+					type: "advancement"
+					advancement: "productivebees:husbandry/bee_cage/overworld_nest"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6CC4438A4AEC75C7"
+					type: "item"
+					item: "minecraft:oak_sapling"
+					count: 4
+				}
+			]
+			subtitle: "Pick up or craft a solitary nest."
+			icon: "productivebees:oak_wood_nest"
+			dependencies: ["6E2AB6CF0DE1B698"]
+		}
+		{
+			id: "6521048EDAC8D3CA"
+			title: "Honey Honey Yum Yum!"
+			x: 12.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "676FAAFA949091DB"
+					type: "advancement"
+					advancement: "productivebees:husbandry/bee_cage/overworld_nest/consume_sugarbag_comb"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A08FBC73716E10D"
+					type: "item"
+					item: "minecraft:poppy"
+					count: 8
+				}
+			]
+			subtitle: "Eat a Sugarbag Honeycomb"
+			icon: "productivebees:sugarbag_honeycomb"
+			dependencies: ["6FDEC669FB00FEE3"]
+		}
+		{
+			id: "6BC64506711CC739"
+			title: "Treat me nice"
+			x: 2.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6735546F254065C2"
+					type: "advancement"
+					advancement: "productivebees:husbandry/bee_cage/overworld_nest/treat_on_nest"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B369240344E6CFB"
+					type: "item"
+					item: "minecraft:campfire"
+					count: 2
+				}
+			]
+			subtitle: "Use a Honey Treat on a nest."
+			icon: "productivebees:honey_treat"
+			dependencies: ["6AED78AAA8D868C6"]
+		}
+		{
+			id: "66FDF3C15859C4B3"
+			title: "Bumbling along"
+			x: 4.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6876DAB5F03B48F3"
+					type: "advancement"
+					advancement: "productivebees:husbandry/bee_cage/overworld_nest/treat_on_nest/bumblebee_rider"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "61027DBF4EF1B5F5"
+					type: "item"
+					item: "minecraft:sugar"
+					count: 12
+				}
+			]
+			subtitle: "It's not the destination, it's the journBee! Ride a Bumble Bee."
+			icon: "minecraft:saddle"
+			dependencies: ["6BC64506711CC739"]
+		}
+		{
+			id: "60233EB12B141898"
+			title: "Directional Buzzing"
+			x: 6.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6B252B4957113AA3"
+					type: "advancement"
+					advancement: "productivebees:husbandry/bee_cage/overworld_nest/treat_on_nest/bumblebee_rider/treat_on_stick"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "650663A0DACC27C9"
+					type: "item"
+					item: "minecraft:oak_sapling"
+					count: 4
+				}
+			]
+			subtitle: "Craft a Treat on a Stick to steer your new favorite ride."
+			icon: "productivebees:treat_on_a_stick"
+			dependencies: ["66FDF3C15859C4B3"]
+		}
+		{
+			id: "6D85F5E793682AE4"
+			title: "I'm a special little bee-flake"
+			x: 8.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "66A3F4F07AE62A5E"
+					type: "advancement"
+					advancement: "productivebees:husbandry/bee_cage/professional_bee"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6FCC16D0200B0524"
+					type: "item"
+					item: "minecraft:poppy"
+					count: 8
+				}
+			]
+			subtitle: "Breed a Rancher Bee, Farmer Bee, Lumber Bee or Quarry Bee."
+			icon: "productivebees:honeycomb_milky"
+			dependencies: ["6AED78AAA8D868C6"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6599656AF1DD8D22"
+			title: "I want that one and that one and that one."
+			x: 10.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "69C5B29B4766D445"
+					type: "advancement"
+					advancement: "productivebees:husbandry/bee_cage/professional_bee/feeding_slab"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C0E3A6D1D4254E0"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 8
+				}
+			]
+			description: ["Craft a Feeding Slab. You can put multiple flowering blocks in the Feeding Slab for your bees to have a centralized flowering spot."]
+			icon: "productivebees:feeder"
+			dependencies: ["6D85F5E793682AE4"]
+		}
+		{
+			id: "61FA17E84A35CC46"
+			title: "Double Whammy!"
+			x: 12.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6B22987EE6D56883"
+					type: "advancement"
+					advancement: "productivebees:husbandry/bee_cage/professional_bee/feeding_slab/honeylogged"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A78CC347DEB43BE"
+					type: "item"
+					item: "minecraft:campfire"
+					count: 2
+				}
+			]
+			subtitle: "Place honey fluid on the Feeding Slab."
+			icon: "productivebees:honey_bucket"
+			dependencies: ["6599656AF1DD8D22"]
+		}
+		{
+			id: "67C6AE2E52FB33F6"
+			title: "Gotta work, bees!"
+			x: 2.0d
+			y: 1.75d
+			shape: "square"
+			tasks: [
+				{
+					id: "666077B3A6D4C591"
+					type: "advancement"
+					advancement: "productivebees:husbandry/advanced_beehive"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A687E0EA2EE521D"
+					type: "item"
+					item: "minecraft:oak_sapling"
+					count: 4
+				}
+				{
+					id: "6912254B3D6B3B78"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Craft an advanced beehive"
+			description: ["Check the flowering requirement in EMI. Test the first hive in an enclosed garden."]
+			icon: "productivebees:advanced_oak_beehive"
+			dependencies: ["6AED78AAA8D868C6"]
+		}
+		{
+			id: "6BEAE5F56DDE8B9C"
+			title: "A Special Home for a Special Bee"
+			x: 4.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "612C1940025B462C"
+					type: "advancement"
+					advancement: "productivebees:husbandry/advanced_beehive/dragon_egg_hive"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67203A4FD0DA85D7"
+					type: "item"
+					item: "minecraft:poppy"
+					count: 8
+				}
+			]
+			subtitle: "Craft a Dragon Egg Hive"
+			icon: "productivebees:dragon_egg_hive"
+			dependencies: ["67C6AE2E52FB33F6"]
+		}
+		{
+			id: "66D23A680EC24B39"
+			title: "Good thing it can't hatch"
+			x: 6.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "65D3A2989F61D4CC"
+					type: "advancement"
+					advancement: "productivebees:husbandry/advanced_beehive/dragon_egg_hive/convert_egg"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "68B72B7191CAA4A2"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 8
+				}
+			]
+			subtitle: "Activate an Inactive Dragon Egg using Dragon Breath"
+			icon: "productivebees:inactive_dragon_egg"
+			dependencies: ["6BEAE5F56DDE8B9C"]
+		}
+		{
+			id: "60F0CC4D7754299F"
+			title: "Bigger is always better."
+			x: 8.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "67A852238CBF7866"
+					type: "advancement"
+					advancement: "productivebees:husbandry/advanced_beehive/expansion_box"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6969C825B9B2AF05"
+					type: "item"
+					item: "minecraft:campfire"
+					count: 2
+				}
+			]
+			subtitle: "Get an expansion box for your advanced beehive"
+			icon: "productivebees:expansion_box_oak"
+			dependencies: ["67C6AE2E52FB33F6"]
+		}
+		{
+			id: "693D67ECBD1FBC81"
+			title: "Make it count, 1, 2, 4."
+			x: 10.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6589A7A49FBFA899"
+					type: "advancement"
+					advancement: "productivebees:husbandry/advanced_beehive/expansion_box/hive_upgrades"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6803810D1F4E68CE"
+					type: "item"
+					item: "minecraft:sugar"
+					count: 12
+				}
+			]
+			subtitle: "Craft an upgrade base"
+			icon: "productivebees:upgrade_base"
+			dependencies: ["60F0CC4D7754299F"]
+		}
+		{
+			id: "6E357A6003DB5C66"
+			title: "Fishy Bees-ness"
+			x: 12.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "650A9C1A43FA8FE4"
+					type: "advancement"
+					advancement: "productivebees:husbandry/fishy_bees"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "683CCE2B4CC329BA"
+					type: "item"
+					item: "minecraft:oak_sapling"
+					count: 4
+				}
+			]
+			subtitle: "Catch a fish-bee?"
+			icon: "productivebees:adv_breed_bee"
+			dependencies: ["6AED78AAA8D868C6"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6565C88589BF2820"
+			title: "Wild wild bees."
+			x: 2.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6679B10ED4EF7300"
+					type: "advancement"
+					advancement: "productivebees:husbandry/bee_cage/quartz_nest"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "691C9AC0587608FF"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 8
+				}
+			]
+			subtitle: "Craft or pick up a Nether Quartz nest."
+			icon: "productivebees:nether_quartz_nest"
+			dependencies: ["6AED78AAA8D868C6"]
+		}
+		{
+			id: "6AAE2703356C29FF"
+			title: "Important Foundations"
+			x: 4.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "685D7EC1E1941F12"
+					type: "advancement"
+					advancement: "productivebees:husbandry/bee_cage/quartz_nest/catch_crystalline_bee"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67B60985E538327E"
+					type: "item"
+					item: "minecraft:campfire"
+					count: 2
+				}
+			]
+			subtitle: "Catch a Crystalline Bee from the Nether"
+			icon: "productivebees:configurable_honeycomb"
+			dependencies: ["6565C88589BF2820"]
+		}
+		{
+			id: "67BE71EB963365D9"
+			title: "It's precious!"
+			x: 6.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "681B67F422CACB28"
+					type: "advancement"
+					advancement: "productivebees:husbandry/bee_cage/quartz_nest/catch_crystalline_bee/breed_iron_bee"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "66694EAE0C64AA7C"
+					type: "item"
+					item: "minecraft:sugar"
+					count: 12
+				}
+			]
+			subtitle: "Breed an iron bee"
+			icon: "productivebees:adv_breed_bee"
+			dependencies: ["6AAE2703356C29FF"]
+		}
+		{
+			id: "6B41908E2387D6F6"
+			title: "They call me Melittologist"
+			x: 8.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6DF0C93C1EE1F686"
+					type: "advancement"
+					advancement: "productivebees:husbandry/bee_cage/quartz_nest/catch_crystalline_bee/breed_iron_bee/breed_all_productive_bees"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6775F2C698DDB602"
+					type: "item"
+					item: "minecraft:oak_sapling"
+					count: 4
+				}
+				{
+					id: "669A1E2DC2CFDFDD"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Breed all the vanilla typed productive bees"
+			icon: "productivebees:adv_breed_all_bees"
+			dependencies: ["67BE71EB963365D9"]
+		}
+		{
+			id: "6324B9194F5CAB41"
+			title: "Spring Stock"
+			x: 6.0d
+			y: -6.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "618E3224455A1F99"
+					type: "item"
+					item: "minecraft:beehive"
+					count: 3
+				}
+				{
+					id: "6F5E0F727F28B5A8"
+					type: "item"
+					item: "minecraft:campfire"
+					count: 3
+				}
+				{
+					id: "6ACE480F2DBEA136"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 12
+				}
+			]
+			rewards: [
+				{
+					id: "6547F14A10CDA53F"
+					type: "item"
+					item: "minecraft:ender_pearl"
+					count: 4
+				}
+				{
+					id: "6A35CE6D0D1C3975"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Prepare three small vanilla colonies as a fallback while you experiment with new species."
+			description: ["Milestone: Catchy. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:bee_nest"
+			dependencies: ["658CE33116D3C6DF"]
+		}
+		{
+			id: "6660CC86E7DB10B5"
+			title: "The Orchard Contract"
+			x: 2.0d
+			y: 3.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "649BB9FC8BA5A6EC"
+					type: "item"
+					item: "minecraft:honey_bottle"
+					count: 16
+				}
+				{
+					id: "6863261E66E3CAFB"
+					type: "item"
+					item: "minecraft:honeycomb"
+					count: 24
+				}
+				{
+					id: "6774AABFB28CF092"
+					type: "item"
+					item: "minecraft:apple"
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "665EF21F10D111DE"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 3
+				}
+				{
+					id: "63CF7986DBB65508"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			subtitle: "Supply a baker with honey and orchard fruit. Leave enough comb for the next hive."
+			description: ["Milestone: Gotta work, bees!. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:bee_nest"
+			dependencies: ["67C6AE2E52FB33F6"]
+		}
+	]
+}

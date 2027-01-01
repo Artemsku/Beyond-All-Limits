@@ -1,0 +1,883 @@
+{
+	filename: "bal_beyond_the_portals"
+	id: "64D9AF7311445159"
+	title: "Beyond the Portals"
+	icon: "aether:zanite_gemstone"
+	group: "6D5C82B7CE72CAFA"
+	order_index: 45
+	quest_links: []
+	quests: [
+		{
+			id: "61776F917A7F7DA7"
+			title: "Beyond the Portals • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "683832827E71E9F6"
+					type: "item"
+					item: "minecraft:glowstone"
+					count: 4
+				}
+				{
+					id: "6946FA12B2B2E79E"
+					type: "item"
+					item: "minecraft:diamond"
+				}
+			]
+			rewards: [
+				{
+					id: "622DB3E56FF1C740"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Take a different colour of marker for each world. Build a safe platform at both ends of a sky portal."
+			description: ["Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "aether:zanite_gemstone"
+			size: 1.3d
+		}
+		{
+			id: "6E5D23162E7275C7"
+			title: "The Aether"
+			x: 2.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6CC288FE8E09ACC6"
+					type: "advancement"
+					advancement: "aether:the_aether"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6528178220BA1B8B"
+					type: "item"
+					item: "minecraft:torch"
+					count: 16
+				}
+			]
+			subtitle: "It's not dead!"
+			icon: "aether:aether_portal_frame"
+			dependencies: ["61776F917A7F7DA7"]
+		}
+		{
+			id: "6F234F1E6537E015"
+			title: "Hostile Paradise"
+			x: 4.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "606004CC3AD3A82D"
+					type: "advancement"
+					advancement: "aether:enter_aether"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C4C1E8258F2A6E4"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 16
+				}
+			]
+			subtitle: "Enter the Aether"
+			icon: "minecraft:glowstone"
+			dependencies: ["6E5D23162E7275C7"]
+		}
+		{
+			id: "6D94CFA9C97803F8"
+			title: "Aether Explorer"
+			x: 6.0d
+			y: -5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6FBC6ADF268A0665"
+					type: "advancement"
+					advancement: "deep_aether:explore_aether"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6377D0AB9B0843A6"
+					type: "item"
+					item: "minecraft:bread"
+					count: 8
+				}
+				{
+					id: "62694DFD2F29B1A4"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Explore all Aether biomes &b- Deep Aether -"
+			icon: "deep_aether:roseroot_sapling"
+			dependencies: ["6F234F1E6537E015"]
+		}
+		{
+			id: "6BB6FFCF57858B0B"
+			title: "Cover Me in Sunshine"
+			x: 8.0d
+			y: -5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6E437F813ED63E03"
+					type: "advancement"
+					advancement: "deep_aether:stratus_armor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65D2E434F6252341"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+				{
+					id: "6B10F26F6AB05306"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Get a full set of Stratus Armor &b- Deep Aether -"
+			icon: "deep_aether:stratus_chestplate"
+			dependencies: ["61776F917A7F7DA7"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "64F3DFA1315E8CFC"
+			title: "Ultimate Ban Hammer"
+			x: 10.0d
+			y: -5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "602AB840F46D1C8E"
+					type: "advancement"
+					advancement: "aether:zephyr_hammer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C4E5284A4188A90"
+					type: "item"
+					item: "minecraft:ladder"
+					count: 12
+				}
+				{
+					id: "63F670CCFAC42CA5"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Kill a Zephyr with the Hammer of Kingbdogz. Sweet Revenge!"
+			icon: "minecraft:snowball"
+			dependencies: ["61776F917A7F7DA7"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6F52CBDDE039261A"
+			title: "Plunderer's Remorse"
+			x: 12.0d
+			y: -5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "676A30E396A537F2"
+					type: "advancement"
+					advancement: "aether:valkyrie_hoe"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6FF49DE6250B0266"
+					type: "item"
+					item: "minecraft:torch"
+					count: 16
+				}
+				{
+					id: "6A09F4C15F7B549F"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "I defeated the Silver Dungeon and all I got was this stupid Hoe"
+			icon: "aether:aether_farmland"
+			dependencies: ["61776F917A7F7DA7"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6C42C5575A798099"
+			title: "A Well Earned Rest"
+			x: 2.0d
+			y: -1.75d
+			shape: "square"
+			tasks: [
+				{
+					id: "661A158D06494F4C"
+					type: "advancement"
+					advancement: "aether:aether_sleep"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6675278D67C18FBF"
+					type: "item"
+					item: "minecraft:bread"
+					count: 8
+				}
+				{
+					id: "64F05333CA0DD1A9"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Finally sleep in the Aether"
+			description: ["Leave a spare bed at the portal. Make sure the platform extends beyond the bed on every side."]
+			icon: "aether:skyroot_bed"
+			dependencies: ["61776F917A7F7DA7"]
+		}
+		{
+			id: "628DDE7055344466"
+			title: "Champion Of The Aether"
+			x: 4.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6F968BACA23D4812"
+					type: "advancement"
+					advancement: "deep_aether:aether_champion"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "648DABEFCB3521EE"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+				{
+					id: "6B4A3816CB1548C1"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Defeat all Aether bosses without taking a single hit &b- Deep Aether -"
+			icon: "aether:aether_portal_frame"
+			dependencies: ["61776F917A7F7DA7"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6CD8F64AE1AE9946"
+			title: "Ice Bucket Armor"
+			x: 6.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "69F82BBFC184E712"
+					type: "advancement"
+					advancement: "aether:obsidian_armor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B10F18D3B6FE45E"
+					type: "item"
+					item: "minecraft:ladder"
+					count: 12
+				}
+				{
+					id: "6CE42366CBD3C283"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Have a full set of obsidian armor in your inventory"
+			icon: "aether:obsidian_chestplate"
+			dependencies: ["61776F917A7F7DA7"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "614999FE954AED2B"
+			title: "Maniacal Dendrologist"
+			x: 8.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6D0394808C75E4A5"
+					type: "advancement"
+					advancement: "twilightforest:arborist"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6EAE6DD3AFA19264"
+					type: "item"
+					item: "minecraft:torch"
+					count: 16
+				}
+				{
+					id: "65D613512905673E"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			description: ["Get your axes and shears ready. Search every nook and cranny and get anything and everything that comes from trees! Craft, loot, obtain every slab... sapling... leaves... more... everything. ALL OF IT!"]
+			icon: "twilightforest:twilight_oak_fence"
+			dependencies: ["61776F917A7F7DA7"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "67B1579D6EC367EA"
+			title: "Bug Stomper"
+			x: 10.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6B97BE806171ECFD"
+					type: "advancement"
+					advancement: "twilightforest:hedge"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "60005E97D5144473"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 16
+				}
+			]
+			subtitle: "Defeat a spider in a Hedge Maze"
+			icon: "twilightforest:hedge"
+			dependencies: ["61776F917A7F7DA7"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6BBBBBE16E764878"
+			title: "The Boots Are Mine!"
+			x: 12.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6EDB9EEB251BA4BB"
+					type: "advancement"
+					advancement: "twilightforest:hill1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6018997C3E2969E7"
+					type: "item"
+					item: "minecraft:bread"
+					count: 8
+				}
+			]
+			subtitle: "Defeat a Redcap in a Small Hollow Hill"
+			icon: "minecraft:iron_boots"
+			dependencies: ["61776F917A7F7DA7"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6456D95174DAE084"
+			title: "Shut"
+			x: 2.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6A3806969CDE885C"
+					type: "advancement"
+					advancement: "twilightforest:kill_cicada"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B5F2E2E80E11567"
+					type: "item"
+					item: "minecraft:ladder"
+					count: 12
+				}
+			]
+			subtitle: "Kill a Cicada"
+			icon: "twilightforest:cicada"
+			dependencies: ["61776F917A7F7DA7"]
+		}
+		{
+			id: "65652140DAD53BF4"
+			title: "Consummate Baaahs"
+			x: 4.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "65E2BB0826C75A53"
+					type: "advancement"
+					advancement: "twilightforest:quest_ram"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "611854BDAF6EB559"
+					type: "item"
+					item: "minecraft:torch"
+					count: 16
+				}
+				{
+					id: "65CD91F4DB38A0DD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Give the Quest Ram what it is missing"
+			icon: "twilightforest:quest_ram_trophy"
+			dependencies: ["61776F917A7F7DA7"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6BF1711941FA93FE"
+			title: "We Dine At Eternal Sundown"
+			x: 6.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6BCFB644CCA3D8E3"
+					type: "advancement"
+					advancement: "twilightforest:twilight_dinner"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6615F381963F4388"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 16
+				}
+				{
+					id: "6041FAB6A39123EF"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Eat every edible item exclusive to Twilight Forest"
+			icon: "minecraft:bowl"
+			dependencies: ["61776F917A7F7DA7"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6799B2221A031BE9"
+			title: "Naga Armorer"
+			x: 8.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6E56F8FE2E729ABF"
+					type: "advancement"
+					advancement: "twilightforest:naga_armors"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6927D7D7C35EC926"
+					type: "item"
+					item: "minecraft:bread"
+					count: 8
+				}
+				{
+					id: "61345FBFF889A11B"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Craft both Naga Scale chest and leg armor"
+			icon: "twilightforest:naga_chestplate"
+			dependencies: ["61776F917A7F7DA7"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "62C202277D25974E"
+			title: "Full Mettle Alchemist"
+			x: 10.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "62E2A840DFA49A7F"
+					type: "advancement"
+					advancement: "twilightforest:full_mettle_alchemist"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6DCDD8A56B152590"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+				{
+					id: "6D843A841C6F8F55"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Drink four doses of Harming II from a potion flask in under 8 seconds and survive"
+			icon: "twilightforest:greater_potion_flask"
+			dependencies: ["61776F917A7F7DA7"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "65C913327B570D46"
+			title: "By Our Powers Combined!"
+			x: 12.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6A33A1D388CCFFFB"
+					type: "advancement"
+					advancement: "twilightforest:lich_scepters"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "690D01A47ADEFA40"
+					type: "item"
+					item: "minecraft:ladder"
+					count: 12
+				}
+				{
+					id: "623BE1268CD322C6"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Acquire all four scepters of power"
+			icon: "twilightforest:zombie_scepter"
+			dependencies: ["61776F917A7F7DA7"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "610CE3BF46674927"
+			title: "One Hit Wonder"
+			x: 2.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6D7EFB70227F8B2A"
+					type: "advancement"
+					advancement: "twilightforest:break_glass_sword"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "632DA5B307FDAA7E"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 16
+				}
+				{
+					id: "6EBC8E950D230C01"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Hope you made good use of that."
+			icon: "twilightforest:glass_sword"
+			dependencies: ["61776F917A7F7DA7"]
+		}
+		{
+			id: "6EBF635E48DEC36C"
+			title: "Breaking the Maze"
+			x: 4.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6EA607CB73F32191"
+					type: "advancement"
+					advancement: "twilightforest:mazebreaker"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67F08FFDE7FFD8FF"
+					type: "item"
+					item: "minecraft:bread"
+					count: 8
+				}
+				{
+					id: "6167406DBF7FFE53"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Find the Mazebreaker pickaxe in the secret labyrinth vault"
+			icon: "twilightforest:mazebreaker_pickaxe"
+			dependencies: ["61776F917A7F7DA7"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6DE1AC65AEE64662"
+			title: "Gallons of Blood and Tears"
+			x: 6.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6BD33E37C9CC2DAF"
+					type: "advancement"
+					advancement: "twilightforest:fiery_set"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "66BCDD0AC773C43E"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+				{
+					id: "627510169240F65C"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Wield a fiery tool or weapon while having at least one piece of fiery armor in your inventory"
+			icon: "twilightforest:fiery_sword"
+			dependencies: ["61776F917A7F7DA7"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "696FC645D6B83CC9"
+			title: "How Can That Be Worth It?"
+			x: 8.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "69CC475F63DF8490"
+					type: "advancement"
+					advancement: "twilightforest:ore_map"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "62099A91C3FA8CEA"
+					type: "item"
+					item: "minecraft:ladder"
+					count: 12
+				}
+				{
+					id: "6256CD3CF3116763"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Craft the Maze/Ore Map"
+			icon: "twilightforest:filled_ore_map"
+			dependencies: ["61776F917A7F7DA7"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "61F5F67D27975670"
+			title: "Making a note: Huge Success!"
+			x: 10.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "64502399C4A2DDBC"
+					type: "advancement"
+					advancement: "twilightforest:experiment_115_self_replenishing"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "610A3BF6BF360AC1"
+					type: "item"
+					item: "minecraft:torch"
+					count: 16
+				}
+				{
+					id: "6C88AF43CB007EA9"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "It's so delicious and moist!"
+			icon: "twilightforest:experiment_115"
+			dependencies: ["61776F917A7F7DA7"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "69CF50EEFCBFDBB0"
+			title: "Tears of Fire"
+			x: 12.0d
+			y: 5.25d
+			shape: "square"
+			tasks: [
+				{
+					id: "6F295BEBBCA4FA6C"
+					type: "advancement"
+					advancement: "twilightforest:progress_ur_ghast"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E76558A6A0BBB8D"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 16
+				}
+				{
+					id: "6004EB905FF950BF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Touch the fiery red tears of the Ur-Ghast"
+			description: ["Wait for the drops to land before leaving the tower. Bring fire protection for the return trip."]
+			icon: "twilightforest:ur_ghast_trophy"
+			dependencies: ["61776F917A7F7DA7"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6456B9F9F14E3A33"
+			title: "Bridge Crew"
+			x: 2.0d
+			y: -3.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "62B55E7CBC4BC6BB"
+					type: "item"
+					item: "minecraft:glowstone"
+					count: 12
+				}
+				{
+					id: "6E091789AE3E13A7"
+					type: "item"
+					item: "minecraft:water_bucket"
+				}
+				{
+					id: "67F137C371A5D4B8"
+					type: "item"
+					item: "minecraft:scaffolding"
+					count: 24
+				}
+			]
+			rewards: [
+				{
+					id: "69D43C8F917BDE39"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 12
+				}
+				{
+					id: "6CEC6E75B3A685D0"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Stock a repair cache for the sky portal. Remember that a fall can carry you into another dimension."
+			description: ["Milestone: A Well Earned Rest. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "aether:zanite_gemstone"
+			dependencies: ["6C42C5575A798099"]
+		}
+		{
+			id: "609CD341D79F1936"
+			title: "Two Crowns"
+			x: 12.0d
+			y: 6.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "627648527AE2A4B8"
+					type: "kill"
+					entity: "twilightforest:lich"
+					value: 1
+				}
+				{
+					id: "6116807ED98D6F04"
+					type: "kill"
+					entity: "aether:valkyrie_queen"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "6B054F97BBE34F6D"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 2
+				}
+				{
+					id: "68410FD0E1EEFA58"
+					type: "item"
+					item: "minecraft:name_tag"
+				}
+				{
+					id: "6BFB4A9941BA9CF8"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Defeat a ruler in each realm. Only kills made after this contract opens count."
+			description: ["Milestone: Tears of Fire. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "aether:zanite_gemstone"
+			dependencies: ["69CF50EEFCBFDBB0"]
+		}
+	]
+}

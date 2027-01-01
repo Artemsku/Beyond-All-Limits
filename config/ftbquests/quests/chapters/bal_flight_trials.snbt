@@ -1,0 +1,798 @@
+{
+	filename: "bal_flight_trials"
+	id: "69080CFAB58D802C"
+	title: "Flight Trials"
+	icon: "aeronautics:aviators_goggles"
+	group: "66D85CEF84069812"
+	order_index: 36
+	quest_links: []
+	quests: [
+		{
+			id: "63866854FEC8FBF9"
+			title: "Flight Trials • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6E9DE1FC142578BD"
+					type: "item"
+					item: "create:wrench"
+				}
+				{
+					id: "6AA363C3E2569543"
+					type: "item"
+					item: "create:shaft"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "6103D37D42EA7FA8"
+					type: "item"
+					item: "minecraft:ladder"
+					count: 12
+				}
+			]
+			subtitle: "This is the practical exam. Use an open test range far from your base. Land before changing the hull."
+			description: ["Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "aeronautics:aviators_goggles"
+			size: 1.3d
+		}
+		{
+			id: "6D20072EE970A3D4"
+			title: "Head in the Clouds"
+			x: 2.0d
+			y: -5.25d
+			shape: "square"
+			tasks: [
+				{
+					id: "69EC31C35297332C"
+					type: "advancement"
+					advancement: "aeronautics:head_in_the_clouds"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C0B25422C7F0C8D"
+					type: "item"
+					item: "create:shaft"
+					count: 6
+				}
+				{
+					id: "6CB1AA7897B2C053"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Fill an airtight Envelope structure with hot air"
+			description: ["A single hole can spoil a large envelope. Test the smallest closed shell before scaling it up."]
+			icon: "aeronautics:adjustable_burner"
+			dependencies: ["63866854FEC8FBF9"]
+		}
+		{
+			id: "6690C30DF934AA83"
+			title: "For Every Action..."
+			x: 4.0d
+			y: -5.25d
+			shape: "square"
+			tasks: [
+				{
+					id: "667BF9AF8F7A7763"
+					type: "advancement"
+					advancement: "aeronautics:for_every_action"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "61D63C59995CBECC"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 8
+				}
+				{
+					id: "6C70928050507B5C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Place and power a Propeller to generate Thrust"
+			description: ["First turn the shaft at low speed. Confirm the thrust direction with the craft still secured."]
+			icon: "aeronautics:wooden_propeller"
+			dependencies: ["6D20072EE970A3D4"]
+		}
+		{
+			id: "65BA2A4C6C1A373D"
+			title: "In Thrust We Trust"
+			x: 6.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6033450E05E40056"
+					type: "advancement"
+					advancement: "aeronautics:in_thrust_we_trust"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "60CE8BBA583CA581"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			subtitle: "Assemble a Propeller Bearing to generate more Thrust"
+			icon: "aeronautics:propeller_bearing"
+			dependencies: ["6690C30DF934AA83"]
+		}
+		{
+			id: "60E6844456EE69E1"
+			title: "Song of the Sky"
+			x: 8.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "64CE62A172CFD9EF"
+					type: "advancement"
+					advancement: "aeronautics:song_of_the_sky"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "675F9F19F2249A9F"
+					type: "item"
+					item: "minecraft:glass"
+					count: 10
+				}
+			]
+			subtitle: "Toss a music disc into the clouds to create something new"
+			icon: "aeronautics:music_disc_cloud_skipper"
+			dependencies: ["6D20072EE970A3D4"]
+		}
+		{
+			id: "66E3EC22A48197F9"
+			title: "Unidentified Floating Object"
+			x: 10.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6C72EB72276C42C9"
+					type: "advancement"
+					advancement: "aeronautics:unidentified_floating_object"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "664E248A577A6CA6"
+					type: "item"
+					item: "minecraft:gunpowder"
+					count: 5
+				}
+			]
+			subtitle: "Crystallize Levitite Blend into Levitite"
+			icon: "aeronautics:levitite"
+			dependencies: ["6D20072EE970A3D4"]
+		}
+		{
+			id: "6B0D02A77AAC219F"
+			title: "Now Available in Pink!"
+			x: 12.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "64D2F4AFBD74AEFD"
+					type: "advancement"
+					advancement: "aeronautics:now_available_in_pink"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "61663B0321A9E5EE"
+					type: "item"
+					item: "create:shaft"
+					count: 6
+				}
+				{
+					id: "632EEB9C7ED98687"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Crystallize Levitite Blend into Pearlescent Levitite"
+			icon: "aeronautics:pearlescent_levitite"
+			dependencies: ["66E3EC22A48197F9"]
+		}
+		{
+			id: "6FB7FB056CAB5CF3"
+			title: "Get a Grip!"
+			x: 2.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "614295FA54114D1E"
+					type: "advancement"
+					advancement: "simulated:get_a_grip"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6070BA8A94BF4AE5"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			subtitle: "Grab on to a Handle"
+			icon: "simulated:iron_handle"
+			dependencies: ["63866854FEC8FBF9"]
+		}
+		{
+			id: "68A717591210415B"
+			title: "Got a Grip!"
+			x: 4.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6D5BD579FF6E2D90"
+					type: "advancement"
+					advancement: "simulated:got_a_grip"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6FFFEA2FF6F2763C"
+					type: "item"
+					item: "minecraft:glass"
+					count: 10
+				}
+				{
+					id: "6CC8BAF96C5130EA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Break a very long fall by grabbing on to a Handle"
+			icon: "simulated:iron_handle"
+			dependencies: ["6FB7FB056CAB5CF3"]
+		}
+		{
+			id: "68DE0275F28CEAF8"
+			title: "I Paid for the Whole Typewriter"
+			x: 6.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "63EC9D10ACDC19F5"
+					type: "advancement"
+					advancement: "simulated:i_paid_for_the_whole_typewriter"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69C331036506EC0F"
+					type: "item"
+					item: "minecraft:gunpowder"
+					count: 5
+				}
+				{
+					id: "6DD8367A45ECAA6F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Bind 26 or more keys to frequencies on the Linked Typewriter"
+			icon: "simulated:linked_typewriter"
+			dependencies: ["6FB7FB056CAB5CF3"]
+		}
+		{
+			id: "6C9CDAF5526540AB"
+			title: "Unpowered Steering"
+			x: 8.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "62A76B3324B9C046"
+					type: "advancement"
+					advancement: "simulated:unpowered_steering"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "63057D52B8DA3628"
+					type: "item"
+					item: "create:shaft"
+					count: 6
+				}
+			]
+			subtitle: "Grab and spin a Steering Wheel"
+			icon: "simulated:steering_wheel"
+			dependencies: ["6FB7FB056CAB5CF3"]
+		}
+		{
+			id: "66E0F3630F78D49C"
+			title: "What Goes Down..."
+			x: 10.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6317BAEDD41C8F54"
+					type: "advancement"
+					advancement: "simulated:what_goes_down"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6DE20EA3F8278E65"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 8
+				}
+			]
+			subtitle: "Boing! Obtain a Spring item"
+			icon: "simulated:spring"
+			dependencies: ["6FB7FB056CAB5CF3"]
+		}
+		{
+			id: "68A06119304B272D"
+			title: "...Must Come Up"
+			x: 12.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "69861D95551CF169"
+					type: "advancement"
+					advancement: "simulated:must_come_up"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "62719CF79A403FC0"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+				{
+					id: "628B9FA83C056A13"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Watch a Spring item bounce a great distance"
+			icon: "simulated:spring"
+			dependencies: ["66E0F3630F78D49C"]
+		}
+		{
+			id: "602B66ABB3D95210"
+			title: "Not Gonna Sugarcoat It"
+			x: 2.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "64C0AF530E95F006"
+					type: "advancement"
+					advancement: "simulated:not_gonna_sugarcoat_it"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6184C1755AE49160"
+					type: "item"
+					item: "minecraft:gunpowder"
+					count: 5
+				}
+			]
+			subtitle: "Use Honey Glue to connect a group of blocks for assembly"
+			icon: "simulated:honey_glue"
+			dependencies: ["63866854FEC8FBF9"]
+		}
+		{
+			id: "69173BB9DA000DA7"
+			title: "I Declare Thee..."
+			x: 4.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6C2A9D29D718A7F3"
+					type: "advancement"
+					advancement: "simulated:i_declare_thee"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6F32C09C8D139221"
+					type: "item"
+					item: "create:shaft"
+					count: 6
+				}
+			]
+			subtitle: "Name a Simulated Contraption using a Nameplate"
+			icon: "simulated:white_nameplate"
+			dependencies: ["602B66ABB3D95210"]
+		}
+		{
+			id: "65F02DD2A732B16E"
+			title: "Measure Once, Build Twice"
+			x: 6.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6D0DB39988E24EEA"
+					type: "advancement"
+					advancement: "simulated:measure_once_build_twice"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "62D1350D843C7E36"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 8
+				}
+			]
+			subtitle: "Inspect a Contraption Diagram"
+			icon: "simulated:contraption_diagram"
+			dependencies: ["602B66ABB3D95210"]
+		}
+		{
+			id: "65424684ED964B31"
+			title: "Big Beam"
+			x: 8.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "63BBE104CD4F4DB3"
+					type: "advancement"
+					advancement: "simulated:big_beam"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6DE9FD94805F6FD4"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			subtitle: "Power a Laser Pointer. Please do not stare directly into the Laser Pointer"
+			icon: "simulated:laser_pointer"
+			dependencies: ["63866854FEC8FBF9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "66A668E6618A5794"
+			title: "My Eye!"
+			x: 10.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6B70598F7DF67A27"
+					type: "advancement"
+					advancement: "simulated:my_eye"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D99C9D6B0DFFB01"
+					type: "item"
+					item: "minecraft:glass"
+					count: 10
+				}
+			]
+			subtitle: "Shine a laser into a Laser Sensor and activate it"
+			icon: "simulated:laser_sensor"
+			dependencies: ["65424684ED964B31"]
+		}
+		{
+			id: "6A1E80E2D00EF7C7"
+			title: "Heavier Artillery"
+			x: 12.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "685037E446E3EF60"
+					type: "advancement"
+					advancement: "aeronautics:heavier_artillery"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C20AD4EBB918483"
+					type: "item"
+					item: "minecraft:gunpowder"
+					count: 5
+				}
+			]
+			subtitle: "Fire a vegetable from a Mounted Potato Cannon"
+			icon: "aeronautics:mounted_potato_cannon"
+			dependencies: ["63866854FEC8FBF9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6FD7FA6DA9D3FF02"
+			title: "Call of the Void"
+			x: 2.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "612E48795E8582EE"
+					type: "advancement"
+					advancement: "simulated:call_of_the_void"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6FFF2B9DF7AD04E9"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 8
+				}
+				{
+					id: "676894ACD0931B94"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Visit a glimmering sea at the end of the world"
+			icon: "minecraft:end_portal_frame"
+			dependencies: ["63866854FEC8FBF9"]
+		}
+		{
+			id: "6EA31FBDA547DD8E"
+			title: "Learning the Ropes"
+			x: 4.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6B9A27A9F9936B41"
+					type: "advancement"
+					advancement: "simulated:learning_the_ropes"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "689A8968BFAADC92"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+			subtitle: "Connect a Rope Connector or Rope Spool with Rope"
+			icon: "simulated:rope_coupling"
+			dependencies: ["63866854FEC8FBF9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "61879E401B7A0795"
+			title: "Opposites Attract"
+			x: 6.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "665822828AC78EBF"
+					type: "advancement"
+					advancement: "simulated:opposite_attract"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "673DF999C3C98854"
+					type: "item"
+					item: "minecraft:glass"
+					count: 10
+				}
+			]
+			subtitle: "Place and power a Redstone Magnet"
+			icon: "simulated:redstone_magnet"
+			dependencies: ["63866854FEC8FBF9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6742850DC26B3B07"
+			title: "You Spin Me Right Round"
+			x: 8.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "68C40F868A9F55FC"
+					type: "advancement"
+					advancement: "simulated:you_spin_me_right_round"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65894A7B178009BB"
+					type: "item"
+					item: "minecraft:gunpowder"
+					count: 5
+				}
+			]
+			subtitle: "Assemble a Simulated Contraption using a Swivel Bearing"
+			icon: "simulated:swivel_bearing"
+			dependencies: ["63866854FEC8FBF9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6883CE36BBC48EF6"
+			title: "Can We Get Much Higher?"
+			x: 10.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6AC1A7E0E10DE0F9"
+					type: "advancement"
+					advancement: "simulated:can_we_get_much_higher"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6DBC078EDFCF858B"
+					type: "item"
+					item: "create:shaft"
+					count: 6
+				}
+				{
+					id: "634DF3A5466EBB28"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Observe an Altitude Sensor at 0% atmospheric pressure"
+			icon: "simulated:altitude_sensor"
+			dependencies: ["63866854FEC8FBF9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6A455BF7048A325E"
+			title: "Far From Home"
+			x: 12.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "68BC289C6DCA652E"
+					type: "advancement"
+					advancement: "simulated:far_from_home"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "651BABA888C921F0"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 8
+				}
+				{
+					id: "6EB212A12519B41E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Set a Navigation Table's target to a location over 5000 blocks away"
+			icon: "simulated:navigation_table"
+			dependencies: ["63866854FEC8FBF9"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "654C3DCCBAE2A0C2"
+			title: "Return to Base"
+			x: 2.0d
+			y: -6.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6CB400F2ACD45B66"
+					type: "advancement"
+					advancement: "simulated:a_calculated_connection"
+					criterion: ""
+				}
+				{
+					id: "65FB57455CD42BC0"
+					type: "item"
+					item: "simulated:docking_connector"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "68C556B4542C06F1"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+				{
+					id: "6A01104BB8AA3079"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 3
+				}
+			]
+			subtitle: "Demonstrate a real docking manoeuvre. Bring two spare connectors to certify a second berth."
+			description: ["Milestone: Head in the Clouds. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "aeronautics:aviators_goggles"
+			dependencies: ["6D20072EE970A3D4"]
+		}
+		{
+			id: "6E506BBE8043628A"
+			title: "The Phantom Squadron"
+			x: 4.0d
+			y: -4.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6F3051DB50887A6E"
+					type: "advancement"
+					advancement: "aeronautics:ghostbuster"
+					criterion: ""
+				}
+				{
+					id: "6CAD0F613966CEA0"
+					type: "item"
+					item: "minecraft:phantom_membrane"
+					count: 3
+				}
+			]
+			rewards: [
+				{
+					id: "66125B79859D3E85"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 3
+				}
+				{
+					id: "66A341D13CFF002F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "A hand weapon cannot pass the flight test. Land the cannon kill and collect membranes for wing repairs."
+			description: ["Milestone: For Every Action.... Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "aeronautics:aviators_goggles"
+			dependencies: ["6690C30DF934AA83"]
+		}
+	]
+}

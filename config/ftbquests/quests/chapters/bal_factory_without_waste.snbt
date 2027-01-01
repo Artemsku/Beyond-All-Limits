@@ -1,0 +1,323 @@
+{
+	filename: "bal_factory_without_waste"
+	id: "697656EA287A6FCE"
+	title: "Factory Without Waste"
+	icon: "industrialforegoing:plastic"
+	group: "61FFF69D318A78C6"
+	order_index: 25
+	quest_links: []
+	quests: [
+		{
+			id: "6E43EF8CB19F4BEF"
+			title: "The First Drop"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "679B5713FDFAB6EE"
+					type: "item"
+					item: "industrialforegoing:fluid_extractor"
+				}
+				{
+					id: "6CC6C60CF15C078A"
+					type: "item"
+					item: "minecraft:oak_log"
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "695EBE22A90B7BE7"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 6
+				}
+			]
+			subtitle: "Face the extractor into a replaceable log. Keep a supply of logs behind the machine."
+			size: 1.3d
+		}
+		{
+			id: "6182014AEDF5E41C"
+			title: "Milk of the Forest"
+			x: 2.0d
+			y: -1.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "61632BB29FAB4806"
+					type: "item"
+					item: "industrialforegoing:latex_bucket"
+				}
+				{
+					id: "65E08F8166B1F3A4"
+					type: "item"
+					item: "industrialforegoing:latex_processing_unit"
+				}
+			]
+			rewards: [
+				{
+					id: "6B98D580891E6281"
+					type: "item"
+					item: "minecraft:bucket"
+					count: 2
+				}
+			]
+			subtitle: "Transfer one bucket by hand before installing pipes. Give the processor a separate water line."
+			dependencies: ["6E43EF8CB19F4BEF"]
+		}
+		{
+			id: "6FB483703CC95F4A"
+			title: "Small Pellets"
+			x: 4.0d
+			y: -1.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "6E509C498095B881"
+					type: "item"
+					item: "industrialforegoing:plastic"
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "693A852246EECDCF"
+					type: "item"
+					item: "minecraft:coal"
+					count: 12
+				}
+			]
+			subtitle: "Combine tiny rubber and smelt it. Reserve sixteen sheets for the next production run."
+			dependencies: ["6182014AEDF5E41C"]
+		}
+		{
+			id: "6F770F3B06A8BFA5"
+			title: "Plant and Repeat"
+			x: 2.0d
+			y: 1.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6B9025582DFE3088"
+					type: "item"
+					item: "industrialforegoing:plant_sower"
+				}
+				{
+					id: "6A6E2777E97BFA29"
+					type: "item"
+					item: "industrialforegoing:plant_gatherer"
+				}
+				{
+					id: "6F5BA01E4F76E7FB"
+					type: "item"
+					item: "minecraft:wheat_seeds"
+					count: 32
+				}
+			]
+			rewards: [
+				{
+					id: "685FC6AA6B49CBB5"
+					type: "item"
+					item: "minecraft:hopper"
+					count: 3
+				}
+			]
+			subtitle: "Check the working areas overlap. Route seeds back to the sower before exporting surplus."
+			dependencies: ["6E43EF8CB19F4BEF"]
+		}
+		{
+			id: "6D94E9E036E2156A"
+			title: "Closed Loop"
+			x: 4.0d
+			y: 1.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "675404B01C5988C1"
+					type: "item"
+					item: "industrialforegoing:sludge_bucket"
+				}
+				{
+					id: "671E8EAB5BB998D3"
+					type: "item"
+					item: "industrialforegoing:sludge_refiner"
+				}
+			]
+			rewards: [
+				{
+					id: "654AA2477A5BD3CA"
+					type: "item"
+					item: "minecraft:glass"
+					count: 16
+				}
+			]
+			subtitle: "Catch a full bucket of sludge from the farm. Leave inventory space for the refiner outputs."
+			dependencies: ["6F770F3B06A8BFA5"]
+		}
+		{
+			id: "6BEA34B40C50DB04"
+			title: "Feed the Line"
+			x: 6.0d
+			y: 0.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "6C5ED5823F7A0EC4"
+					type: "item"
+					item: "industrialforegoing:fertilizer"
+					count: 16
+				}
+				{
+					id: "69106D76773838E7"
+					type: "item"
+					item: "industrialforegoing:plant_fertilizer"
+				}
+			]
+			rewards: [
+				{
+					id: "60C3C607E04E652F"
+					type: "item"
+					item: "minecraft:bone_block"
+					count: 3
+				}
+			]
+			subtitle: "Compare two crop rows with the same light level. Feed fertilizer to only one."
+			dependencies: ["6FB483703CC95F4A", "6D94E9E036E2156A"]
+		}
+		{
+			id: "62E5E72861227DD2"
+			title: "Safe Perimeter"
+			x: 8.0d
+			y: -1.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "626B45BA4F27A194"
+					type: "item"
+					item: "industrialforegoing:mob_detector"
+				}
+				{
+					id: "61082A660BFFC57F"
+					type: "kill"
+					entity: "minecraft:creeper"
+					value: 6
+				}
+			]
+			rewards: [
+				{
+					id: "66A0667639A603AD"
+					type: "item"
+					item: "minecraft:redstone_lamp"
+					count: 4
+				}
+			]
+			subtitle: "Clear the perimeter and prepare a detector. Connect a lamp outside the danger zone."
+			dependencies: ["6BEA34B40C50DB04"]
+		}
+		{
+			id: "6E056135CD60A083"
+			title: "Pink by the Bucket"
+			x: 8.0d
+			y: 1.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "62C1190B2AECBFD1"
+					type: "item"
+					item: "industrialforegoing:pink_slime_bucket"
+				}
+				{
+					id: "68E467661A58D59E"
+					type: "item"
+					item: "industrialforegoing:mob_slaughter_factory"
+				}
+			]
+			rewards: [
+				{
+					id: "67F4F4D5337B85D4"
+					type: "item"
+					item: "minecraft:gold_block"
+				}
+			]
+			subtitle: "Keep the two fluids in separate tanks. Bring a full bucket of pink slime and the machine."
+			dependencies: ["6BEA34B40C50DB04"]
+		}
+		{
+			id: "6773320B5E5160D5"
+			title: "Automated Watch"
+			x: 10.0d
+			y: 0.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "6DD8A974499765D2"
+					type: "item"
+					item: "industrialforegoing:mob_crusher"
+				}
+				{
+					id: "6410A5435D3859D1"
+					type: "item"
+					item: "industrialforegoing:mob_imprisonment_tool"
+				}
+			]
+			rewards: [
+				{
+					id: "62A169F0802C4820"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 3
+				}
+				{
+					id: "622B048A201F708B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Build a sealed test cell. Check the crusher range before powering the chamber."
+			dependencies: ["62E5E72861227DD2", "6E056135CD60A083"]
+		}
+		{
+			id: "690A9BF4E5DE7E9F"
+			title: "Full Shift"
+			x: 12.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6B571496343E8516"
+					type: "item"
+					item: "industrialforegoing:plastic"
+					count: 64
+				}
+				{
+					id: "66AD4015B83FBEAE"
+					type: "item"
+					item: "industrialforegoing:pink_slime_ingot"
+					count: 4
+				}
+				{
+					id: "6A2019F4F0980F57"
+					type: "item"
+					item: "industrialforegoing:fertilizer"
+					count: 32
+				}
+			]
+			rewards: [
+				{
+					id: "6C6B171A0AF0882C"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+				}
+				{
+					id: "614187216CF8DB6D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Gather a full shift of materials from the tree line, processing floor and farm at once."
+			dependencies: ["6773320B5E5160D5"]
+			size: 1.3d
+		}
+	]
+}

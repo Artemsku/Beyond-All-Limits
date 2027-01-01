@@ -1,0 +1,6325 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "iceandfire"
+	group: ""
+	icon: "iceandfire:bestiary"
+	id: "2EB71366ABF9D83E"
+	order_index: 16
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["78A5634158EFFC99"]
+			id: "7F06F64AEA8F79A0"
+			rewards: [{
+				id: "5FDF661606FD1717"
+				item: "iceandfire:manuscript"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.6d
+			subtitle: "Ice and Fire adds dragons, mythical beasts and lost civilisations. Your Bestiary is the only map you get."
+			tasks: [{
+				advancement: "iceandfire:iceandfire/root"
+				criterion: ""
+				id: "41B7B711F89CD695"
+				type: "advancement"
+			}]
+			title: "A World of Monsters"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "5E8A7A78EE0521E5"
+			rewards: [{
+				count: 2
+				id: "59F60D608D78B35C"
+				item: "minecraft:book"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Manuscripts are found in dungeons and strongholds. Three of them make the Bestiary."
+			tasks: [{
+				count: 3L
+				id: "017EA0681F51F8E9"
+				item: { Count: 3, id: "iceandfire:manuscript" }
+				type: "item"
+			}]
+			title: "Torn Manuscripts"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "5698B776AD244498"
+			rewards: [{
+				id: "77C73D305B6F809B"
+				item: "iceandfire:manuscript"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.3d
+			subtitle: "The Bestiary records every creature you meet and explains how to fight or tame it."
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/bestiary"
+					criterion: ""
+					id: "3D10519876AB94FF"
+					type: "advancement"
+				}
+				{
+					id: "7748EAE8E6AE8236"
+					item: "iceandfire:bestiary"
+					type: "item"
+				}
+			]
+			title: "The Bestiary"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5698B776AD244498"]
+			id: "06C951BB01D838D0"
+			rewards: [{
+				count: 2
+				id: "46AA13FEC1F624F5"
+				item: "minecraft:bookshelf"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A Lectern lets you read the Bestiary without carrying it. Place it in your base and study your prey."
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/lectern"
+					criterion: ""
+					id: "7B2638B0C1A7925D"
+					type: "advancement"
+				}
+				{
+					id: "5B31A759492B685C"
+					item: "iceandfire:lectern"
+					type: "item"
+				}
+			]
+			title: "Bestiary Lectern"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "10B16C4819174172"
+			rewards: [{
+				count: 8
+				id: "1D877AC69F151DD0"
+				item: "iceandfire:copper_nugget"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Ice and Fire adds its own copper ore. It is the first metal of the mod and the base of bronze gear."
+			tasks: [{
+				count: 8L
+				id: "7B340EE795FC4EF5"
+				item: {
+					Count: 8
+					id: "minecraft:copper_ingot"
+				}
+				type: "item"
+			}]
+			title: "Copper"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10B16C4819174172"]
+			id: "44579A9540F26A04"
+			rewards: [{
+				count: 4
+				id: "45AE76BF72CCD9B5"
+				item: "iceandfire:raw_silver"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Silver hurts the undead and is needed for the best early weapons, chains and dragon research."
+			tasks: [{
+				count: 8L
+				id: "3E4966E2B5EDD085"
+				item: { Count: 8, id: "iceandfire:silver_ingot" }
+				type: "item"
+			}]
+			title: "Silver"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "1F339431C82DBED6"
+			title: "Sapphire"
+			subtitle: "Look for sapphire ore in cold country. Keep a gem for trading."
+			x: 8.0d
+			y: 0.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "38B0D029EE77A7E6"
+					type: "item"
+					item: "iceandfire:sapphire_gem"
+				}
+			]
+			rewards: [
+				{
+					id: "12CFA33943F9C272"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3DE2B82D4059E473"
+			rewards: [{
+				count: 2
+				id: "49FDD3702B3CD127"
+				item: "iceandfire:dragonbone"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Dragonbone comes from dragon skeletons and from the dragons themselves. It is stronger than diamond."
+			tasks: [{
+				count: 4L
+				id: "19E9E7391AC1356B"
+				item: { Count: 4, id: "iceandfire:dragonbone" }
+				type: "item"
+			}]
+			title: "Dragonbone"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3DE2B82D4059E473"]
+			id: "21CF9ADF8F1986AC"
+			rewards: [{
+				count: 4
+				id: "33E073CA1D914609"
+				item: "iceandfire:dragonbone"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Dragonbone tools mine fast and last a long time. A full set is worth every bone."
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/dragonbone_tool"
+					criterion: ""
+					id: "5FBFD73CDD8FD4D2"
+					type: "advancement"
+				}
+				{
+					id: "7B58EF464C7665B8"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonbone_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Bone Tools"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["21CF9ADF8F1986AC"]
+			id: "0573D7019FDCE9F3"
+			rewards: [{
+				count: 4
+				id: "2E9B15653EA7C451"
+				item: "iceandfire:dragonbone"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.2d
+			subtitle: "A plain dragonbone sword already hits hard. The elemental versions are the real prize."
+			tasks: [{
+				id: "0F5E87B59CD05A1B"
+				item: {
+					Count: 1
+					id: "iceandfire:dragonbone_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Dragonbone Sword"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0573D7019FDCE9F3"]
+			id: "649371C959F9BF52"
+			rewards: [{
+				count: 4
+				id: "758340226F7320F9"
+				item: "iceandfire:dragonbone"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Dragonforge Bricks are made from dragonbone and stone. You need a full forge to make dragonsteel."
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/dragon_forge_brick"
+					criterion: ""
+					id: "02AF2EDA331279CE"
+					type: "advancement"
+				}
+				{
+					count: 4L
+					id: "0A793A5866A5F0D9"
+					item: { Count: 4, id: "iceandfire:dragonforge_fire_brick" }
+					type: "item"
+				}
+			]
+			title: "Dragonforge Bricks"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			id: "549566F5F0BB0B08"
+			rewards: [{
+				count: 8
+				id: "6FCC8A1DE4567A7E"
+				item: "iceandfire:dragonbone"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.3d
+			subtitle: "The core is the heart of the forge. Build the multiblock around it and feed it dragon fire."
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/dragon_forge_core"
+					criterion: ""
+					id: "51F11C49E1E9AE3A"
+					type: "advancement"
+				}
+				{
+					id: "0570EAF80AD3DF83"
+					item: "iceandfire:dragonforge_fire_core"
+					type: "item"
+				}
+			]
+			title: "Dragonforge Core"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			id: "0804C53D62BCBF44"
+			rewards: [{
+				id: "707822A16DDAF1FB"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "Iron, dragon blood and a working forge produce Dragonsteel - the strongest metal in the mod."
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/dragonsteel"
+					criterion: ""
+					id: "052DA5E6E08FA042"
+					type: "advancement"
+				}
+				{
+					id: "3958F3B2F138E745"
+					item: "iceandfire:dragonsteel_fire_ingot"
+					type: "item"
+				}
+			]
+			title: "Dragonsteel"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0804C53D62BCBF44"]
+			id: "08286FE468E8536E"
+			rewards: [{
+				id: "200D0D1D6A776425"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "A Dragonsteel Sword cuts through almost anything. Each element adds its own effect."
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/dragonsteel_weapon"
+					criterion: ""
+					id: "560F886712050D80"
+					type: "advancement"
+				}
+				{
+					id: "75EAC3C1D39ADD86"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonsteel_fire_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Forged in Flame"
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0804C53D62BCBF44"]
+			id: "504C1E2522FB63C1"
+			rewards: [{
+				id: "7B01ED2AA93BC034"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Dragon eggs are found in dragon roosts. Place one on a nest and wait for it to hatch."
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/dragon_egg"
+					criterion: ""
+					id: "22AA1125ACE8FC1F"
+					type: "advancement"
+				}
+				{
+					id: "42F6174C783B5981"
+					item: "iceandfire:dragonegg_red"
+					type: "item"
+				}
+			]
+			title: "Mother of Dragons"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["504C1E2522FB63C1"]
+			id: "34CF02B60B96A419"
+			rewards: [{
+				count: 4
+				id: "58B4B18519D3243F"
+				item: "iceandfire:dragon_meal"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Dragon Meal instantly grows a baby dragon. Feed it and your dragon reaches full size much faster."
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/dragon_meal"
+					criterion: ""
+					id: "3B9B5719F92B612A"
+					type: "advancement"
+				}
+				{
+					count: 4L
+					id: "0ABA7B4AF2A77C8B"
+					item: { Count: 4, id: "iceandfire:dragon_meal" }
+					type: "item"
+				}
+			]
+			title: "Dragon Meal"
+			x: 26.0d
+			y: 0.0d
+		}
+		{
+			id: "4E4155FDE3C39823"
+			rewards: [{
+				count: 4
+				id: "52729C8F8703457D"
+				item: "iceandfire:dragonbone"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The staff commands your tamed dragon: sit, follow, attack. Without it a dragon does as it pleases."
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/dragon_staff"
+					criterion: ""
+					id: "29721BCEAA317E10"
+					type: "advancement"
+				}
+				{
+					id: "70D3AD3F11E59CA7"
+					item: "iceandfire:dragon_stick"
+					type: "item"
+				}
+			]
+			title: "Dragon Command Staff"
+			x: 28.0d
+			y: 0.0d
+		}
+		{
+			id: "5D89AB7D6E50FBC8"
+			shape: "square"
+			subtitle: "A flute calms a runaway dragon and calls it back. Carry one if you value your base."
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/dragon_flute"
+					criterion: ""
+					id: "7BC52A023FE0EF7A"
+					type: "advancement"
+				}
+				{
+					id: "0AE8940A6048CA5A"
+					item: "iceandfire:dragon_flute"
+					type: "item"
+				}
+			]
+			title: "Dragon Flute"
+			x: 30.0d
+			y: 0.0d
+		}
+		{
+			id: "09BEAD5A8D99FB41"
+			rewards: [{
+				count: 4
+				id: "7E547B7F18DCAE53"
+				item: "iceandfire:dragonbone"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "A Dragon Horn stores a dragon inside it. The safest way to move a fully grown dragon."
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/dragon_horn"
+					criterion: ""
+					id: "41DF3F6FC79F69E1"
+					type: "advancement"
+				}
+				{
+					id: "0410E1859A9E63A5"
+					item: "iceandfire:dragon_horn"
+					type: "item"
+				}
+			]
+			title: "Dragon Horn"
+			x: 32.0d
+			y: 0.0d
+		}
+		{
+			id: "77ACF511A1908487"
+			rewards: [{
+				id: "0F25D9D56A86900C"
+				item: "iceandfire:dragonarmor_iron_head"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.3d
+			subtitle: "Dragon armour is crafted in four pieces. Right-click your dragon with each piece to equip it."
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/dragonarmor"
+					criterion: ""
+					id: "0216E9D6EDD21575"
+					type: "advancement"
+				}
+				{
+					id: "79879085EDC9796C"
+					item: "iceandfire:dragonarmor_iron_body"
+					type: "item"
+				}
+			]
+			title: "Dragon Armour"
+			x: 34.0d
+			y: 0.0d
+		}
+		{
+			id: "6367281CDAD4E32B"
+			rewards: [
+				{
+					id: "6C085D3742895FFA"
+					item: "iceandfire:dragon_skull_fire"
+					type: "item"
+				}
+				{
+					id: "636244D1F3A94A02"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Fire dragons breathe flame and burn everything near them. Bring fire resistance and a bow."
+			tasks: [
+				{
+					entity: "iceandfire:fire_dragon"
+					id: "340DADDEBD7E470E"
+					type: "kill"
+					value: 1L
+				}
+				{
+					advancement: "iceandfire:iceandfire/kill_if_dragon"
+					criterion: ""
+					id: "2172AAA0EC4CA1F4"
+					type: "advancement"
+				}
+			]
+			title: "Fire Dragon"
+			x: -4.0d
+			y: 4.5d
+		}
+		{
+			id: "0D0825BF9F1C0B6F"
+			rewards: [
+				{
+					id: "7A644AC424440CAA"
+					item: "iceandfire:dragon_skull_ice"
+					type: "item"
+				}
+				{
+					id: "6E3B2E3232CF55C0"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Ice dragons freeze the ground and their breath slows you to a crawl. Keep moving."
+			tasks: [{
+				entity: "iceandfire:ice_dragon"
+				id: "20E9FD4DDA08FC4D"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Ice Dragon"
+			x: -2.0d
+			y: 4.5d
+		}
+		{
+			id: "401C1FBDC241B41E"
+			rewards: [
+				{
+					id: "28EE546AC565E823"
+					item: "iceandfire:dragon_skull_lightning"
+					type: "item"
+				}
+				{
+					id: "4B1E5D0734E06997"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Lightning dragons are the rarest and most destructive. Their breath chains between targets."
+			tasks: [{
+				entity: "iceandfire:lightning_dragon"
+				id: "6A2DEBA94FB327DC"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Lightning Dragon"
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			id: "3BC4E405E5A54BC3"
+			rewards: [{
+				id: "1387C8B0536DA830"
+				item: "iceandfire:fire_dragon_blood"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Dragon blood is the key ingredient of Dragonsteel. Every element has its own blood."
+			tasks: [{
+				id: "29F7FBD9C5271721"
+				item: "iceandfire:fire_dragon_blood"
+				type: "item"
+			}]
+			title: "Dragon Blood"
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			id: "689FD23DBEDA89F4"
+			rewards: [{
+				id: "7323E04341151D3F"
+				item: "iceandfire:fire_dragon_heart"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "A dragon heart still beats after death. It is used in the most powerful recipes in the mod."
+			tasks: [{
+				id: "78BFB7A8A223E646"
+				item: "iceandfire:fire_dragon_heart"
+				type: "item"
+			}]
+			title: "Dragon Heart"
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			id: "2285A07FCE3ACEEB"
+			rewards: [{
+				count: 2
+				id: "14BA0EB4562E3D0D"
+				item: "iceandfire:fire_dragon_flesh"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Dragon flesh is tough but edible. It also makes the elemental stews."
+			tasks: [{
+				count: 4L
+				id: "76C58B8915B51849"
+				item: { Count: 4, id: "iceandfire:fire_dragon_flesh" }
+				type: "item"
+			}]
+			title: "Dragon Flesh"
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			id: "415BA2ADA89981ED"
+			rewards: [{
+				count: 4
+				id: "0F1EE41399FEB82E"
+				item: "iceandfire:dragonscales_red"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Red scales make fire dragon armour. Collect a full set of scales before you kill another dragon."
+			tasks: [{
+				count: 8L
+				id: "7139CCBC0EAF3352"
+				item: { Count: 8, id: "iceandfire:dragonscales_red" }
+				type: "item"
+			}]
+			title: "Fire Dragon Scales"
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			id: "75B6825CE4C22257"
+			rewards: [{
+				count: 4
+				id: "43F808D93C09357F"
+				item: "iceandfire:dragonscales_blue"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Blue scales make ice dragon armour, which slows attackers and protects against cold."
+			tasks: [{
+				count: 8L
+				id: "36AEB114CCB2E4AC"
+				item: { Count: 8, id: "iceandfire:dragonscales_blue" }
+				type: "item"
+			}]
+			title: "Ice Dragon Scales"
+			x: 10.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["401C1FBDC241B41E"]
+			id: "26D1A0A721B1E22F"
+			rewards: [{
+				count: 4
+				id: "40F2FD20CB3B8E5E"
+				item: "iceandfire:dragonscales_electric"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Electric scales are rare and beautiful. The armour made from them is the best of the three."
+			tasks: [{
+				count: 8L
+				id: "35553AD9E5EDEC46"
+				item: { Count: 8, id: "iceandfire:dragonscales_electric" }
+				type: "item"
+			}]
+			title: "Lightning Dragon Scales"
+			x: 12.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3DE2B82D4059E473"]
+			id: "36AB5E9205099BC8"
+			rewards: [{
+				count: 4
+				id: "37BF24EE64ED9A45"
+				item: "iceandfire:dragonbone"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Dragonbone Blocks are decorative and blast resistant. Build a throne from your kills."
+			tasks: [{
+				count: 2L
+				id: "647EF750D5AA6F96"
+				item: { Count: 2, id: "iceandfire:dragon_bone_block" }
+				type: "item"
+			}]
+			title: "Dragonbone Blocks"
+			x: 14.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3DE2B82D4059E473"]
+			id: "1E397A75FD6EDB4C"
+			rewards: [{
+				count: 8
+				id: "0D265EC8D8B3A430"
+				item: "iceandfire:dragonbone_arrow"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Dragonbone Bow hits harder and draws faster than a vanilla bow. It is the dragon hunter's tool."
+			tasks: [{
+				id: "483C572B184BBBBE"
+				item: {
+					Count: 1
+					id: "iceandfire:dragonbone_bow"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Dragonbone Bow"
+			x: 16.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1E397A75FD6EDB4C"]
+			id: "343576B32F85CA00"
+			rewards: [{
+				count: 4
+				id: "19F1001A5F0539B0"
+				item: "iceandfire:dragonbone"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Dragonbone arrows fly further and hit harder. Bring a stack to every dragon fight."
+			tasks: [{
+				count: 16L
+				id: "190716508CA0C22A"
+				item: { Count: 16, id: "iceandfire:dragonbone_arrow" }
+				type: "item"
+			}]
+			title: "Dragonbone Arrows"
+			x: 18.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["504C1E2522FB63C1"]
+			id: "31B297356272B0F3"
+			rewards: [{
+				count: 4
+				id: "71B10CD4832DEA5D"
+				item: "iceandfire:dragon_meal"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Dragon eggs come in twelve colours. Each one hatches a dragon with a different look and temperament."
+			tasks: [
+				{
+					id: "483448F0972F216F"
+					item: "iceandfire:dragonegg_blue"
+					type: "item"
+				}
+				{
+					id: "5AC05606726A526E"
+					item: "iceandfire:dragonegg_green"
+					type: "item"
+				}
+				{
+					id: "1A4A5B26C91BFE17"
+					item: "iceandfire:dragonegg_white"
+					type: "item"
+				}
+			]
+			title: "A Rainbow of Eggs"
+			x: 20.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["504C1E2522FB63C1"]
+			id: "799FBD42FAAF1BED"
+			rewards: [{
+				count: 2
+				id: "186F6D0FF93B1221"
+				item: "iceandfire:dragon_meal"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Summoning Crystals call a dragon to a ritual circle. A dangerous shortcut to a mount."
+			tasks: [{
+				id: "163606918CF385A2"
+				item: "iceandfire:summoning_crystal_fire"
+				type: "item"
+			}]
+			title: "Summoning Crystal"
+			x: 22.0d
+			y: 4.5d
+		}
+		{
+			id: "6FFD3C5CBB9B2803"
+			rewards: [{
+				count: 2
+				id: "73DDC04558D39D1C"
+				item: "iceandfire:dragon_ice"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Dragon Ice never melts. It is perfect for a frozen base - and for dragon ice spikes."
+			tasks: [{
+				count: 4L
+				id: "08A6C4F5C1B5E544"
+				item: { Count: 4, id: "iceandfire:dragon_ice" }
+				type: "item"
+			}]
+			title: "Dragon Ice"
+			x: 24.0d
+			y: 4.5d
+		}
+		{
+			id: "36B8BC7BDBAB955B"
+			rewards: [{
+				count: 2
+				id: "06B9BA7599259949"
+				item: "iceandfire:fire_lily"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Fire Lilies grow in volcanic places. They are used in fire resistance and dragon recipes."
+			tasks: [{
+				id: "51527C4CF28A0108"
+				item: "iceandfire:fire_lily"
+				type: "item"
+			}]
+			title: "Fire Lily"
+			x: 26.0d
+			y: 4.5d
+		}
+		{
+			id: "1905D457E0D02188"
+			rewards: [{
+				count: 2
+				id: "1C716FA6EAD7B85A"
+				item: "iceandfire:frost_lily"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Frost Lilies bloom in the coldest biomes. Their petals carry a deep chill."
+			tasks: [{
+				id: "17ED843DACC353E9"
+				item: "iceandfire:frost_lily"
+				type: "item"
+			}]
+			title: "Frost Lily"
+			x: 28.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["401C1FBDC241B41E"]
+			id: "5E113EF93034E30B"
+			rewards: [{
+				count: 2
+				id: "0FACA95E2CBA999B"
+				item: "iceandfire:lightning_lily"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Lightning Lilies are the rarest flower in the mod. They crackle when you touch them."
+			tasks: [{
+				id: "692982B989D3F9DD"
+				item: "iceandfire:lightning_lily"
+				type: "item"
+			}]
+			title: "Lightning Lily"
+			x: 30.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0804C53D62BCBF44"]
+			id: "55FBC85CE67E7215"
+			rewards: [{
+				count: 2
+				id: "5B46CC82B8D24F93"
+				item: "iceandfire:dragonsteel_fire_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Fire Dragonsteel is forged from iron, fire dragon blood and dragon fire. It burns with every hit."
+			tasks: [{
+				count: 4L
+				id: "79AB75C3CC484222"
+				item: { Count: 4, id: "iceandfire:dragonsteel_fire_ingot" }
+				type: "item"
+			}]
+			title: "Fire Dragonsteel"
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			id: "115B4506B0B7759F"
+			rewards: [{
+				count: 2
+				id: "273832AB8FA44473"
+				item: "iceandfire:dragonsteel_ice_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Ice Dragonsteel freezes what it touches. The forge needs an ice dragon's breath."
+			tasks: [{
+				count: 4L
+				id: "68B4F1E27C2A25E8"
+				item: { Count: 4, id: "iceandfire:dragonsteel_ice_ingot" }
+				type: "item"
+			}]
+			title: "Ice Dragonsteel"
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			id: "6885CF8436A1F4B9"
+			rewards: [{
+				count: 2
+				id: "05302E1F4E2CB6EE"
+				item: "iceandfire:dragonsteel_lightning_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Lightning Dragonsteel is the rarest alloy in the mod. Only a lightning dragon can charge the forge."
+			tasks: [{
+				count: 4L
+				id: "2FD6D87AAA961FA7"
+				item: { Count: 4, id: "iceandfire:dragonsteel_lightning_ingot" }
+				type: "item"
+			}]
+			title: "Lightning Dragonsteel"
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			id: "22AC34767DDE05BA"
+			rewards: [{
+				count: 2
+				id: "4C79786CBC6362E1"
+				item: "iceandfire:dragonsteel_fire_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Nine Fire Dragonsteel Ingots make one block. The most expensive decoration you will ever place."
+			tasks: [{
+				id: "1E49AC5CDD3C33B0"
+				item: "iceandfire:dragonsteel_fire_block"
+				type: "item"
+			}]
+			title: "Fire Dragonsteel Block"
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			id: "59F6F39B65BABC0A"
+			rewards: [{
+				count: 2
+				id: "336293A0990376EF"
+				item: "iceandfire:dragonsteel_ice_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "0E0474F7CA65D18F"
+				item: "iceandfire:dragonsteel_ice_block"
+				type: "item"
+			}]
+			title: "Ice Dragonsteel Block"
+			x: 8.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["6885CF8436A1F4B9"]
+			id: "6FB1439084D45B8C"
+			rewards: [{
+				count: 2
+				id: "6A0331E0F4ED4726"
+				item: "iceandfire:dragonsteel_lightning_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "55C8C3A9A88F6028"
+				item: "iceandfire:dragonsteel_lightning_block"
+				type: "item"
+			}]
+			title: "Lightning Dragonsteel Block"
+			x: 10.0d
+			y: 9.0d
+		}
+		{
+			id: "143C9EBB2AC4EFFC"
+			rewards: [{
+				count: 2
+				id: "46E44289DBE4E9B5"
+				item: "iceandfire:dragonsteel_fire_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Fire Dragonsteel tools smelt what they break and set enemies alight. The mining speed is unmatched."
+			tasks: [
+				{
+					id: "3345EAF0F6293893"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonsteel_fire_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "650398A82B1E9D8A"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonsteel_fire_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Fire Dragonsteel Tools"
+			x: 12.0d
+			y: 9.0d
+		}
+		{
+			id: "43CF2C2F60CA6588"
+			rewards: [{
+				count: 2
+				id: "7DD5FA2322BE22DB"
+				item: "iceandfire:dragonsteel_ice_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Ice Dragonsteel tools freeze water as they mine and slow anything they hit."
+			tasks: [
+				{
+					id: "5ED6FF99E2F131CC"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonsteel_ice_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6A613C1912AB7F7C"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonsteel_ice_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Ice Dragonsteel Tools"
+			x: 14.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["6885CF8436A1F4B9"]
+			id: "7546CDBE0320687E"
+			rewards: [{
+				count: 2
+				id: "20A2A089FD4925D7"
+				item: "iceandfire:dragonsteel_lightning_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Lightning Dragonsteel tools strike nearby enemies with chain lightning. Handle with care."
+			tasks: [
+				{
+					id: "2A6EF540FB375085"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonsteel_lightning_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2878999CB1F8B66B"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonsteel_lightning_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Lightning Dragonsteel Tools"
+			x: 16.0d
+			y: 9.0d
+		}
+		{
+			id: "55A5F0F6D2F98986"
+			rewards: [{
+				count: 2
+				id: "2FA7BCB464CE7144"
+				item: "iceandfire:dragonsteel_fire_ingot"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.2d
+			subtitle: "Fire Dragonsteel armour makes you nearly immune to flames. The Nether becomes a holiday."
+			tasks: [
+				{
+					id: "39FC25DE7692F60B"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonsteel_fire_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7C64064E670C15B3"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonsteel_fire_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Fire Dragonsteel Armour"
+			x: 18.0d
+			y: 9.0d
+		}
+		{
+			id: "7E5752E2EACDB02D"
+			rewards: [{
+				count: 2
+				id: "675F26BBACF8501F"
+				item: "iceandfire:dragonsteel_ice_ingot"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.2d
+			subtitle: "Ice Dragonsteel armour protects against freezing and reflects part of the damage you take."
+			tasks: [
+				{
+					id: "7A6CF36B9CC19522"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonsteel_ice_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7DC11C4AFB70C45A"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonsteel_ice_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Ice Dragonsteel Armour"
+			x: 20.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["6885CF8436A1F4B9"]
+			id: "45B93404BFD39241"
+			rewards: [{
+				count: 2
+				id: "4A784729CFE130F7"
+				item: "iceandfire:dragonsteel_lightning_ingot"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "The finest armour in Ice and Fire. It crackles with stored lightning."
+			tasks: [
+				{
+					id: "2103178353E9611B"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonsteel_lightning_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0F2C18F9B8EF29AD"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonsteel_lightning_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Lightning Dragonsteel Armour"
+			x: 22.0d
+			y: 9.0d
+		}
+		{
+			id: "2C920DF446774BEC"
+			rewards: [{
+				count: 4
+				id: "6F1E39E1FF6CE0DC"
+				item: "iceandfire:dragonforge_ice_brick"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Ice Dragonforge uses an ice dragon's breath. Build it in a frozen place and lure a dragon."
+			tasks: [{
+				id: "2C5AF7D57DDE0E1D"
+				item: "iceandfire:dragonforge_ice_core"
+				type: "item"
+			}]
+			title: "Ice Dragonforge"
+			x: 24.0d
+			y: 9.0d
+		}
+		{
+			id: "4C9E29472702EB16"
+			rewards: [{
+				count: 4
+				id: "7B7BB36AD31DAE4E"
+				item: "iceandfire:dragonforge_lightning_brick"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Lightning Dragonforge needs a lightning dragon. The hardest multiblock in the mod to power."
+			tasks: [{
+				id: "36004CC8E65D83C9"
+				item: "iceandfire:dragonforge_lightning_core"
+				type: "item"
+			}]
+			title: "Lightning Dragonforge"
+			x: 26.0d
+			y: 9.0d
+		}
+		{
+			id: "742700C2160C91C2"
+			rewards: [{
+				id: "415B4C14C6CF770A"
+				item: "iceandfire:dragonarmor_dragonsteel_fire_head"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.3d
+			subtitle: "Dragonsteel armour turns your dragon into a flying fortress. Craft all four pieces."
+			tasks: [{
+				id: "2C780D48B54A6F64"
+				item: "iceandfire:dragonarmor_dragonsteel_fire_body"
+				type: "item"
+			}]
+			title: "Fire Dragon Armour"
+			x: 28.0d
+			y: 9.0d
+		}
+		{
+			id: "2E56B2DF791F20CB"
+			rewards: [{
+				id: "07E78996EA553B61"
+				item: "iceandfire:dragonarmor_dragonsteel_ice_head"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.3d
+			subtitle: "Ice Dragonsteel armour gives your mount incredible defence and a frozen aura."
+			tasks: [{
+				id: "0882C6BAC8FDCC56"
+				item: "iceandfire:dragonarmor_dragonsteel_ice_body"
+				type: "item"
+			}]
+			title: "Ice Dragon Armour"
+			x: 30.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["6885CF8436A1F4B9"]
+			id: "11BCABD36911F98F"
+			rewards: [{
+				id: "0C0694D50C26D432"
+				item: "iceandfire:dragonarmor_dragonsteel_lightning_head"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.3d
+			subtitle: "The ultimate dragon armour. Only a rider with lightning dragonsteel can craft it."
+			tasks: [{
+				id: "33B6EEB8D5753C83"
+				item: "iceandfire:dragonarmor_dragonsteel_lightning_body"
+				type: "item"
+			}]
+			title: "Lightning Dragon Armour"
+			x: 32.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["10B16C4819174172"]
+			id: "231AFC517B15F37C"
+			rewards: [{
+				count: 4
+				id: "5E759C06F3F1822F"
+				item: "minecraft:copper_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Copper tools are a small upgrade over stone. Cheap enough to lose in a dragon fight."
+			tasks: [
+				{
+					id: "4B47712F05B4CA79"
+					item: {
+						Count: 1
+						id: "iceandfire:copper_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6C96FFFB9130C04F"
+					item: {
+						Count: 1
+						id: "iceandfire:copper_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Copper Tools"
+			x: -4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["10B16C4819174172"]
+			id: "167E42B6DD1A622B"
+			rewards: [{
+				count: 4
+				id: "20E66DC94DEB17D6"
+				item: "minecraft:copper_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Copper armour is the first real protection in the mod. It looks good and costs little."
+			tasks: [{
+				id: "7ADB4F0108A6782F"
+				item: {
+					Count: 1
+					id: "iceandfire:armor_copper_metal_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Copper Armour"
+			x: -2.0d
+			y: -4.5d
+		}
+		{
+			id: "621283CC9A6C6A21"
+			rewards: [{
+				count: 4
+				id: "678DEEC9EB9156F9"
+				item: "iceandfire:silver_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Silver weapons are especially effective against the undead. The sword is worth carrying at night."
+			tasks: [
+				{
+					id: "67DBFD5587D76FC0"
+					item: {
+						Count: 1
+						id: "iceandfire:silver_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3F4F28355EF4870E"
+					item: {
+						Count: 1
+						id: "iceandfire:silver_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Silver Tools"
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			id: "19F029EB237D1D1E"
+			rewards: [{
+				count: 4
+				id: "2AF97CB7894A82F1"
+				item: "iceandfire:silver_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Silver armour is light and protective. It also looks far too expensive for a cave expedition."
+			tasks: [{
+				id: "474F2796A04764CC"
+				item: {
+					Count: 1
+					id: "iceandfire:armor_silver_metal_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Silver Armour"
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			id: "479D234A6F145C08"
+			rewards: [{
+				count: 2
+				id: "561D29186056BAD8"
+				item: "iceandfire:silver_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A compact way to store silver. Nine ingots make a block, and a block makes nine ingots."
+			tasks: [{
+				id: "6D2DF412E0A1E1F1"
+				item: "iceandfire:silver_block"
+				type: "item"
+			}]
+			title: "Silver Block"
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			id: "43374F868A5DDA33"
+			rewards: [{
+				count: 2
+				id: "5429DA3A7CAD45C7"
+				item: "iceandfire:sapphire_gem"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Sapphire Blocks are decorative and compact storage. A blue beacon for your base."
+			tasks: [{
+				id: "5CB66FC6F8E1BE94"
+				item: "iceandfire:sapphire_block"
+				type: "item"
+			}]
+			title: "Sapphire Block"
+			x: 6.0d
+			y: -4.5d
+		}
+		{
+			id: "12FE8187449C1953"
+			rewards: [{
+				count: 2
+				id: "2ABA5FDAD2B15B46"
+				item: "iceandfire:sapphire_gem"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Sapphire armour sits between iron and diamond. A solid choice before dragonbone."
+			tasks: [{
+				id: "3FF1DD609F2B03B4"
+				item: {
+					Count: 1
+					id: "iceandfire:armor_sapphire_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Sapphire Armour"
+			x: 8.0d
+			y: -4.5d
+		}
+		{
+			id: "6B6F7188FE7FE105"
+			title: "Amethyst Dragon Scales"
+			subtitle: "Collect four scales from amethyst lightning dragons. Ordinary geodes will not help."
+			x: 10.0d
+			y: -4.5d
+			shape: "square"
+			tasks: [
+				{
+					id: "0B8E04F45CA43251"
+					type: "item"
+					item: "iceandfire:dragonscales_amythest"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "64950BFF3DE02B2C"
+					type: "item"
+					item: "minecraft:amethyst_shard"
+					count: 8
+				}
+				{
+					id: "6206EEEF68AC7C15"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "079921AF2743D0B6"
+			title: "Amethyst Armour"
+			subtitle: "Make a chestplate from the scales of an amethyst lightning dragon."
+			x: 12.0d
+			y: -4.5d
+			dependencies: ["6B6F7188FE7FE105"]
+			shape: "square"
+			tasks: [
+				{
+					id: "427024DE15B77AFC"
+					type: "item"
+					item: "iceandfire:armor_amythest_chestplate"
+				}
+			]
+			rewards: [
+				{
+					id: "19011939164DDA60"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+				{
+					id: "614484450A52AC84"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+		}
+		{
+			id: "453B98CEBAAE74D4"
+			title: "Chains"
+			subtitle: "Make a chain to tether a creature."
+			x: 14.0d
+			y: -4.5d
+			shape: "square"
+			tasks: [
+				{
+					id: "6C884BC331E3C637"
+					type: "item"
+					item: "iceandfire:chain"
+				}
+			]
+			rewards: [
+				{
+					id: "0FCE9CC25AB55C85"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "5EAE7FB841432C8B"
+			rewards: [{
+				count: 2
+				id: "3A0D2EAB9A5C8FC6"
+				item: "iceandfire:chain"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Sticky Chains hold a dragon in place. Essential when taming something that wants to eat you."
+			tasks: [{
+				count: 2L
+				id: "5076BCCCA92CD85A"
+				item: { Count: 2, id: "iceandfire:chain_sticky" }
+				type: "item"
+			}]
+			title: "Sticky Chains"
+			x: 16.0d
+			y: -4.5d
+		}
+		{
+			id: "16C02C0EE9FD3782"
+			rewards: [{
+				count: 4
+				id: "4F23754974BF0B7F"
+				item: "minecraft:white_wool"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Sirens sing and dragons roar. Earplugs block the effects and save your sanity."
+			tasks: [{
+				id: "4E0F1B0C1C7CAFD8"
+				item: {
+					Count: 1
+					id: "iceandfire:earplugs"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Earplugs"
+			x: 18.0d
+			y: -4.5d
+		}
+		{
+			id: "25AD66C1C0FC8C28"
+			rewards: [{
+				count: 4
+				id: "454908A373D73F0C"
+				item: "minecraft:leather"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A blindfold protects you from a gorgon's gaze. You cannot hit what you cannot see - but you will not turn to stone."
+			tasks: [{
+				id: "3D3C8BD5F60A19DC"
+				item: {
+					Count: 1
+					id: "iceandfire:blindfold"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Blindfold"
+			x: 20.0d
+			y: -4.5d
+		}
+		{
+			id: "70E3A3ACDAB5CEEE"
+			rewards: [{
+				count: 4
+				id: "78AF9F35FB14F372"
+				item: "minecraft:string"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The Fishing Spear catches fish and small sea creatures. It also works as a weak weapon."
+			tasks: [{
+				id: "570470EE0892B485"
+				item: {
+					Count: 1
+					id: "iceandfire:fishing_spear"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Fishing Spear"
+			x: 22.0d
+			y: -4.5d
+		}
+		{
+			id: "79C5903FF3F190BA"
+			rewards: [{
+				count: 8
+				id: "52CEE3D603259ABF"
+				item: "minecraft:stone"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A gorgon turns her victims into statues. This one is a warning - or a decoration."
+			tasks: [{
+				id: "3396AE51E3EB29C2"
+				item: "iceandfire:stone_statue"
+				type: "item"
+			}]
+			title: "Stone Statue"
+			x: 24.0d
+			y: -4.5d
+		}
+		{
+			id: "28B646A8A7B99391"
+			rewards: [{
+				count: 4
+				id: "26A42195E82F8A69"
+				item: "iceandfire:dragonscales_red"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Dragon scale armour comes in twelve colours. Fire, ice and lightning are the classic three."
+			tasks: [
+				{
+					id: "44B454E932588254"
+					item: {
+						Count: 1
+						id: "iceandfire:armor_red_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3D54D0098157497A"
+					item: {
+						Count: 1
+						id: "iceandfire:armor_blue_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1A06AA1D14189222"
+					item: {
+						Count: 1
+						id: "iceandfire:armor_electric_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Colourful Scales"
+			x: 26.0d
+			y: -4.5d
+		}
+		{
+			id: "398CDDFB220E98AF"
+			rewards: [{
+				id: "1714607D25411D8B"
+				item: "iceandfire:hippogryph_talon"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Hippogryph eggs are found in mountain nests. Place one and keep an eye on it."
+			tasks: [{
+				id: "4A7FDA6A39FA6D17"
+				item: "iceandfire:hippogryph_egg"
+				type: "item"
+			}]
+			title: "Hippogryph Egg"
+			x: -4.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["398CDDFB220E98AF"]
+			id: "606FB75485D03102"
+			rewards: [{
+				id: "399E62FE85E126E2"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Drop rabbit feet near a hippogryph until it trusts you. Then saddle it and fly."
+			tasks: [{
+				advancement: "iceandfire:iceandfire/tame_hippogryph"
+				criterion: ""
+				id: "46D0DB90815FFB6F"
+				type: "advancement"
+			}]
+			title: "Buck Beak"
+			x: -2.0d
+			y: -9.0d
+		}
+		{
+			id: "67C4B629E72DBF46"
+			rewards: [{
+				count: 2
+				id: "5C6142286BE2A4C0"
+				item: "iceandfire:hippogryph_talon"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Talon is light and sharp. It makes the Hippogryph Sword and other flying gear."
+			tasks: [{
+				count: 4L
+				id: "4F77BB63E7F86C92"
+				item: { Count: 4, id: "iceandfire:hippogryph_talon" }
+				type: "item"
+			}]
+			title: "Hippogryph Talon"
+			x: 0.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["67C4B629E72DBF46"]
+			id: "6F67CBF0548026AE"
+			rewards: [{
+				count: 2
+				id: "0F485E357168A179"
+				item: "iceandfire:hippogryph_talon"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.2d
+			subtitle: "The Hippogryph Sword is fast and light. It is made for fighting from the back of a mount."
+			tasks: [{
+				id: "20102FB6AD185732"
+				item: {
+					Count: 1
+					id: "iceandfire:hippogryph_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Hippogryph Sword"
+			x: 2.0d
+			y: -9.0d
+		}
+		{
+			id: "67BF7194622DE81C"
+			rewards: [{
+				count: 4
+				id: "11B86D3A7C8DC26D"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Hippogryph armour protects your mount. Diamond is the best tier available."
+			tasks: [{
+				id: "48F0E43581FCF07B"
+				item: "iceandfire:diamond_hippogryph_armor"
+				type: "item"
+			}]
+			title: "Hippogryph Armour"
+			x: 4.0d
+			y: -9.0d
+		}
+		{
+			id: "30C3B75742183581"
+			rewards: [
+				{
+					id: "0BE83BB28A8CED78"
+					item: {
+						Count: 1
+						id: "iceandfire:gorgon_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "27FC89A4686D1CE5"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "A gorgon turns anything that meets her eyes to stone. Wear a blindfold or attack from behind."
+			tasks: [{
+				entity: "iceandfire:gorgon"
+				id: "3D5DF08668EECE3A"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Gorgon"
+			x: 6.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["30C3B75742183581"]
+			id: "4678B0E8E4638E85"
+			rewards: [{
+				id: "27C6ADF8336359DE"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "The Gorgon Head turns anything you look at to stone. A weapon, a trophy and a terrible idea."
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/gorgon_head"
+					criterion: ""
+					id: "4074168BEACD9A72"
+					type: "advancement"
+				}
+				{
+					id: "22C4F2B7CF87C972"
+					item: {
+						Count: 1
+						id: "iceandfire:gorgon_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Clash of the Titans"
+			x: 8.0d
+			y: -9.0d
+		}
+		{
+			id: "6CADB4239F362FEB"
+			rewards: [{
+				count: 2
+				id: "122BBF22DEA77E3B"
+				item: "iceandfire:pixie_dust"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Pixies are tiny, fast and annoying. They drop dust and wings - and they hold grudges."
+			tasks: [{
+				entity: "iceandfire:pixie"
+				id: "5A4DD2136E827ED5"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Pixies"
+			x: 10.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["6CADB4239F362FEB"]
+			id: "134912481B422B1E"
+			rewards: [{
+				count: 4
+				id: "383A1FF504147390"
+				item: "iceandfire:pixie_dust"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Pixie Dust is the base of pixie magic. It makes wands, jars and ambrosia."
+			tasks: [{
+				count: 8L
+				id: "2B56A049631CA512"
+				item: { Count: 8, id: "iceandfire:pixie_dust" }
+				type: "item"
+			}]
+			title: "Pixie Dust"
+			x: 12.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["6CADB4239F362FEB"]
+			id: "166F54B91FF75216"
+			rewards: [{
+				count: 4
+				id: "5B4A005E9F4C3D99"
+				item: "iceandfire:pixie_dust"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Pixie Wings are delicate and rare. Handle them gently - they are used in the best wands."
+			tasks: [{
+				count: 2L
+				id: "55AEAA2ACA1B97BF"
+				item: { Count: 2, id: "iceandfire:pixie_wings" }
+				type: "item"
+			}]
+			title: "Pixie Wings"
+			x: 14.0d
+			y: -9.0d
+		}
+		{
+			id: "4DC447493A356F6B"
+			rewards: [{
+				count: 8
+				id: "7DBD5BCE1E629CD8"
+				item: "minecraft:glass"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Trap a pixie in a jar and it produces dust forever. Cruel, efficient and very magical."
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/jar_pixie"
+					criterion: ""
+					id: "5A36DE83C601809B"
+					type: "advancement"
+				}
+				{
+					id: "19E53D86E3463B50"
+					item: "iceandfire:pixie_jar_empty"
+					type: "item"
+				}
+			]
+			title: "Pixie Jar"
+			x: 16.0d
+			y: -9.0d
+		}
+		{
+			id: "5E0F229F91F25E8B"
+			rewards: [{
+				id: "715639912ED2230E"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "The Pixie Wand fires a burst of magic. One of the strangest weapons in the mod."
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/pixie_wand"
+					criterion: ""
+					id: "2D64C0BE3EBDAC36"
+					type: "advancement"
+				}
+				{
+					id: "4CF4E9321E56AEDC"
+					item: {
+						Count: 1
+						id: "iceandfire:pixie_wand"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Pixie Wand"
+			x: 18.0d
+			y: -9.0d
+		}
+		{
+			id: "317AB199C66652EE"
+			rewards: [{
+				count: 2
+				id: "3101E9E1628FC543"
+				item: "iceandfire:pixie_dust"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A Pixie House gives pixies somewhere to live. Build a little village and they stop stealing your items."
+			tasks: [{
+				id: "68D598F9FCF30C76"
+				item: "iceandfire:pixie_house_oak"
+				type: "item"
+			}]
+			title: "Pixie House"
+			x: 20.0d
+			y: -9.0d
+		}
+		{
+			id: "6B2DAA8CCDDFF175"
+			rewards: [{
+				id: "67DE65BD71355FCC"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Ambrosia is the food of the gods. It heals, satisfies and tastes like pure magic."
+			tasks: [{
+				id: "4A17DF104FB11129"
+				item: "iceandfire:ambrosia"
+				type: "item"
+			}]
+			title: "Ambrosia"
+			x: 22.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["6CADB4239F362FEB"]
+			id: "44D9540350B03705"
+			rewards: [{
+				id: "3001C192536311C6"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "square"
+			subtitle: "Drop cake near a pixie until it befriends you. A loyal pixie brings gifts instead of stealing them."
+			tasks: [{
+				advancement: "iceandfire:iceandfire/tame_pixie"
+				criterion: ""
+				id: "5D4BBD7BC95EF500"
+				type: "advancement"
+			}]
+			title: "Here Comes Your Man"
+			x: 24.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["6CADB4239F362FEB"]
+			id: "7C4047C8A3613CBC"
+			shape: "square"
+			subtitle: "A blue album with a very strange cover. The pixies seem to like it."
+			tasks: [{
+				id: "6FDF4423C8142B56"
+				item: "iceandfire:weezer_blue_album"
+				type: "item"
+			}]
+			title: "Weezer"
+			x: 26.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["6CADB4239F362FEB"]
+			id: "666A55D7541F3DF2"
+			rewards: [{
+				count: 2
+				id: "1B90C4655CC47CAE"
+				item: "iceandfire:cannoli"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A sweet pastry from the old country. Eat it before a pixie does."
+			tasks: [{
+				id: "42DC2D8A979F8916"
+				item: "iceandfire:cannoli"
+				type: "item"
+			}]
+			title: "Cannoli"
+			x: 28.0d
+			y: -9.0d
+		}
+		{
+			id: "59B3B0985EAC8DAF"
+			rewards: [
+				{
+					id: "0D58A566351DBF60"
+					item: {
+						Count: 1
+						id: "iceandfire:cyclops_eye"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "229BE909DAA455F6"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "Cyclopes herd sheep and throw boulders. Their eye is a powerful magical component."
+			tasks: [
+				{
+					entity: "iceandfire:cyclops"
+					id: "77562E1146094B41"
+					type: "kill"
+					value: 1L
+				}
+				{
+					advancement: "iceandfire:iceandfire/kill_cyclops"
+					criterion: ""
+					id: "1AA7EB9A42C7E08B"
+					type: "advancement"
+				}
+			]
+			title: "Cyclops"
+			x: -4.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["59B3B0985EAC8DAF"]
+			id: "6F4E299DB730E671"
+			rewards: [{
+				id: "6C1F4BD103B7DDBF"
+				item: {
+					Count: 1
+					id: "iceandfire:cyclops_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A cyclops eye sees through deception. It is used in scrying and giant-themed recipes."
+			tasks: [{
+				id: "1188B5D4BB96C245"
+				item: {
+					Count: 1
+					id: "iceandfire:cyclops_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Cyclops Eye"
+			x: -2.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["59B3B0985EAC8DAF"]
+			id: "5326054F614A2D98"
+			shape: "square"
+			subtitle: "A skull the size of a house. Place it above your gate and hope the neighbours are impressed."
+			tasks: [{
+				id: "487E3369681402B0"
+				item: "iceandfire:cyclops_skull"
+				type: "item"
+			}]
+			title: "Cyclops Skull"
+			x: 0.0d
+			y: -13.5d
+		}
+		{
+			id: "27AEF3B61BD7EFBB"
+			rewards: [
+				{
+					id: "485ED25BFDD8B6E1"
+					item: "iceandfire:siren_tear"
+					type: "item"
+				}
+				{
+					id: "707BCC07A94936A2"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "Sirens charm sailors into the water. Earplugs or a strong will are the only defence."
+			tasks: [
+				{
+					entity: "iceandfire:siren"
+					id: "6EF092217AC7D258"
+					type: "kill"
+					value: 1L
+				}
+				{
+					advancement: "iceandfire:iceandfire/kill_siren"
+					criterion: ""
+					id: "4801A9125A1B99C3"
+					type: "advancement"
+				}
+			]
+			title: "Siren"
+			x: 2.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["27AEF3B61BD7EFBB"]
+			id: "104C32D8C8847C8A"
+			rewards: [{
+				id: "04DD3B63FBB68151"
+				item: "iceandfire:siren_tear"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A siren's tear holds a fragment of her song. It is used in charms and water magic."
+			tasks: [{
+				count: 2L
+				id: "0227B9A49D2ECBAA"
+				item: { Count: 2, id: "iceandfire:siren_tear" }
+				type: "item"
+			}]
+			title: "Siren Tear"
+			x: 4.0d
+			y: -13.5d
+		}
+		{
+			id: "0648202008C57B1A"
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Siren Flute plays a song that charms nearby creatures. Do not play it near your own pets."
+			tasks: [{
+				id: "3EC2FA00FD4176A0"
+				item: {
+					Count: 1
+					id: "iceandfire:siren_flute"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Siren Flute"
+			x: 6.0d
+			y: -13.5d
+		}
+		{
+			id: "7B521013C15856AE"
+			rewards: [
+				{
+					id: "1208D30E1B49B7F7"
+					item: "iceandfire:hippocampus_fin"
+					type: "item"
+				}
+				{
+					id: "155431E0BC3342B4"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "Feed a hippocampus kelp to tame it. Then ride it across the ocean faster than any boat."
+			tasks: [{
+				advancement: "iceandfire:iceandfire/tame_hippocampus"
+				criterion: ""
+				id: "3029BE584FE529A0"
+				type: "advancement"
+			}]
+			title: "Hippocampus"
+			x: 8.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["7B521013C15856AE"]
+			id: "43B61D1B437B298E"
+			rewards: [{
+				id: "448AE30BB228830A"
+				item: "iceandfire:hippocampus_fin"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A shimmering fin. It is the main ingredient of the Hippocampus Slapper."
+			tasks: [{
+				count: 2L
+				id: "2EF85F97506BFCF8"
+				item: { Count: 2, id: "iceandfire:hippocampus_fin" }
+				type: "item"
+			}]
+			title: "Hippocampus Fin"
+			x: 10.0d
+			y: -13.5d
+		}
+		{
+			id: "62BBAB240F3B9FB9"
+			rewards: [{
+				count: 2
+				id: "57912A231F2B4FF4"
+				item: "iceandfire:hippocampus_fin"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.2d
+			subtitle: "The Slapper hits like a wave. It is absurd, effective and very satisfying."
+			tasks: [{
+				id: "0A9C52BBFFC83048"
+				item: {
+					Count: 1
+					id: "iceandfire:hippocampus_slapper"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Hippocampus Slapper"
+			x: 12.0d
+			y: -13.5d
+		}
+		{
+			id: "6EA28E6C5815EDFB"
+			rewards: [{
+				id: "3989CB4A3F0BFE50"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "The Tide Trident is the weapon of the sea. Throw it and it returns, leaving a trail of water."
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/use_tide_trident"
+					criterion: ""
+					id: "20D4ED0E78863673"
+					type: "advancement"
+				}
+				{
+					id: "414807ACB9C70A2D"
+					item: {
+						Count: 1
+						id: "iceandfire:tide_trident"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Tide Trident"
+			x: 14.0d
+			y: -13.5d
+		}
+		{
+			id: "68BFD44E181FCD67"
+			rewards: [
+				{
+					id: "0220A2941D64D664"
+					item: "iceandfire:sea_serpent_fang"
+					type: "item"
+				}
+				{
+					id: "5659966F1F7FCAE4"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Sea serpents patrol the deep ocean. Fight them from a boat - or become fish food."
+			tasks: [
+				{
+					entity: "iceandfire:sea_serpent"
+					id: "72B4C5B4AF547B1D"
+					type: "kill"
+					value: 1L
+				}
+				{
+					advancement: "iceandfire:iceandfire/kill_sea_serpent"
+					criterion: ""
+					id: "7CD9ECBE63BA1819"
+					type: "advancement"
+				}
+			]
+			title: "Sea Serpent"
+			x: 16.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["68BFD44E181FCD67"]
+			id: "60A7E132B0598C57"
+			rewards: [{
+				id: "059CF1494334F2CD"
+				item: "iceandfire:sea_serpent_fang"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A fang longer than a sword. Serpent gear is light, fast and made for the water."
+			tasks: [{
+				count: 2L
+				id: "65FA1E0C396B17D0"
+				item: { Count: 2, id: "iceandfire:sea_serpent_fang" }
+				type: "item"
+			}]
+			title: "Sea Serpent Fang"
+			x: 18.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["60A7E132B0598C57"]
+			id: "68EA0D2F5311B253"
+			rewards: [{
+				id: "1C5359B6E93499A3"
+				item: "iceandfire:sea_serpent_fang"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Serpent arrows fly straight underwater. The only reliable ranged weapon beneath the waves."
+			tasks: [{
+				count: 8L
+				id: "441B15C6136BBFBD"
+				item: { Count: 8, id: "iceandfire:sea_serpent_arrow" }
+				type: "item"
+			}]
+			title: "Sea Serpent Arrow"
+			x: -4.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["68BFD44E181FCD67"]
+			id: "0914B0C675510F6B"
+			rewards: [{
+				count: 4
+				id: "64155DA9AC01D700"
+				item: "iceandfire:sea_serpent_scales_blue"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Sea serpent scales come in seven colours. Each one makes a different Tide armour set."
+			tasks: [{
+				count: 8L
+				id: "54D801727662F2FD"
+				item: { Count: 8, id: "iceandfire:sea_serpent_scales_blue" }
+				type: "item"
+			}]
+			title: "Blue Scales"
+			x: -2.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["68BFD44E181FCD67"]
+			id: "72879B75D08F7E72"
+			rewards: [{
+				count: 4
+				id: "4A0BC9957D117E06"
+				item: "iceandfire:sea_serpent_scales_red"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				count: 8L
+				id: "4F9E749998352AAA"
+				item: { Count: 8, id: "iceandfire:sea_serpent_scales_red" }
+				type: "item"
+			}]
+			title: "Red Scales"
+			x: 0.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["68BFD44E181FCD67"]
+			id: "5B79859E4D3299A9"
+			rewards: [{
+				count: 4
+				id: "1DE1662DC08DD2BF"
+				item: "iceandfire:sea_serpent_scales_teal"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				count: 8L
+				id: "23EDFEAB0BF87106"
+				item: { Count: 8, id: "iceandfire:sea_serpent_scales_teal" }
+				type: "item"
+			}]
+			title: "Teal Scales"
+			x: 2.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["68BFD44E181FCD67"]
+			id: "1B4F543A7CF2AAF9"
+			rewards: [{
+				count: 4
+				id: "30DE5BD80E1AAFA5"
+				item: "iceandfire:sea_serpent_scales_green"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				count: 8L
+				id: "0CF698222ED31FF8"
+				item: { Count: 8, id: "iceandfire:sea_serpent_scales_green" }
+				type: "item"
+			}]
+			title: "Green Scales"
+			x: 4.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["68BFD44E181FCD67"]
+			id: "737219AAD29DBB8D"
+			rewards: [{
+				count: 4
+				id: "6F4376EFEF7CFF11"
+				item: "iceandfire:sea_serpent_scales_purple"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				count: 8L
+				id: "434A5692A0D177CE"
+				item: { Count: 8, id: "iceandfire:sea_serpent_scales_purple" }
+				type: "item"
+			}]
+			title: "Purple Scales"
+			x: 6.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["68BFD44E181FCD67"]
+			id: "71F88FB0BAD2743A"
+			rewards: [{
+				count: 4
+				id: "11896F49FD577EEF"
+				item: "iceandfire:sea_serpent_scales_bronze"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				count: 8L
+				id: "03551158AD170549"
+				item: { Count: 8, id: "iceandfire:sea_serpent_scales_bronze" }
+				type: "item"
+			}]
+			title: "Bronze Scales"
+			x: 8.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["68BFD44E181FCD67"]
+			id: "3187C5CBCBD89023"
+			rewards: [{
+				count: 4
+				id: "5F8D91FE78A56772"
+				item: "iceandfire:sea_serpent_scales_deepblue"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				count: 8L
+				id: "6F50CC4DB34E38EB"
+				item: { Count: 8, id: "iceandfire:sea_serpent_scales_deepblue" }
+				type: "item"
+			}]
+			title: "Deep Blue Scales"
+			x: 10.0d
+			y: -15.0d
+		}
+		{
+			id: "3627223FFDC00E2F"
+			rewards: [{
+				count: 4
+				id: "0D8971F33FA9740B"
+				item: "iceandfire:sea_serpent_scales_blue"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Scale Blocks are the building material of the sea. They shimmer in the light."
+			tasks: [{
+				id: "394928AA88D69ED9"
+				item: "iceandfire:sea_serpent_scale_block_blue"
+				type: "item"
+			}]
+			title: "Scale Block"
+			x: 12.0d
+			y: -15.0d
+		}
+		{
+			id: "16049073CD5861D2"
+			rewards: [
+				{
+					id: "7FD4ABD16DB01288"
+					item: "iceandfire:deathworm_chitin_red"
+					type: "item"
+				}
+				{
+					id: "5B96ABD17D0993D1"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Deathworms swim through desert sand. They love TNT - use it to bring them to the surface."
+			tasks: [
+				{
+					entity: "iceandfire:deathworm"
+					id: "695AF6881B696543"
+					type: "kill"
+					value: 1L
+				}
+				{
+					advancement: "iceandfire:iceandfire/kill_deathworm"
+					criterion: ""
+					id: "65C3D341BA2B6D18"
+					type: "advancement"
+				}
+			]
+			title: "Deathworm"
+			x: -4.0d
+			y: -18.0d
+		}
+		{
+			id: "394485CC05373C86"
+			rewards: [{
+				count: 2
+				id: "399F01442AF9EC12"
+				item: "iceandfire:deathworm_chitin_red"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Deathworm chitin comes in red, white and yellow. It is light, strong and slightly alive."
+			tasks: [{
+				count: 4L
+				id: "2848BFA3B274230F"
+				item: { Count: 4, id: "iceandfire:deathworm_chitin_red" }
+				type: "item"
+			}]
+			title: "Red Chitin"
+			x: -2.0d
+			y: -18.0d
+		}
+		{
+			id: "4DC548C4A7990D6B"
+			rewards: [{
+				count: 2
+				id: "5F956A68F3AEE7FB"
+				item: "iceandfire:deathworm_chitin_white"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				count: 4L
+				id: "6EAF5EF750E9B9AA"
+				item: { Count: 4, id: "iceandfire:deathworm_chitin_white" }
+				type: "item"
+			}]
+			title: "White Chitin"
+			x: 0.0d
+			y: -18.0d
+		}
+		{
+			id: "6233AD46FFFC0350"
+			rewards: [{
+				count: 2
+				id: "4BEC2AF14FCD246E"
+				item: "iceandfire:deathworm_chitin_yellow"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				count: 4L
+				id: "51511CF76293FCA7"
+				item: { Count: 4, id: "iceandfire:deathworm_chitin_yellow" }
+				type: "item"
+			}]
+			title: "Yellow Chitin"
+			x: 2.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["394485CC05373C86"]
+			id: "7F349FEB576CF0FD"
+			rewards: [{
+				count: 2
+				id: "481822581B624356"
+				item: "iceandfire:deathworm_chitin_red"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.2d
+			subtitle: "A gauntlet made from a deathworm's mandibles. It hits like a sandstorm."
+			tasks: [{
+				id: "3E7F7F610D17E5B9"
+				item: {
+					Count: 1
+					id: "iceandfire:deathworm_gauntlet_red"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Deathworm Gauntlet"
+			x: 4.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["394485CC05373C86"]
+			id: "56287CB45DDB7004"
+			rewards: [{
+				count: 2
+				id: "5A131F8214136BB8"
+				item: "iceandfire:deathworm_chitin_red"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "302448EE5923AC0D"
+				item: {
+					Count: 1
+					id: "iceandfire:deathworm_red_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Red Deathworm Armour"
+			x: 6.0d
+			y: -18.0d
+		}
+		{
+			id: "65DD7DA8BE782858"
+			rewards: [{
+				count: 2
+				id: "1A9D029F6C34049F"
+				item: "iceandfire:deathworm_chitin_white"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "37B2CB6236603FE8"
+				item: {
+					Count: 1
+					id: "iceandfire:deathworm_white_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "White Deathworm Armour"
+			x: 8.0d
+			y: -18.0d
+		}
+		{
+			id: "3F2C82C1759F8B58"
+			rewards: [{
+				count: 2
+				id: "625953361BFB3B5A"
+				item: "iceandfire:deathworm_chitin_yellow"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "1BDEE506AE98F4D0"
+				item: {
+					Count: 1
+					id: "iceandfire:deathworm_yellow_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Yellow Deathworm Armour"
+			x: 10.0d
+			y: -18.0d
+		}
+		{
+			id: "54DFDB5C467BE0EC"
+			rewards: [{
+				id: "10CF86293667742E"
+				item: "iceandfire:deathworm_tounge"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A tongue covered in hooks. It is used in the most unsettling recipes in the mod."
+			tasks: [{
+				id: "69B3EE40D07C430C"
+				item: "iceandfire:deathworm_tounge"
+				type: "item"
+			}]
+			title: "Deathworm Tongue"
+			x: 12.0d
+			y: -18.0d
+		}
+		{
+			id: "0CD04EF12C8F0761"
+			rewards: [{
+				id: "50723E76EC9B7168"
+				item: "iceandfire:deathworm_egg"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "A deathworm egg can be hatched and raised. It is exactly as bad an idea as it sounds."
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/deathworm_egg"
+					criterion: ""
+					id: "2EBC940645203806"
+					type: "advancement"
+				}
+				{
+					id: "0F6A71D5D67E7D60"
+					item: "iceandfire:deathworm_egg"
+					type: "item"
+				}
+			]
+			title: "Deathworm Egg"
+			x: 14.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["0CD04EF12C8F0761"]
+			id: "73CB9DFF9862D6C7"
+			rewards: [{
+				id: "72D6A5F64D390546"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "The egg of a giant deathworm. Keep it far from your base and far from your pets."
+			tasks: [{
+				id: "3897EB728363D964"
+				item: "iceandfire:deathworm_egg_giant"
+				type: "item"
+			}]
+			title: "Giant Deathworm Egg"
+			x: 16.0d
+			y: -18.0d
+		}
+		{
+			id: "7E3A176D8969F67B"
+			rewards: [
+				{
+					id: "62A291AB02609E92"
+					item: "iceandfire:cockatrice_eye"
+					type: "item"
+				}
+				{
+					id: "738EE2637CBD1DFD"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "A cockatrice turns living things to stone with a look. Fight it with a blindfold or from range."
+			tasks: [{
+				entity: "iceandfire:cockatrice"
+				id: "773764DFD3C53B7D"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Cockatrice"
+			x: 18.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["7E3A176D8969F67B"]
+			id: "35F20809F0768091"
+			rewards: [{
+				id: "51E8E61EB733525B"
+				item: "iceandfire:cockatrice_eye"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The eye still moves after death. It is the core of the Cockatrice Scepter."
+			tasks: [{
+				count: 2L
+				id: "33FEEE7D6251C97E"
+				item: { Count: 2, id: "iceandfire:cockatrice_eye" }
+				type: "item"
+			}]
+			title: "Cockatrice Eye"
+			x: -4.0d
+			y: -19.5d
+		}
+		{
+			dependencies: ["35F20809F0768091"]
+			id: "207FBAFB39B2E32B"
+			rewards: [{
+				id: "33A0CC80FB9F7127"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "The Scepter fires a petrifying gaze. Turn your enemies into garden decorations."
+			tasks: [{
+				id: "1329CDA11C5928EF"
+				item: {
+					Count: 1
+					id: "iceandfire:cockatrice_scepter"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Cockatrice Scepter"
+			x: -2.0d
+			y: -19.5d
+		}
+		{
+			dependencies: ["7E3A176D8969F67B"]
+			id: "335FA451683A651A"
+			rewards: [{
+				id: "63CE8315FF40F254"
+				item: "iceandfire:rotten_egg"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A rotten egg smells like a swamp and works like a grenade. Throw it at something you dislike."
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/rotten_egg"
+					criterion: ""
+					id: "2E2E6871129F6144"
+					type: "advancement"
+				}
+				{
+					id: "7F693ED6706994C9"
+					item: "iceandfire:rotten_egg"
+					type: "item"
+				}
+			]
+			title: "Rotten Egg"
+			x: 0.0d
+			y: -19.5d
+		}
+		{
+			dependencies: ["7E3A176D8969F67B"]
+			id: "7F643380FB815499"
+			shape: "square"
+			subtitle: "A skull with too many teeth. Place it on a fence post to keep the neighbours away."
+			tasks: [{
+				id: "7ED499ADD7B9632E"
+				item: "iceandfire:cockatrice_skull"
+				type: "item"
+			}]
+			title: "Cockatrice Skull"
+			x: 2.0d
+			y: -19.5d
+		}
+		{
+			id: "05ED379D4B4C55CE"
+			rewards: [
+				{
+					count: 2
+					id: "0918F6FF717DD380"
+					item: "iceandfire:stymphalian_bird_feather"
+					type: "item"
+				}
+				{
+					id: "1E118AB2EF58D86B"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "Stymphalian birds fire metal feathers like arrows. Their feathers make excellent ammunition."
+			tasks: [
+				{
+					entity: "iceandfire:stymphalian_bird"
+					id: "2F33900D897B1E7E"
+					type: "kill"
+					value: 1L
+				}
+				{
+					advancement: "iceandfire:iceandfire/kill_stymphalian_bird"
+					criterion: ""
+					id: "278AEAFED1CE1D27"
+					type: "advancement"
+				}
+			]
+			title: "Stymphalian Bird"
+			x: 4.0d
+			y: -19.5d
+		}
+		{
+			id: "556FD99452A44A92"
+			rewards: [{
+				count: 4
+				id: "13C6BD9847C85B2D"
+				item: "iceandfire:stymphalian_bird_feather"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A feather as sharp as a knife. It flies further than any normal arrow."
+			tasks: [{
+				count: 8L
+				id: "416CAD025C681BE9"
+				item: { Count: 8, id: "iceandfire:stymphalian_bird_feather" }
+				type: "item"
+			}]
+			title: "Stymphalian Feather"
+			x: 6.0d
+			y: -19.5d
+		}
+		{
+			dependencies: ["556FD99452A44A92"]
+			id: "13727024B39B013E"
+			rewards: [{
+				count: 2
+				id: "1A75DEE20D2272B2"
+				item: "iceandfire:stymphalian_bird_feather"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "These arrows fly almost perfectly straight. A sniper's best friend."
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/stymphalian_arrow"
+					criterion: ""
+					id: "6D82DC495A4ACFB2"
+					type: "advancement"
+				}
+				{
+					count: 8L
+					id: "51EC02606E3EA512"
+					item: { Count: 8, id: "iceandfire:stymphalian_arrow" }
+					type: "item"
+				}
+			]
+			title: "Stymphalian Arrow"
+			x: 8.0d
+			y: -19.5d
+		}
+		{
+			dependencies: ["556FD99452A44A92"]
+			id: "7787087294B0B5C1"
+			rewards: [{
+				count: 2
+				id: "52AE3C67B1A270CA"
+				item: "iceandfire:stymphalian_bird_feather"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.2d
+			subtitle: "A dagger made from a metal feather. Fast, light and very sharp."
+			tasks: [{
+				id: "23C6DD80E7F55922"
+				item: {
+					Count: 1
+					id: "iceandfire:stymphalian_bird_dagger"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Stymphalian Dagger"
+			x: 10.0d
+			y: -19.5d
+		}
+		{
+			dependencies: ["556FD99452A44A92"]
+			id: "70961CB7E3581014"
+			rewards: [{
+				count: 4
+				id: "48803C40F46C2C46"
+				item: "iceandfire:stymphalian_bird_feather"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A bundle of feathers for storage or trading. It is lighter than it looks."
+			tasks: [{
+				id: "15D1F5EA56A15B61"
+				item: "iceandfire:stymphalian_feather_bundle"
+				type: "item"
+			}]
+			title: "Feather Bundle"
+			x: 12.0d
+			y: -19.5d
+		}
+		{
+			id: "4FFB62ACBF2F55A4"
+			rewards: [
+				{
+					id: "0304E599E5CA2002"
+					item: "iceandfire:troll_tusk"
+					type: "item"
+				}
+				{
+					id: "346D75091F2D893C"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "Trolls live in caves and under bridges. They hit hard and smell worse."
+			tasks: [
+				{
+					entity: "iceandfire:troll"
+					id: "48104E64CADE5CBC"
+					type: "kill"
+					value: 1L
+				}
+				{
+					advancement: "iceandfire:iceandfire/kill_troll"
+					criterion: ""
+					id: "449FC28B47B0B345"
+					type: "advancement"
+				}
+			]
+			title: "Troll"
+			x: -4.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["4FFB62ACBF2F55A4"]
+			id: "3D809091D633154F"
+			rewards: [{
+				id: "1203B439929A7194"
+				item: "iceandfire:troll_tusk"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A tusk the size of your arm. Troll weapons are crude, heavy and effective."
+			tasks: [{
+				count: 2L
+				id: "37C6F2D4F625E7A9"
+				item: { Count: 2, id: "iceandfire:troll_tusk" }
+				type: "item"
+			}]
+			title: "Troll Tusk"
+			x: -2.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["4FFB62ACBF2F55A4"]
+			id: "7BE7FB2BBBB24CE4"
+			shape: "square"
+			subtitle: "Proof that you killed something very large and very ugly."
+			tasks: [{
+				id: "30119429B80A3D0D"
+				item: "iceandfire:troll_skull"
+				type: "item"
+			}]
+			title: "Troll Skull"
+			x: 0.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["4FFB62ACBF2F55A4"]
+			id: "3334435F8F2EBCA2"
+			rewards: [{
+				id: "14F1801DB30CB686"
+				item: "iceandfire:troll_leather_frost"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Troll leather is thick and warm. Frost, forest and mountain trolls each have their own."
+			tasks: [{
+				count: 2L
+				id: "28D72BF3B638F2CF"
+				item: { Count: 2, id: "iceandfire:troll_leather_frost" }
+				type: "item"
+			}]
+			title: "Troll Leather"
+			x: 4.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["3334435F8F2EBCA2"]
+			id: "6A30EEC58182440F"
+			rewards: [{
+				count: 2
+				id: "4623FE16C63FB26F"
+				item: "iceandfire:troll_leather_frost"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Frost troll leather keeps you warm in the coldest places. It also looks wonderfully barbaric."
+			tasks: [{
+				id: "7B0E0FD73DBCB531"
+				item: {
+					Count: 1
+					id: "iceandfire:frost_troll_leather_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Frost Troll Armour"
+			x: 6.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["4FFB62ACBF2F55A4"]
+			id: "33086E509C8E6D7D"
+			rewards: [{
+				count: 2
+				id: "605181E42D33ADD5"
+				item: "iceandfire:troll_leather_forest"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "3D48C0E7519AEDCA"
+				item: {
+					Count: 1
+					id: "iceandfire:forest_troll_leather_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Forest Troll Armour"
+			x: 8.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["4FFB62ACBF2F55A4"]
+			id: "1BF8700644DAE937"
+			rewards: [{
+				count: 2
+				id: "229B4DF58204DC62"
+				item: "iceandfire:troll_leather_mountain"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "0C5EC5DF7F50F103"
+				item: {
+					Count: 1
+					id: "iceandfire:mountain_troll_leather_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Mountain Troll Armour"
+			x: 10.0d
+			y: -22.5d
+		}
+		{
+			id: "7BD2B88AF0A6F182"
+			rewards: [
+				{
+					id: "5AF58E7EFAFE723D"
+					item: "iceandfire:myrmex_desert_chitin"
+					type: "item"
+				}
+				{
+					id: "793C30502439648B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "Myrmex are giant ants with their own colonies. Desert and jungle varieties are deadly enemies."
+			tasks: [
+				{
+					entity: "iceandfire:myrmex_worker"
+					id: "6E8B929B74A7BD5B"
+					type: "kill"
+					value: 1L
+				}
+				{
+					advancement: "iceandfire:iceandfire/kill_myrmex"
+					criterion: ""
+					id: "55B17934411810F4"
+					type: "advancement"
+				}
+			]
+			title: "Desert Myrmex"
+			x: 12.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["7BD2B88AF0A6F182"]
+			id: "518D69123751AF8A"
+			rewards: [{
+				id: "3CC9FADF3CB64F2D"
+				item: "iceandfire:myrmex_jungle_chitin"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Jungle myrmex are faster and more aggressive than their desert cousins. Do not enter the nest."
+			tasks: [{
+				entity: "iceandfire:myrmex_soldier"
+				id: "26DFE5B735057986"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Jungle Myrmex"
+			x: 14.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["7BD2B88AF0A6F182"]
+			id: "7C8374E23978A042"
+			rewards: [{
+				count: 2
+				id: "623AFC7373ABA7EB"
+				item: "iceandfire:myrmex_resin_desert"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Myrmex resin is a building material and a trap. Sticky resin holds enemies in place."
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/myrmex_resin"
+					criterion: ""
+					id: "67172EF1CD5EADA5"
+					type: "advancement"
+				}
+				{
+					count: 4L
+					id: "6177E76CDE23508F"
+					item: { Count: 4, id: "iceandfire:myrmex_resin_desert" }
+					type: "item"
+				}
+			]
+			title: "Myrmex Resin"
+			x: 16.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["7BD2B88AF0A6F182"]
+			id: "3AD6FD77EFD947CF"
+			rewards: [{
+				count: 2
+				id: "4062EE74929DC33A"
+				item: "iceandfire:myrmex_desert_chitin"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Myrmex chitin tools are light and fast. They are the perfect gear for a hit-and-run fighter."
+			tasks: [
+				{
+					id: "1577B942830C21C2"
+					item: {
+						Count: 1
+						id: "iceandfire:myrmex_desert_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0FF7FB2FAE92F6F5"
+					item: {
+						Count: 1
+						id: "iceandfire:myrmex_desert_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Desert Myrmex Tools"
+			x: 18.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["518D69123751AF8A"]
+			id: "7511D200FBA1854E"
+			rewards: [{
+				count: 2
+				id: "4A3F329812007F17"
+				item: "iceandfire:myrmex_jungle_chitin"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "2A750CC1803AE83A"
+					item: {
+						Count: 1
+						id: "iceandfire:myrmex_jungle_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "36E7A97E666697EB"
+					item: {
+						Count: 1
+						id: "iceandfire:myrmex_jungle_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Jungle Myrmex Tools"
+			x: -4.0d
+			y: -24.0d
+		}
+		{
+			dependencies: ["7BD2B88AF0A6F182"]
+			id: "4EA4F26AA635042B"
+			rewards: [{
+				count: 2
+				id: "7C777625AA87B4BE"
+				item: "iceandfire:myrmex_desert_chitin"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "437EF7E9CBF4D811"
+				item: {
+					Count: 1
+					id: "iceandfire:myrmex_desert_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Desert Myrmex Armour"
+			x: -2.0d
+			y: -24.0d
+		}
+		{
+			dependencies: ["518D69123751AF8A"]
+			id: "6BB8D070E4B4D26B"
+			rewards: [{
+				count: 2
+				id: "548BA212D2B6045E"
+				item: "iceandfire:myrmex_jungle_chitin"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "516DAE46AE04A180"
+				item: {
+					Count: 1
+					id: "iceandfire:myrmex_jungle_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Jungle Myrmex Armour"
+			x: 0.0d
+			y: -24.0d
+		}
+		{
+			id: "0DD43B4935A815C5"
+			rewards: [{
+				count: 2
+				id: "1BD44DF8042129C9"
+				item: "iceandfire:myrmex_resin_desert"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "A Myrmex Staff lets you command the colony. Steal an egg, raise a queen and build an army."
+			tasks: [{
+				id: "5739BF8E2C81C302"
+				item: "iceandfire:myrmex_desert_staff"
+				type: "item"
+			}]
+			title: "Myrmex Staff"
+			x: 2.0d
+			y: -24.0d
+		}
+		{
+			id: "4F410DA86DA8A5F0"
+			rewards: [{
+				count: 4
+				id: "54F1974F7A3A4688"
+				item: "iceandfire:myrmex_resin_desert"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "The Swarm calls every myrmex nearby to fight for you. A very loud, very chitinous army."
+			tasks: [{
+				id: "6580639C96720C6A"
+				item: "iceandfire:myrmex_desert_swarm"
+				type: "item"
+			}]
+			title: "Myrmex Swarm"
+			x: 4.0d
+			y: -24.0d
+		}
+		{
+			dependencies: ["7BD2B88AF0A6F182"]
+			id: "78443AA272F44F8E"
+			rewards: [{
+				id: "6E53B50652FD00B9"
+				item: "iceandfire:myrmex_desert_egg"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A myrmex egg can start your own colony. Keep it warm, keep it fed and keep it away from the kitchen."
+			tasks: [{
+				id: "58641FAEABCC0BA3"
+				item: "iceandfire:myrmex_desert_egg"
+				type: "item"
+			}]
+			title: "Myrmex Egg"
+			x: 6.0d
+			y: -24.0d
+		}
+		{
+			id: "4D20206A196E2A5D"
+			rewards: [{
+				count: 2
+				id: "5AE7E68B9A5FF606"
+				item: "iceandfire:myrmex_resin_desert"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Biolight glows with a cold green light. The myrmex use it to light their tunnels."
+			tasks: [{
+				id: "54C6B0C20B322308"
+				item: "iceandfire:myrmex_desert_biolight"
+				type: "item"
+			}]
+			title: "Myrmex Biolight"
+			x: 8.0d
+			y: -24.0d
+		}
+		{
+			id: "7749811535224011"
+			rewards: [
+				{
+					count: 2
+					id: "31DB0983657FE482"
+					item: "iceandfire:amphithere_feather"
+					type: "item"
+				}
+				{
+					id: "1551C86BD60A6175"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "Amphitheres are feathered serpents. Tame one and it carries you through the sky."
+			tasks: [
+				{
+					entity: "iceandfire:amphithere"
+					id: "4381C9F3C0101523"
+					type: "kill"
+					value: 1L
+				}
+				{
+					advancement: "iceandfire:iceandfire/tame_amphithere"
+					criterion: ""
+					id: "48946A4F20055969"
+					type: "advancement"
+				}
+			]
+			title: "Amphithere"
+			x: 10.0d
+			y: -24.0d
+		}
+		{
+			dependencies: ["7749811535224011"]
+			id: "16F4DBE4B118E38B"
+			rewards: [{
+				count: 2
+				id: "7CC2BCC7FCEF8FDB"
+				item: "iceandfire:amphithere_feather"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A long, colourful feather. Amphithere gear is light and made for flight."
+			tasks: [{
+				count: 4L
+				id: "0E24674005E0BF60"
+				item: { Count: 4, id: "iceandfire:amphithere_feather" }
+				type: "item"
+			}]
+			title: "Amphithere Feather"
+			x: 12.0d
+			y: -24.0d
+		}
+		{
+			dependencies: ["16F4DBE4B118E38B"]
+			id: "352F1D535477C2E2"
+			rewards: [{
+				count: 2
+				id: "3E9B4AFE1D68CF1C"
+				item: "iceandfire:amphithere_feather"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "An arrow that glides further than a normal one. Perfect for hunting from the air."
+			tasks: [{
+				count: 8L
+				id: "0212CD05D26818D6"
+				item: { Count: 8, id: "iceandfire:amphithere_arrow" }
+				type: "item"
+			}]
+			title: "Amphithere Arrow"
+			x: 14.0d
+			y: -24.0d
+		}
+		{
+			dependencies: ["16F4DBE4B118E38B"]
+			id: "46424FAD12591F61"
+			rewards: [{
+				id: "01D5E608DD2FDF0E"
+				type: "xp_levels"
+				xp_levels: 6
+			}]
+			shape: "diamond"
+			size: 1.2d
+			subtitle: "A wooden club lined with razor-sharp feathers. The traditional weapon of the feathered serpents."
+			tasks: [{
+				id: "2DA213D59401EE21"
+				item: {
+					Count: 1
+					id: "iceandfire:amphithere_macuahuitl"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Amphithere Macuahuitl"
+			x: 16.0d
+			y: -24.0d
+		}
+		{
+			id: "453A2E4A9376FC42"
+			rewards: [
+				{
+					id: "7B613E99E3BFC2C2"
+					item: "iceandfire:hydra_heart"
+					type: "item"
+				}
+				{
+					id: "2435455C9D1AC992"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "The Hydra regrows its heads. Cut one off and two more take its place - burn the stumps."
+			tasks: [
+				{
+					entity: "iceandfire:hydra"
+					id: "20C3AEA1B7EB1812"
+					type: "kill"
+					value: 1L
+				}
+				{
+					advancement: "iceandfire:iceandfire/kill_hydra"
+					criterion: ""
+					id: "4B0D67868DBD0AF7"
+					type: "advancement"
+				}
+			]
+			title: "The Hydra"
+			x: -4.0d
+			y: -27.0d
+		}
+		{
+			dependencies: ["453A2E4A9376FC42"]
+			id: "175713640C52C430"
+			rewards: [{
+				id: "6D52D45AF8F2F609"
+				item: "iceandfire:hydra_heart"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "A hydra has many hearts. Each one still beats, and each one is a powerful reagent."
+			tasks: [{
+				id: "1A46D4097857F309"
+				item: "iceandfire:hydra_heart"
+				type: "item"
+			}]
+			title: "Hydra Heart"
+			x: -2.0d
+			y: -27.0d
+		}
+		{
+			dependencies: ["453A2E4A9376FC42"]
+			id: "212897AB724069D2"
+			rewards: [{
+				count: 2
+				id: "610DF744B775E9F7"
+				item: "iceandfire:hydra_fang"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Hydra fangs drip with venom. They make the arrows that never miss their venomous mark."
+			tasks: [{
+				count: 4L
+				id: "5B45E904576D0A53"
+				item: { Count: 4, id: "iceandfire:hydra_fang" }
+				type: "item"
+			}]
+			title: "Hydra Fang"
+			x: 0.0d
+			y: -27.0d
+		}
+		{
+			dependencies: ["453A2E4A9376FC42"]
+			id: "18C8345AD1A5C121"
+			shape: "square"
+			size: 1.2d
+			subtitle: "A skull with far too many eye sockets. A trophy worthy of a very large wall."
+			tasks: [{
+				id: "7CE52273AE341571"
+				item: "iceandfire:hydra_skull"
+				type: "item"
+			}]
+			title: "Hydra Skull"
+			x: 2.0d
+			y: -27.0d
+		}
+		{
+			id: "4FAB2CCA776D8FA0"
+			rewards: [{
+				count: 2
+				id: "04F782C27C8F643A"
+				item: "iceandfire:hydra_fang"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Hydra arrows carry venom that stops regeneration. The hydra's own medicine."
+			tasks: [{
+				count: 8L
+				id: "62FF8B23C462DBC0"
+				item: { Count: 8, id: "iceandfire:hydra_arrow" }
+				type: "item"
+			}]
+			title: "Hydra Arrow"
+			x: 4.0d
+			y: -27.0d
+		}
+		{
+			id: "1A51D4C38C0ACCEB"
+			rewards: [
+				{
+					count: 2
+					id: "7D9B26223A4409D5"
+					item: "iceandfire:ectoplasm"
+					type: "item"
+				}
+				{
+					id: "351BC48D8324BE58"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "Ghosts drift through graveyards and walls. They are hurt by silver and hate the living."
+			tasks: [
+				{
+					entity: "iceandfire:ghost"
+					id: "2AEF725696EE2995"
+					type: "kill"
+					value: 1L
+				}
+				{
+					advancement: "iceandfire:iceandfire/kill_ghost"
+					criterion: ""
+					id: "539CCC6B2FB271E3"
+					type: "advancement"
+				}
+			]
+			title: "Ghost"
+			x: 6.0d
+			y: -27.0d
+		}
+		{
+			dependencies: ["1A51D4C38C0ACCEB"]
+			id: "2A79B8481F9B8B8C"
+			rewards: [{
+				count: 4
+				id: "2B44231D4C813C67"
+				item: "iceandfire:ectoplasm"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Ectoplasm is cold and never dries. It is the raw material of everything ghostly."
+			tasks: [{
+				count: 8L
+				id: "668493B6794C8F7B"
+				item: { Count: 8, id: "iceandfire:ectoplasm" }
+				type: "item"
+			}]
+			title: "Ectoplasm"
+			x: 8.0d
+			y: -27.0d
+		}
+		{
+			id: "5E9029326963700F"
+			rewards: [{
+				count: 4
+				id: "44C88B48C9F10EBD"
+				item: "iceandfire:ectoplasm"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Ghost Ingots are metal that remembers being alive. They are light and almost unbreakable."
+			tasks: [{
+				count: 2L
+				id: "5E6BBD4C88050310"
+				item: { Count: 2, id: "iceandfire:ghost_ingot" }
+				type: "item"
+			}]
+			title: "Ghost Ingot"
+			x: 10.0d
+			y: -27.0d
+		}
+		{
+			id: "301417027A71C530"
+			rewards: [{
+				id: "4FB7CB532D3BEC51"
+				type: "xp_levels"
+				xp_levels: 6
+			}]
+			shape: "diamond"
+			size: 1.2d
+			subtitle: "The Ghost Sword passes through armour and strikes the soul. A disturbing but effective blade."
+			tasks: [{
+				id: "05EBCB4CE7C9AE7E"
+				item: {
+					Count: 1
+					id: "iceandfire:ghost_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Ghost Sword"
+			x: 12.0d
+			y: -27.0d
+		}
+		{
+			id: "4EA53F37B33493D2"
+			rewards: [{
+				count: 4
+				id: "54E58D702221C74B"
+				item: "iceandfire:ectoplasm"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A Ghost Chest keeps items safe from the living. It is said that nothing decays inside."
+			tasks: [{
+				id: "55AB6A5CBA8B6516"
+				item: "iceandfire:ghost_chest"
+				type: "item"
+			}]
+			title: "Ghost Chest"
+			x: 14.0d
+			y: -27.0d
+		}
+		{
+			dependencies: ["1A51D4C38C0ACCEB"]
+			id: "0DA1EFB8FACBAF39"
+			rewards: [{
+				count: 2
+				id: "1817E8068A30FAE0"
+				item: "iceandfire:witherbone"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Witherbone is black and brittle, yet it never rots. The Dread folk build everything from it."
+			tasks: [{
+				count: 4L
+				id: "0162DCC5AB2F0259"
+				item: { Count: 4, id: "iceandfire:witherbone" }
+				type: "item"
+			}]
+			title: "Witherbone"
+			x: 16.0d
+			y: -27.0d
+		}
+		{
+			id: "02B96B5E41276404"
+			rewards: [{
+				count: 2
+				id: "6BC5A560FC940F0E"
+				item: "iceandfire:wither_shard"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A shard of concentrated decay. Handle it with gloves and never with your teeth."
+			tasks: [{
+				count: 4L
+				id: "23B8DB47DDB41C24"
+				item: { Count: 4, id: "iceandfire:wither_shard" }
+				type: "item"
+			}]
+			title: "Wither Shard"
+			x: 18.0d
+			y: -27.0d
+		}
+		{
+			id: "5ED4853D0E837922"
+			rewards: [{
+				count: 2
+				id: "13E79061B6C0714A"
+				item: "iceandfire:graveyard_soil"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Graveyard Soil smells of old bones. Ghosts and ghouls rise from it at night."
+			tasks: [{
+				count: 4L
+				id: "02A980F8B9BB0CEE"
+				item: { Count: 4, id: "iceandfire:graveyard_soil" }
+				type: "item"
+			}]
+			title: "Graveyard Soil"
+			x: 20.0d
+			y: -27.0d
+		}
+		{
+			id: "08D727019CA0EA7F"
+			rewards: [{
+				id: "1F3475CCABE3587E"
+				item: "iceandfire:dread_shard"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "A Dread Shard pulses with dark magic. It is the key to the Dread Portal - and to its army."
+			tasks: [{
+				id: "281D58DD557C06FA"
+				item: "iceandfire:dread_shard"
+				type: "item"
+			}]
+			title: "Dread Shard"
+			x: 22.0d
+			y: -27.0d
+		}
+		{
+			id: "69539048E3AFF0A0"
+			title: "The Cold Trail"
+			subtitle: "Gather enough shards to mark a trail through the snow."
+			x: 24.0d
+			y: -27.0d
+			dependencies: ["08D727019CA0EA7F"]
+			shape: "square"
+			size: 1.2d
+			tasks: [
+				{
+					id: "4D170019D1635F02"
+					type: "item"
+					item: "iceandfire:dread_shard"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "65D2B8605CA98FA7"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "6A13429BF45E659E"
+			title: "The Lich Hunt"
+			subtitle: "Defeat two Dread Liches after gathering the shards."
+			x: 26.0d
+			y: -27.0d
+			dependencies: ["69539048E3AFF0A0"]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [
+				{
+					id: "210E1893EEEB9C08"
+					type: "kill"
+					entity: "iceandfire:dread_lich"
+					value: 2
+				}
+			]
+			rewards: [
+				{
+					id: "4DF848D265986FD2"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 2
+				}
+				{
+					id: "6CD9DA70FB3859E1"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+		}
+		{
+			id: "0112D66521263CA4"
+			title: "The Watchtower"
+			subtitle: "Choose a ridge above your camp. Prepare a dark foundation."
+			x: -4.0d
+			y: -28.5d
+			shape: "square"
+			tasks: [
+				{
+					id: "2666A7EF3546FF45"
+					type: "item"
+					item: "minecraft:polished_blackstone_bricks"
+					count: 32
+				}
+			]
+			rewards: [
+				{
+					id: "0CAC624348756700"
+					type: "item"
+					item: "minecraft:lantern"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "5C59B4ED427604D9"
+			title: "The Inner Wall"
+			subtitle: "Bring matching stairs for the battlements."
+			x: -2.0d
+			y: -28.5d
+			dependencies: ["0112D66521263CA4"]
+			shape: "square"
+			tasks: [
+				{
+					id: "2AC77D530A215830"
+					type: "item"
+					item: "minecraft:polished_blackstone_brick_stairs"
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "6A628A0332630DB4"
+					type: "item"
+					item: "minecraft:iron_bars"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "65C05F6C323C812E"
+			title: "The Gatehouse"
+			subtitle: "Fit the entrance with iron doors and levers."
+			x: 0.0d
+			y: -28.5d
+			dependencies: ["5C59B4ED427604D9"]
+			shape: "square"
+			tasks: [
+				{
+					id: "28881FE3B392AFD5"
+					type: "item"
+					item: "minecraft:iron_door"
+					count: 2
+				}
+				{
+					id: "6729ECBC8016CD0C"
+					type: "item"
+					item: "minecraft:lever"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "611515A3923C1886"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "4E62B24343B5F407"
+			title: "Arrow Slits"
+			subtitle: "Set bars into the wall so the sentries can see outside."
+			x: 2.0d
+			y: -28.5d
+			dependencies: ["5C59B4ED427604D9"]
+			shape: "square"
+			tasks: [
+				{
+					id: "3207F8A4517BEF39"
+					type: "item"
+					item: "minecraft:iron_bars"
+					count: 24
+				}
+			]
+			rewards: [
+				{
+					id: "6689DE722562417B"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 16
+				}
+			]
+		}
+		{
+			id: "224CEDCCFD283800"
+			title: "An Old Scar"
+			subtitle: "Smelt blackstone bricks for a weathered patch of wall."
+			x: 4.0d
+			y: -28.5d
+			dependencies: ["5C59B4ED427604D9"]
+			shape: "square"
+			tasks: [
+				{
+					id: "4138A0ABA41C92EE"
+					type: "item"
+					item: "minecraft:cracked_polished_blackstone_bricks"
+					count: 12
+				}
+			]
+			rewards: [
+				{
+					id: "0F612CE7694569F8"
+					type: "item"
+					item: "minecraft:coal"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "243C102C11A0C954"
+			title: "The Parapet"
+			subtitle: "Prepare a low barrier along the roof."
+			x: 6.0d
+			y: -28.5d
+			dependencies: ["65C05F6C323C812E"]
+			shape: "square"
+			tasks: [
+				{
+					id: "3FEBC212A09AA845"
+					type: "item"
+					item: "minecraft:polished_blackstone_brick_wall"
+					count: 20
+				}
+			]
+			rewards: [
+				{
+					id: "099E0D27066D56A0"
+					type: "item"
+					item: "minecraft:ladder"
+					count: 12
+				}
+			]
+		}
+		{
+			id: "7DC6D63D470BA273"
+			title: "The Walkway"
+			subtitle: "Slabs keep the upper walk light and narrow."
+			x: 8.0d
+			y: -28.5d
+			dependencies: ["5C59B4ED427604D9"]
+			shape: "square"
+			tasks: [
+				{
+					id: "351AF47026AB85D9"
+					type: "item"
+					item: "minecraft:polished_blackstone_brick_slab"
+					count: 24
+				}
+			]
+			rewards: [
+				{
+					id: "5D05EE03E553CBF0"
+					type: "item"
+					item: "minecraft:torch"
+					count: 16
+				}
+			]
+		}
+		{
+			id: "0D47E2F560BB5D30"
+			title: "A Warning in Stone"
+			subtitle: "Carve a crest above the entrance."
+			x: 10.0d
+			y: -28.5d
+			dependencies: ["5C59B4ED427604D9"]
+			shape: "square"
+			tasks: [
+				{
+					id: "00CBA2505AE98E76"
+					type: "item"
+					item: "minecraft:chiseled_polished_blackstone"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "238B95581BF29145"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "37CEBE8FF08C847E"
+			title: "Dark Rafters"
+			subtitle: "Collect dark oak for the roof and the signal loft."
+			x: 12.0d
+			y: -28.5d
+			dependencies: ["65C05F6C323C812E"]
+			shape: "square"
+			size: 1.2d
+			tasks: [
+				{
+					id: "3E6131A94151884C"
+					type: "item"
+					item: "minecraft:dark_oak_log"
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "2C050C685558B55E"
+					type: "item"
+					item: "minecraft:chain"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "76B5B8882CBD0C38"
+			title: "The Armoury"
+			subtitle: "Pack lockable rooms with iron trapdoors and storage."
+			x: 14.0d
+			y: -28.5d
+			dependencies: ["0112D66521263CA4"]
+			shape: "square"
+			tasks: [
+				{
+					id: "37731456F22149D7"
+					type: "item"
+					item: "minecraft:iron_trapdoor"
+					count: 2
+				}
+				{
+					id: "6EAB845B63D18B02"
+					type: "item"
+					item: "minecraft:barrel"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "3B804AC877677D11"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "7E87F1B16E1BF424"
+			title: "Blue Watchfires"
+			subtitle: "Soul lanterns mark the way back in a snowstorm."
+			x: 16.0d
+			y: -28.5d
+			dependencies: ["76B5B8882CBD0C38"]
+			shape: "square"
+			tasks: [
+				{
+					id: "025129FECB76DD16"
+					type: "item"
+					item: "minecraft:soul_lantern"
+					count: 6
+				}
+			]
+			rewards: [
+				{
+					id: "6D828A3D03981BD8"
+					type: "item"
+					item: "minecraft:soul_sand"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "314076DB897502B1"
+			title: "The Night Standard"
+			subtitle: "Mark your watch posts with a pair of black banners."
+			x: 18.0d
+			y: -28.5d
+			dependencies: ["76B5B8882CBD0C38"]
+			shape: "square"
+			tasks: [
+				{
+					id: "7EA97F52C1C43287"
+					type: "item"
+					item: "minecraft:black_banner"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "0B73604780848616"
+					type: "item"
+					item: "minecraft:white_dye"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "5A5F964478144AA3"
+			title: "Silver Patrol"
+			subtitle: "Prepare a silver blade for your next patrol."
+			x: 20.0d
+			y: -28.5d
+			dependencies: ["76B5B8882CBD0C38", "0112D66521263CA4"]
+			shape: "square"
+			tasks: [
+				{
+					id: "642CFAEF94F8EA98"
+					type: "item"
+					item: "iceandfire:silver_sword"
+				}
+			]
+			rewards: [
+				{
+					id: "32AA68645B635402"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "0DF1DE45BDC6A2E4"
+			title: "The Bone Guard"
+			subtitle: "Bring a dragonbone sword to the armoury."
+			x: 22.0d
+			y: -28.5d
+			dependencies: ["08D727019CA0EA7F", "5A5F964478144AA3"]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [
+				{
+					id: "2449B3A276DE2800"
+					type: "item"
+					item: "iceandfire:dragonbone_sword"
+				}
+			]
+			rewards: [
+				{
+					id: "447EB8C890CD6C3D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "405007AE2F12B58F"
+			title: "Twin Blades"
+			subtitle: "Temper a second blade in fire dragon blood."
+			x: 24.0d
+			y: -28.5d
+			dependencies: ["0DF1DE45BDC6A2E4"]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [
+				{
+					id: "03F350D091C08500"
+					type: "item"
+					item: "iceandfire:dragonbone_sword_fire"
+				}
+			]
+			rewards: [
+				{
+					id: "4DCA7F4742FDC61E"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 2
+				}
+				{
+					id: "63D4853964393FF9"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+		}
+		{
+			id: "7E0361DAEC6394C6"
+			title: "Storm and Frost"
+			subtitle: "Bring both remaining elemental blades to the armoury."
+			x: 26.0d
+			y: -28.5d
+			dependencies: ["405007AE2F12B58F"]
+			shape: "diamond"
+			size: 1.3d
+			tasks: [
+				{
+					id: "0AC525A5AF123B0F"
+					type: "item"
+					item: "iceandfire:dragonbone_sword_ice"
+				}
+				{
+					id: "6906446097BD1D25"
+					type: "item"
+					item: "iceandfire:dragonbone_sword_lightning"
+				}
+			]
+			rewards: [
+				{
+					id: "115776927A77893D"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 4
+				}
+				{
+					id: "60C2E765C8007CCB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "2BB7751F8797759F"
+			title: "The Three Banners"
+			subtitle: "Display a colour for every element in the armoury. Bring two of each banner."
+			x: 28.0d
+			y: -28.5d
+			dependencies: ["7E0361DAEC6394C6"]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [
+				{
+					id: "48ACC40C7CAA981D"
+					type: "item"
+					item: "minecraft:red_banner"
+					count: 2
+				}
+				{
+					id: "670C629DE86646DF"
+					type: "item"
+					item: "minecraft:blue_banner"
+					count: 2
+				}
+				{
+					id: "6879DC86C305F1F1"
+					type: "item"
+					item: "minecraft:yellow_banner"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "4A7527726BCD2F82"
+					type: "item"
+					item: "minecraft:gold_block"
+				}
+				{
+					id: "6478AFA097A6057E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "34F245E72A9DB6E1"
+			rewards: [
+				{
+					count: 2
+					id: "41936181477E8EFA"
+					item: "iceandfire:dread_shard"
+					type: "item"
+				}
+				{
+					id: "6EFFF84B62937C8B"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "The Dread Lich rules the Dreadlands. He raises the dead with a wave of his hand."
+			tasks: [{
+				entity: "iceandfire:dread_lich"
+				id: "2AEAE245E78257B0"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Dread Lich"
+			x: -4.0d
+			y: -30.0d
+		}
+		{
+			dependencies: ["34F245E72A9DB6E1"]
+			id: "5303964BFFE90580"
+			rewards: [
+				{
+					id: "2FAF06564211D32B"
+					item: {
+						Count: 1
+						id: "iceandfire:dread_knight_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2F0E8E90E3C68731"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "Dread Knights guard the Lich's fortress. Their armour is black and their patience is endless."
+			tasks: [{
+				entity: "iceandfire:dread_knight"
+				id: "54168CE7CAEBE097"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Dread Knight"
+			x: -2.0d
+			y: -30.0d
+		}
+		{
+			id: "28473FC1241F57A4"
+			title: "Break the Siege"
+			subtitle: "Defeat three Dread Knights and a Dread Lich."
+			x: 0.0d
+			y: -30.0d
+			dependencies: ["5303964BFFE90580"]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "32EAEEA669155810"
+					type: "kill"
+					entity: "iceandfire:dread_knight"
+					value: 3
+				}
+				{
+					id: "6FC2F728F81E0080"
+					type: "kill"
+					entity: "iceandfire:dread_lich"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "2A82B792253E6FAB"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 4
+				}
+				{
+					id: "5FF68BA4EAF9889D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "27C0B6D12BF0536E"
+			rewards: [
+				{
+					count: 4
+					id: "5DEC42EC9CDBF950"
+					item: "iceandfire:witherbone"
+					type: "item"
+				}
+				{
+					id: "3938BBD9E20DD703"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "A Dread Beast is all teeth and no skin. It hunts by sound, so walk softly."
+			tasks: [{
+				entity: "iceandfire:dread_beast"
+				id: "286A7ABB5B9B26B0"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Dread Beast"
+			x: 2.0d
+			y: -30.0d
+		}
+		{
+			dependencies: ["34F245E72A9DB6E1"]
+			id: "502324C39DBA763B"
+			rewards: [
+				{
+					id: "19D028570CD3514F"
+					item: "iceandfire:wither_shard"
+					type: "item"
+				}
+				{
+					id: "3B4B517B4F136341"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Ghouls dig through graveyard soil for fresh bones. They are fast, hungry and hard to put down."
+			tasks: [{
+				entity: "iceandfire:dread_ghoul"
+				id: "4A477D3D7431F85A"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Dread Ghoul"
+			x: 4.0d
+			y: -30.0d
+		}
+		{
+			id: "278268F74DEC4BE9"
+			rewards: [
+				{
+					count: 2
+					id: "464AF29749547ADF"
+					item: "iceandfire:witherbone"
+					type: "item"
+				}
+				{
+					id: "6F4F1BA9E5A2CC2C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "square"
+			subtitle: "A Scuttler is mostly legs. It climbs walls and drops on you from the ceiling."
+			tasks: [{
+				entity: "iceandfire:dread_scuttler"
+				id: "76624567FE881977"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Dread Scuttler"
+			x: 6.0d
+			y: -30.0d
+		}
+		{
+			dependencies: ["34F245E72A9DB6E1"]
+			id: "55A7E348219A3301"
+			rewards: [
+				{
+					count: 2
+					id: "295855F26ACF26C7"
+					item: "iceandfire:graveyard_soil"
+					type: "item"
+				}
+				{
+					id: "4002B4CF8EC2553E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "square"
+			subtitle: "Thralls are the Lich's foot soldiers - or rather, his dead soldiers. They do not retreat."
+			tasks: [{
+				entity: "iceandfire:dread_thrall"
+				id: "77FB285C3578DA92"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Dread Thrall"
+			x: 8.0d
+			y: -30.0d
+		}
+		{
+			id: "55B2FEBCC5DA0E58"
+			rewards: [
+				{
+					count: 2
+					id: "38067A44AFC73018"
+					item: "iceandfire:witherbone"
+					type: "item"
+				}
+				{
+					id: "38AE103417CF6343"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			shape: "square"
+			subtitle: "A horse with no flesh and no fear. It rides faster at night and never tires."
+			tasks: [{
+				entity: "iceandfire:dread_horse"
+				id: "1CEAA67B0CDA30F1"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Dread Horse"
+			x: 10.0d
+			y: -30.0d
+		}
+		{
+			id: "0AE553B9CB465CB9"
+			title: "Winter Hunt"
+			subtitle: "Hunt an ice dragon. Bring a bow and leave a clear retreat."
+			x: 12.0d
+			y: -30.0d
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "56C3E147BA44099A"
+					type: "kill"
+					entity: "iceandfire:ice_dragon"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "272976B25706471B"
+					type: "item"
+					item: "minecraft:blue_ice"
+					count: 12
+				}
+				{
+					id: "7B2B21D5424804D1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "0999D56261D4CCAF"
+			title: "Clear the Crypt"
+			subtitle: "Eliminate five Dread Ghouls near the ruins."
+			x: 14.0d
+			y: -30.0d
+			dependencies: ["27C0B6D12BF0536E"]
+			shape: "square"
+			size: 1.2d
+			tasks: [
+				{
+					id: "72F1F3903D2DD4A7"
+					type: "kill"
+					entity: "iceandfire:dread_ghoul"
+					value: 5
+				}
+			]
+			rewards: [
+				{
+					id: "4B8D50965C4CE8DF"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 12
+				}
+				{
+					id: "6C55337F8BCCED12"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "66E52E733DF6559F"
+			rewards: [{
+				count: 4
+				id: "247E335EE36F548A"
+				item: "iceandfire:ash"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Ash falls around dragon roosts and burnt forests. It is a surprisingly useful resource."
+			tasks: [{
+				count: 8L
+				id: "3EB0B5D3A7F0A1CF"
+				item: { Count: 8, id: "iceandfire:ash" }
+				type: "item"
+			}]
+			title: "Ash"
+			x: -4.0d
+			y: -34.5d
+		}
+		{
+			dependencies: ["66E52E733DF6559F"]
+			id: "5599B2AC87BE9280"
+			rewards: [{
+				count: 4
+				id: "630EB95D367FB4F0"
+				item: "iceandfire:ash"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Press ash into a solid block and it burns like charcoal. Free fuel, if you can stand the mess."
+			tasks: [{
+				count: 4L
+				id: "72AC2D5957A3C558"
+				item: { Count: 4, id: "minecraft:charcoal" }
+				type: "item"
+			}]
+			title: "Charcoal from Ash"
+			x: -2.0d
+			y: -34.5d
+		}
+		{
+			id: "28BD833FF5C15045"
+			rewards: [{
+				id: "144E8FC62499AA89"
+				item: "iceandfire:fire_stew"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Fire Stew warms you from the inside and grants fire resistance. Do not ask what is in it."
+			tasks: [{
+				id: "3ED5CB1A34928679"
+				item: "iceandfire:fire_stew"
+				type: "item"
+			}]
+			title: "Fire Stew"
+			x: 0.0d
+			y: -34.5d
+		}
+		{
+			id: "52BE2EB63F7C7A9C"
+			rewards: [{
+				id: "2B7847002D5C40C8"
+				item: "iceandfire:frost_stew"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Frost Stew tastes of mint and snow. It protects against freezing for a short while."
+			tasks: [{
+				id: "6D74792D9C1FA2B3"
+				item: "iceandfire:frost_stew"
+				type: "item"
+			}]
+			title: "Frost Stew"
+			x: 2.0d
+			y: -34.5d
+		}
+		{
+			dependencies: ["401C1FBDC241B41E"]
+			id: "5138000B6C560754"
+			rewards: [{
+				id: "43DF22ADA1BC55BF"
+				item: "iceandfire:lightning_stew"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Lightning Stew makes your hair stand on end. It also makes you very hard to hit."
+			tasks: [{
+				id: "7EB3308B95F358F8"
+				item: "iceandfire:lightning_stew"
+				type: "item"
+			}]
+			title: "Lightning Stew"
+			x: 4.0d
+			y: -34.5d
+		}
+		{
+			id: "2250CD0642DDBD4E"
+			rewards: [{
+				count: 4
+				id: "5C01CD42C1176F26"
+				item: "minecraft:oak_planks"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A Podium displays a dragon egg or a trophy. Every great hall needs one."
+			tasks: [{
+				id: "67E345D6DED50953"
+				item: "iceandfire:podium_oak"
+				type: "item"
+			}]
+			title: "Podium"
+			x: 6.0d
+			y: -34.5d
+		}
+		{
+			dependencies: ["2250CD0642DDBD4E"]
+			id: "20419FFC1E676EC3"
+			rewards: [{
+				count: 2
+				id: "273C374DF634B7EE"
+				item: "iceandfire:dragon_meal"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "A nest is where dragon eggs hatch. Place the egg on it and wait - patiently and from a distance."
+			tasks: [{
+				id: "44C7F6EF29ACAEFB"
+				item: "iceandfire:nest"
+				type: "item"
+			}]
+			title: "Dragon Nest"
+			x: 8.0d
+			y: -34.5d
+		}
+		{
+			id: "5E65B94C682DEDE6"
+			rewards: [{
+				count: 2
+				id: "509DEBE0F504C96A"
+				item: "iceandfire:pixie_dust"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "23C0D5E2019A5B79"
+				item: "iceandfire:pixie_house_birch"
+				type: "item"
+			}]
+			title: "Birch Pixie House"
+			x: 10.0d
+			y: -34.5d
+		}
+		{
+			id: "11CEA0A5D40A0F5E"
+			rewards: [{
+				count: 2
+				id: "670DF3CC34746CDE"
+				item: "iceandfire:pixie_dust"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4276964A59E7C31B"
+				item: "iceandfire:pixie_house_spruce"
+				type: "item"
+			}]
+			title: "Spruce Pixie House"
+			x: 12.0d
+			y: -34.5d
+		}
+		{
+			id: "27C66821255B233E"
+			rewards: [{
+				count: 2
+				id: "6F5AD27A0B16CFC7"
+				item: "iceandfire:pixie_dust"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "6EEC04462B62AFAD"
+				item: "iceandfire:pixie_house_dark_oak"
+				type: "item"
+			}]
+			title: "Dark Oak Pixie House"
+			x: 14.0d
+			y: -34.5d
+		}
+		{
+			id: "2B2E2AD4A83E875B"
+			rewards: [{
+				count: 2
+				id: "38AA686F67072E60"
+				item: "iceandfire:pixie_dust"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Pixies are fussy about architecture. Build enough houses and they may stop raiding your chests."
+			tasks: [
+				{
+					id: "7A14C8F3D16EB002"
+					item: "iceandfire:pixie_house_mushroom_red"
+					type: "item"
+				}
+				{
+					id: "75903EECDAF1097A"
+					item: "iceandfire:pixie_house_mushroom_brown"
+					type: "item"
+				}
+			]
+			title: "Mushroom Pixie House"
+			x: 16.0d
+			y: -34.5d
+		}
+		{
+			id: "6576DC00C492DF47"
+			rewards: [{
+				count: 2
+				id: "0B98AA241301CC9D"
+				item: "iceandfire:dragon_ice"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Spikes of dragon ice never melt. A beautiful, deadly fence for a frozen fortress."
+			tasks: [{
+				count: 4L
+				id: "54F5E53A881873EC"
+				item: { Count: 4, id: "iceandfire:dragon_ice_spikes" }
+				type: "item"
+			}]
+			title: "Dragon Ice Spikes"
+			x: 18.0d
+			y: -34.5d
+		}
+		{
+			id: "10DFE72B28FFDAA5"
+			rewards: [{
+				id: "2E7AE35D69C57A0A"
+				item: "iceandfire:dragon_bone_block"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A wall built from dragon bone. It is blast resistant and deeply unsettling to visitors."
+			tasks: [{
+				count: 8L
+				id: "3E9FC80FC72D0D12"
+				item: { Count: 8, id: "iceandfire:dragon_bone_wall" }
+				type: "item"
+			}]
+			title: "Dragonbone Wall"
+			x: 20.0d
+			y: -34.5d
+		}
+		{
+			dependencies: ["66E52E733DF6559F"]
+			id: "45279E2B9E3013FA"
+			rewards: [{
+				count: 4
+				id: "6AEF50431F543EE8"
+				item: "iceandfire:chared_cobblestone"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Chared Stone is what remains after a dragon passes. It makes a scorched, dramatic landscape."
+			tasks: [{
+				count: 8L
+				id: "2352B006C784BD4D"
+				item: { Count: 8, id: "iceandfire:chared_stone" }
+				type: "item"
+			}]
+			title: "Chared Stone"
+			x: 22.0d
+			y: -34.5d
+		}
+		{
+			id: "2C349C72499EC573"
+			rewards: [{
+				count: 4
+				id: "547DC09A3E0B9031"
+				item: "iceandfire:frozen_cobblestone"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Frozen Stone is locked in permanent frost. Ice dragons leave it wherever they land."
+			tasks: [{
+				count: 8L
+				id: "6B4C862BAEEB725E"
+				item: { Count: 8, id: "iceandfire:frozen_stone" }
+				type: "item"
+			}]
+			title: "Frozen Stone"
+			x: 24.0d
+			y: -34.5d
+		}
+		{
+			dependencies: ["401C1FBDC241B41E"]
+			id: "4C38DBCE79180023"
+			rewards: [{
+				count: 4
+				id: "4017A5212DDEDD7D"
+				item: "iceandfire:crackled_cobblestone"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Crackled Stone is glassed by lightning. It hums faintly when a storm is coming."
+			tasks: [{
+				count: 8L
+				id: "74FA17C96CA09E52"
+				item: { Count: 8, id: "iceandfire:crackled_stone" }
+				type: "item"
+			}]
+			title: "Crackled Stone"
+			x: 26.0d
+			y: -34.5d
+		}
+		{
+			dependencies: ["2C349C72499EC573"]
+			id: "1DBE2333BAA18EBF"
+			rewards: [{
+				count: 2
+				id: "43DC149F33636DEF"
+				item: "iceandfire:frozen_splinters"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Splinters of ancient frozen wood. Sharp enough to use as a weapon, cold enough to hurt."
+			tasks: [{
+				count: 4L
+				id: "03FB1AAEF5C351D7"
+				item: { Count: 4, id: "iceandfire:frozen_splinters" }
+				type: "item"
+			}]
+			title: "Frozen Splinters"
+			x: 28.0d
+			y: -34.5d
+		}
+		{
+			id: "7D92B34CCB1A3D54"
+			rewards: [{
+				count: 2
+				id: "1B61AD568283AE08"
+				item: "iceandfire:troll_tusk"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A troll axe is a tree trunk with a rock tied to it. It hits like a falling mountain."
+			tasks: [{
+				id: "4A7BF13D7B0BE02D"
+				item: {
+					Count: 1
+					id: "iceandfire:troll_weapon_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Troll Axe"
+			x: -4.0d
+			y: -36.0d
+		}
+		{
+			id: "131F0FA917DA73EA"
+			rewards: [{
+				count: 2
+				id: "07CB7BB20DF7B8F2"
+				item: "iceandfire:troll_tusk"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The troll hammer is slow, heavy and absolutely final. Bring two hands."
+			tasks: [{
+				id: "40127C8FD69655B3"
+				item: {
+					Count: 1
+					id: "iceandfire:troll_weapon_hammer"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Troll Hammer"
+			x: -2.0d
+			y: -36.0d
+		}
+		{
+			id: "5CC7962D9142AA9D"
+			rewards: [{
+				count: 2
+				id: "64F1EFBC89567897"
+				item: "iceandfire:troll_tusk"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A troll trunk is exactly what it sounds like: a whole small tree, swung at your head."
+			tasks: [{
+				id: "2F78DBE9057C135C"
+				item: {
+					Count: 1
+					id: "iceandfire:troll_weapon_trunk"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Troll Trunk"
+			x: 0.0d
+			y: -36.0d
+		}
+		{
+			id: "736765C95C5294F0"
+			rewards: [{
+				count: 2
+				id: "09C4A3A7A0232CFD"
+				item: "iceandfire:troll_tusk"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "The column is a stone pillar used as a club. The trolls call it architecture."
+			tasks: [{
+				id: "5C76EBFC48257A0E"
+				item: {
+					Count: 1
+					id: "iceandfire:troll_weapon_column"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Troll Column"
+			x: 2.0d
+			y: -36.0d
+		}
+		{
+			dependencies: ["72879B75D08F7E72"]
+			id: "2FACA6264A59C0DB"
+			rewards: [{
+				count: 2
+				id: "4E9A71430C9D04BD"
+				item: "iceandfire:sea_serpent_scales_red"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "0217A01E450E5C43"
+				item: {
+					Count: 1
+					id: "iceandfire:tide_red_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Red Tide Armour"
+			x: 4.0d
+			y: -36.0d
+		}
+		{
+			id: "1067D4B81880C726"
+			rewards: [{
+				count: 2
+				id: "6C10E15C03D74852"
+				item: "iceandfire:sea_serpent_scales_teal"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "71A2BB6F1338AA9E"
+				item: {
+					Count: 1
+					id: "iceandfire:tide_teal_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Teal Tide Armour"
+			x: 6.0d
+			y: -36.0d
+		}
+		{
+			id: "4E55620CCB94DA49"
+			rewards: [{
+				count: 2
+				id: "7DADBFAC6404EE66"
+				item: "iceandfire:sea_serpent_scales_green"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "6A42AE0085B21A39"
+				item: {
+					Count: 1
+					id: "iceandfire:tide_green_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Green Tide Armour"
+			x: 8.0d
+			y: -36.0d
+		}
+		{
+			id: "4FEEB5B8E8D00934"
+			rewards: [{
+				count: 2
+				id: "5F32EF1F705DBFFC"
+				item: "iceandfire:sea_serpent_scales_purple"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "43D96E9CBB1D538A"
+				item: {
+					Count: 1
+					id: "iceandfire:tide_purple_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Purple Tide Armour"
+			x: 10.0d
+			y: -36.0d
+		}
+		{
+			dependencies: ["71F88FB0BAD2743A"]
+			id: "74B1C67E61F6521A"
+			rewards: [{
+				count: 2
+				id: "2E830FE11EA06618"
+				item: "iceandfire:sea_serpent_scales_bronze"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "6382B33B80F7A405"
+				item: {
+					Count: 1
+					id: "iceandfire:tide_bronze_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Bronze Tide Armour"
+			x: 12.0d
+			y: -36.0d
+		}
+		{
+			dependencies: ["3187C5CBCBD89023"]
+			id: "4E3C79D8A8A1CDAA"
+			rewards: [{
+				count: 2
+				id: "750749D260D97422"
+				item: "iceandfire:sea_serpent_scales_deepblue"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "5A4CBDE6365AB301"
+				item: {
+					Count: 1
+					id: "iceandfire:tide_deepblue_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Deep Blue Tide Armour"
+			x: 14.0d
+			y: -36.0d
+		}
+		{
+			id: "180F07A665F88A6D"
+			rewards: [{
+				count: 2
+				id: "08DAAEBE3610D530"
+				item: "iceandfire:sea_serpent_scales_blue"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Tide armour lets you breathe and move freely underwater. Each colour is a different serpent."
+			tasks: [{
+				id: "1023F5F339A4FB1F"
+				item: {
+					Count: 1
+					id: "iceandfire:tide_blue_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Blue Tide Armour"
+			x: 16.0d
+			y: -36.0d
+		}
+		{
+			dependencies: ["21CF9ADF8F1986AC"]
+			id: "647AA34DE1DAD579"
+			rewards: [{
+				count: 2
+				id: "55D7646A0529C347"
+				item: "iceandfire:dragonbone"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Even dragons need farms. The dragonbone hoe tills soil faster than any other."
+			tasks: [{
+				id: "187F42153027DF4A"
+				item: {
+					Count: 1
+					id: "iceandfire:dragonbone_hoe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Dragonbone Hoe"
+			x: 18.0d
+			y: -36.0d
+		}
+		{
+			dependencies: ["143C9EBB2AC4EFFC"]
+			id: "23359DAD37676D18"
+			rewards: [{
+				id: "5B56CD0221109420"
+				item: "iceandfire:dragonsteel_fire_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A hoe made of the strongest metal in the world. The crops grow out of sheer respect."
+			tasks: [
+				{
+					id: "2ADB2559CF2A8F6B"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonsteel_fire_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1A7E513F496BC715"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonsteel_ice_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Dragonsteel Hoe"
+			x: 20.0d
+			y: -36.0d
+		}
+		{
+			dependencies: ["7F349FEB576CF0FD"]
+			id: "0CA11077E388F141"
+			rewards: [{
+				count: 2
+				id: "45D09E9667F65403"
+				item: "iceandfire:deathworm_chitin_white"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Red, white and yellow gauntlets for every taste. Collect the set and punch a dragon."
+			tasks: [
+				{
+					id: "0E579A964799F403"
+					item: {
+						Count: 1
+						id: "iceandfire:deathworm_gauntlet_white"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "523194334666AA2B"
+					item: {
+						Count: 1
+						id: "iceandfire:deathworm_gauntlet_yellow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "All the Gauntlets"
+			x: 22.0d
+			y: -36.0d
+		}
+		{
+			dependencies: ["0573D7019FDCE9F3"]
+			id: "178AAB3AD9FF6CEA"
+			rewards: [{
+				id: "3BB1619A25D2C59B"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "Dragonbone swords come in three elements. Each one carries a fragment of its dragon's breath."
+			tasks: [
+				{
+					id: "0057536C80459F3F"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonbone_sword_fire"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "48B42997A8764BA2"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonbone_sword_ice"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "23657D9107A1B021"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonbone_sword_lightning"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Elemental Dragonbone Swords"
+			x: -4.0d
+			y: -39.0d
+		}
+		{
+			dependencies: ["31B297356272B0F3"]
+			id: "635678962A9E30CA"
+			rewards: [
+				{
+					count: 8
+					id: "5A339FD5A8DEC23C"
+					item: "iceandfire:dragon_meal"
+					type: "item"
+				}
+				{
+					id: "3E642BE7A2D89F15"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Eight more eggs for the collection. A nest full of dragons is a perfectly reasonable goal."
+			tasks: [
+				{
+					id: "44A132E5550F2C7C"
+					item: "iceandfire:dragonegg_amythest"
+					type: "item"
+				}
+				{
+					id: "310F9343879455E3"
+					item: "iceandfire:dragonegg_black"
+					type: "item"
+				}
+				{
+					id: "6F48B54655E01C15"
+					item: "iceandfire:dragonegg_bronze"
+					type: "item"
+				}
+				{
+					id: "568D38B35CF11D16"
+					item: "iceandfire:dragonegg_copper"
+					type: "item"
+				}
+				{
+					id: "6494F7843ED7A189"
+					item: "iceandfire:dragonegg_electric"
+					type: "item"
+				}
+				{
+					id: "341A825E3ABE9014"
+					item: "iceandfire:dragonegg_gray"
+					type: "item"
+				}
+				{
+					id: "61A673C6F1AA9D3C"
+					item: "iceandfire:dragonegg_sapphire"
+					type: "item"
+				}
+				{
+					id: "4040F4C5EA8935AB"
+					item: "iceandfire:dragonegg_silver"
+					type: "item"
+				}
+			]
+			title: "The Whole Rainbow"
+			x: 0.0d
+			y: -39.0d
+		}
+		{
+			id: "2F4193F8B2015E93"
+			rewards: [{
+				id: "168BE58729C5593E"
+				item: "iceandfire:summoning_crystal_fire"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Fire, ice and lightning crystals complete the set. Now you can call any dragon you like."
+			tasks: [
+				{
+					id: "24A2DA379388B59D"
+					item: "iceandfire:summoning_crystal_ice"
+					type: "item"
+				}
+				{
+					id: "04E7712AA6DFFDC7"
+					item: "iceandfire:summoning_crystal_lightning"
+					type: "item"
+				}
+			]
+			title: "All the Summoning Crystals"
+			x: 2.0d
+			y: -39.0d
+		}
+		{
+			id: "523A34669792AD45"
+			rewards: [{
+				id: "2E30F03430BA8D07"
+				type: "xp_levels"
+				xp_levels: 6
+			}]
+			shape: "square"
+			size: 1.3d
+			subtitle: "Four skulls from four very different monsters. Hang them where guests can see them."
+			tasks: [
+				{
+					id: "74FDDC9B51913925"
+					item: "iceandfire:hippogryph_skull"
+					type: "item"
+				}
+				{
+					id: "6C32AC894EA89F4A"
+					item: "iceandfire:amphithere_skull"
+					type: "item"
+				}
+				{
+					id: "71817D91E3771332"
+					item: "iceandfire:stymphalian_skull"
+					type: "item"
+				}
+				{
+					id: "24D5924D89C90FEC"
+					item: "iceandfire:seaserpent_skull"
+					type: "item"
+				}
+			]
+			title: "Wall of Trophies"
+			x: 4.0d
+			y: -39.0d
+		}
+		{
+			id: "7B62F4EDA455C1C2"
+			rewards: [{
+				count: 2
+				id: "4BDFCD9109D28096"
+				item: "iceandfire:dragonscales_red"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Shiny scales are prized by collectors. They are said to bring luck - or at least a good trade."
+			tasks: [{
+				count: 4L
+				id: "5E42EDCF97A5F542"
+				item: { Count: 4, id: "iceandfire:shiny_scales" }
+				type: "item"
+			}]
+			title: "Shiny Scales"
+			x: 6.0d
+			y: -39.0d
+		}
+		{
+			dependencies: ["7BD2B88AF0A6F182"]
+			id: "6EADFEE579AFA025"
+			rewards: [{
+				count: 2
+				id: "167953A4F882BC74"
+				item: "iceandfire:myrmex_desert_chitin"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "A stinger full of venom. Myrmex weapons use it to poison anything that survives the first hit."
+			tasks: [{
+				id: "242B0BCD11B578AD"
+				item: "iceandfire:myrmex_stinger"
+				type: "item"
+			}]
+			title: "Myrmex Stinger"
+			x: 8.0d
+			y: -39.0d
+		}
+		{
+			id: "30CA2279500FDB56"
+			rewards: [{
+				id: "64E387EA17115BF5"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "diamond"
+			size: 1.2d
+			subtitle: "Venom swords coat the blade in myrmex poison. The wound keeps hurting long after the fight."
+			tasks: [
+				{
+					id: "40ADD0358035FE76"
+					item: {
+						Count: 1
+						id: "iceandfire:myrmex_desert_sword_venom"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2CDFC79922F4DEA9"
+					item: {
+						Count: 1
+						id: "iceandfire:myrmex_jungle_sword_venom"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Venom Blades"
+			x: 10.0d
+			y: -39.0d
+		}
+		{
+			dependencies: ["7511D200FBA1854E"]
+			id: "3DC98CDD865856B6"
+			rewards: [{
+				id: "25AF6C81F20DBFC7"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "square"
+			size: 1.3d
+			subtitle: "Everything a jungle colony needs: a staff, a swarm, an egg and a light for the tunnels."
+			tasks: [
+				{
+					id: "059F0F591C4F486A"
+					item: "iceandfire:myrmex_jungle_staff"
+					type: "item"
+				}
+				{
+					id: "1CD585EAEBD8F82C"
+					item: "iceandfire:myrmex_jungle_swarm"
+					type: "item"
+				}
+				{
+					id: "79A75346EE2233F6"
+					item: "iceandfire:myrmex_jungle_egg"
+					type: "item"
+				}
+				{
+					id: "633B4A718D48BAAB"
+					item: "iceandfire:myrmex_jungle_biolight"
+					type: "item"
+				}
+			]
+			title: "Jungle Colony"
+			x: 12.0d
+			y: -39.0d
+		}
+		{
+			dependencies: ["34F245E72A9DB6E1"]
+			id: "3E4E0DB7E6F3A5D7"
+			rewards: [{
+				id: "105F48175E30B305"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "The Lich's own staff. It raises the dead, drains the living and looks magnificent doing it."
+			tasks: [{
+				id: "1A6C3C42C22A0470"
+				item: {
+					Count: 1
+					id: "iceandfire:lich_staff"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Staff of the Lich"
+			x: 14.0d
+			y: -39.0d
+		}
+		{
+			id: "3D1B6F2B54E8651E"
+			rewards: [{
+				count: 8
+				id: "5EA43508636AB8E5"
+				item: "minecraft:white_wool"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Armour made of wool and bad decisions. It is warm, soft and absolutely hilarious."
+			tasks: [
+				{
+					id: "55E1D3832FFAF3DE"
+					item: {
+						Count: 1
+						id: "iceandfire:sheep_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2509838FADC7BA67"
+					item: {
+						Count: 1
+						id: "iceandfire:sheep_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "22DD111A56FE3BF0"
+					item: {
+						Count: 1
+						id: "iceandfire:sheep_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "26D87F0F5D22EBA9"
+					item: {
+						Count: 1
+						id: "iceandfire:sheep_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Sheep Armour"
+			x: 16.0d
+			y: -39.0d
+		}
+		{
+			dependencies: ["77ACF511A1908487"]
+			id: "0EA5D27ADEA99C84"
+			rewards: [{
+				id: "72737BFF4B7F27B7"
+				item: "iceandfire:dragonarmor_iron_body"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.3d
+			subtitle: "Dragon armour comes in copper, iron, gold, silver, diamond and dragonsteel. Start a collection."
+			tasks: [
+				{
+					id: "4275BE97B167EF1A"
+					item: "iceandfire:dragonarmor_copper_body"
+					type: "item"
+				}
+				{
+					id: "0EFFA933F399005B"
+					item: "iceandfire:dragonarmor_gold_body"
+					type: "item"
+				}
+				{
+					id: "76D59C9EF36E6D83"
+					item: "iceandfire:dragonarmor_silver_body"
+					type: "item"
+				}
+				{
+					id: "0F2AE5F7E5CD4B85"
+					item: "iceandfire:dragonarmor_diamond_body"
+					type: "item"
+				}
+			]
+			title: "Armour for Every Dragon"
+			x: 18.0d
+			y: -39.0d
+		}
+		{
+			id: "31F30CF81F6438DF"
+			rewards: [{
+				count: 4
+				id: "73D351F1F9D50D7E"
+				item: "iceandfire:raw_silver"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Copper and silver spawn in their own ore veins. Deepslate silver is the richest of them all."
+			tasks: [
+				{
+					count: 4L
+					id: "63AA7EDEC86BBAC1"
+					item: {
+						Count: 4
+						id: "minecraft:copper_ore"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "490146261205EABD"
+					item: { Count: 4, id: "iceandfire:silver_ore" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7A471CEA985C98D3"
+					item: { Count: 4, id: "iceandfire:deepslate_silver_ore" }
+					type: "item"
+				}
+			]
+			title: "Ice and Fire Ores"
+			x: 20.0d
+			y: -39.0d
+		}
+		{
+			id: "35E4BCB54D2AC9A6"
+			rewards: [{
+				count: 4
+				id: "5344DCBA42A52302"
+				item: "iceandfire:silver_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Compact storage for copper and raw silver. Nine ingots in, nine ingots out - eventually."
+			tasks: [
+				{
+					id: "0D653720B0E84C0D"
+					item: "minecraft:copper_block"
+					type: "item"
+				}
+				{
+					id: "62196F161C0A8C62"
+					item: "iceandfire:raw_silver_block"
+					type: "item"
+				}
+			]
+			title: "Metal Storage"
+			x: 22.0d
+			y: -39.0d
+		}
+		{
+			dependencies: ["5A5F964478144AA3"]
+			id: "29083F98FDAD2C74"
+			rewards: [{
+				count: 3
+				id: "0343762E9E41F036"
+				item: "minecraft:white_banner"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Banner patterns for each element. Mark your territory with the sigil of your favourite dragon."
+			tasks: [
+				{
+					id: "353F0D5B152C657A"
+					item: "iceandfire:banner_pattern_fire"
+					type: "item"
+				}
+				{
+					id: "30C6B893211A0591"
+					item: "iceandfire:banner_pattern_ice"
+					type: "item"
+				}
+				{
+					id: "38C4BA0724F16905"
+					item: "iceandfire:banner_pattern_lightning"
+					type: "item"
+				}
+			]
+			title: "Heraldry of Fire and Ice"
+			x: 26.0d
+			y: -39.0d
+		}
+		{
+			id: "3DCFB62C8D362C8D"
+			rewards: [{
+				count: 2
+				id: "2B2B95E813DBFD06"
+				item: "iceandfire:troll_leather_frost"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Frost trolls swing frozen trees and pillars of ice. The northern variants hit the hardest."
+			tasks: [
+				{
+					id: "2FF41B6F39358DFE"
+					item: {
+						Count: 1
+						id: "iceandfire:troll_weapon_column_frost"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1ECE94AE6B7167C5"
+					item: {
+						Count: 1
+						id: "iceandfire:troll_weapon_trunk_frost"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Frost Troll Weapons"
+			x: 28.0d
+			y: -39.0d
+		}
+		{
+			id: "43BEA4676364C777"
+			rewards: [{
+				count: 4
+				id: "1891A978AE2EF55E"
+				item: "iceandfire:deathworm_chitin_red"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Chitin armour in all three colours. Light, tough and faintly alive - just like the worm."
+			tasks: [
+				{
+					id: "1106D08BF3655B7A"
+					item: {
+						Count: 1
+						id: "iceandfire:deathworm_white_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "683AF35895DC32F6"
+					item: {
+						Count: 1
+						id: "iceandfire:deathworm_yellow_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "37019E3A30057550"
+					item: {
+						Count: 1
+						id: "iceandfire:deathworm_red_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Full Deathworm Kit"
+			x: 30.0d
+			y: -39.0d
+		}
+		{
+			dependencies: ["45B93404BFD39241"]
+			id: "47A07D7F1D8A424B"
+			rewards: [
+				{
+					count: 2
+					id: "230C4878E750B0AF"
+					item: "iceandfire:dragonsteel_lightning_ingot"
+					type: "item"
+				}
+				{
+					id: "5E91F5092554C5D2"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Ice and lightning dragonsteel, forged into the finest weapons in the world. Nothing survives them."
+			tasks: [
+				{
+					id: "10F06E9891132F6E"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonsteel_ice_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "361C892B83BED371"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonsteel_lightning_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "45D44629C74E1141"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonsteel_lightning_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "The Full Dragonsteel Set"
+			x: 32.0d
+			y: -39.0d
+		}
+		{
+			dependencies: ["28B646A8A7B99391"]
+			id: "0BFAC197E0A46954"
+			rewards: [{
+				count: 4
+				id: "2FCE059F58ACB3E6"
+				item: "iceandfire:dragonscales_red"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Nine scales press into one block. Build a shimmering floor from the hides of your enemies."
+			tasks: [
+				{
+					id: "6E2FC88E8E1CAD66"
+					item: "iceandfire:dragonscale_red"
+					type: "item"
+				}
+				{
+					id: "7C2A1EBB0650E5B7"
+					item: "iceandfire:dragonscale_blue"
+					type: "item"
+				}
+				{
+					id: "58C039D28F473358"
+					item: "iceandfire:dragonscale_electric"
+					type: "item"
+				}
+			]
+			title: "Scale Blocks"
+			x: 34.0d
+			y: -39.0d
+		}
+	]
+	title: "Ice and Fire"
+}

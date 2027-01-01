@@ -1,0 +1,11 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ad_astra"
+	group: ""
+	id: "1DED71AD2C3F7A17"
+	order_index: 4
+	quest_links: [ ]
+	quests: [ ]
+	title: "Ad Astra"
+}

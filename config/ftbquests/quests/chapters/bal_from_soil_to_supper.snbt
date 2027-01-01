@@ -1,0 +1,825 @@
+{
+	filename: "bal_from_soil_to_supper"
+	id: "6EF1B120F5DFF4FC"
+	title: "From Soil to Supper"
+	icon: "minecraft:wheat"
+	group: "61801EAF7A062C1F"
+	order_index: 37
+	quest_links: []
+	quests: [
+		{
+			id: "66BBBDCB7E563C8A"
+			title: "From Soil to Supper • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6027BB85368AB515"
+					type: "item"
+					item: "minecraft:wooden_hoe"
+				}
+				{
+					id: "628EC2D40C9C0BB9"
+					type: "item"
+					item: "minecraft:wheat_seeds"
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "665BD397282570E0"
+					type: "item"
+					item: "minecraft:bread"
+					count: 5
+				}
+			]
+			description: ["Reserve one row for seed and one for the kitchen. Try serving a meal made entirely from the first harvest.", "Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "minecraft:wheat"
+			size: 1.3d
+		}
+		{
+			id: "6629C18989F17101"
+			title: "Harvest of the Wild"
+			x: 2.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "67C81C1CE1C3025A"
+					type: "advancement"
+					advancement: "farm_and_charm:main/find_wild_crops"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D9D05812FEABBCC"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 8
+				}
+			]
+			subtitle: "Find Wild Crops and collect them"
+			icon: "farm_and_charm:wild_tomatoes"
+			dependencies: ["66BBBDCB7E563C8A"]
+		}
+		{
+			id: "652CF076075064AE"
+			title: "Taste the Red"
+			x: 4.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6A9C160DC372BB50"
+					type: "advancement"
+					advancement: "farm_and_charm:main/eat_tomato"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "68E64B3EB404DA79"
+					type: "item"
+					item: "minecraft:carrot"
+					count: 8
+				}
+				{
+					id: "61F54E706A88386D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Eat a Tomato"
+			icon: "farm_and_charm:tomato"
+			dependencies: ["6629C18989F17101"]
+		}
+		{
+			id: "62C6DB0B7B880EE4"
+			title: "The Art of Drying"
+			x: 6.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6EC25A215252E184"
+					type: "advancement"
+					advancement: "farm_and_charm:main/introduction_drying"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6CE72DF1360C67AB"
+					type: "item"
+					item: "minecraft:egg"
+					count: 6
+				}
+			]
+			subtitle: "Place Bone Meal inside a Wooden Silo"
+			icon: "farm_and_charm:silo_wood"
+			dependencies: ["6629C18989F17101"]
+		}
+		{
+			id: "6619C54548B25A9A"
+			title: "What Came First...?"
+			x: 8.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "694115FDF801E331"
+					type: "advancement"
+					advancement: "farm_and_charm:main/place_chicken_nest"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6742F323508CF6BD"
+					type: "item"
+					item: "minecraft:bowl"
+					count: 8
+				}
+			]
+			subtitle: "Place a Chicken Nest"
+			icon: "farm_and_charm:chicken_nest"
+			dependencies: ["6629C18989F17101"]
+		}
+		{
+			id: "620B9CA2365E58FF"
+			title: "Cluckingham Palace"
+			x: 10.0d
+			y: -5.25d
+			shape: "square"
+			tasks: [
+				{
+					id: "6F2C9954241FFBAF"
+					type: "advancement"
+					advancement: "farm_and_charm:main/place_chicken_coop"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65128A77AA2991CF"
+					type: "item"
+					item: "minecraft:pumpkin"
+					count: 3
+				}
+				{
+					id: "67983C0231BF2367"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Place a Chicken Coop"
+			description: ["Reserve a clear yard on the door side. Fence it before introducing the chickens."]
+			icon: "farm_and_charm:chicken_coop"
+			dependencies: ["6619C54548B25A9A"]
+		}
+		{
+			id: "66EBAD73D8399486"
+			title: "Dinner Bell Rings"
+			x: 12.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6BD7CEDD5F9F7068"
+					type: "advancement"
+					advancement: "farm_and_charm:main/place_feeding_trough"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6933D181532190F6"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 8
+				}
+			]
+			subtitle: "Place a Feeding Trough"
+			icon: "farm_and_charm:feeding_trough"
+			dependencies: ["6629C18989F17101"]
+		}
+		{
+			id: "64BF35E1FA13BC5C"
+			title: "Crops of the Wild"
+			x: 2.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6A4BAF7EB8ACC106"
+					type: "advancement"
+					advancement: "farmersdelight:main/get_fd_seed"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E40BCFB4294015E"
+					type: "item"
+					item: "minecraft:egg"
+					count: 6
+				}
+			]
+			subtitle: "Four new crops may be found in the wild, across many climates... or maybe in a chest somewhere."
+			icon: "farmersdelight:wild_onions"
+			dependencies: ["66BBBDCB7E563C8A"]
+		}
+		{
+			id: "6FC2E24A97DD313C"
+			title: "Fungus Among Us"
+			x: 4.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6220D0300FAA22B3"
+					type: "advancement"
+					advancement: "farmersdelight:main/get_mushroom_colony"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "651799ED5F1B3C81"
+					type: "item"
+					item: "minecraft:bowl"
+					count: 8
+				}
+			]
+			subtitle: "Shear a fully mature Mushroom Colony. To grow them like this, you'll need a very rich soil..."
+			icon: "farmersdelight:red_mushroom_colony"
+			dependencies: ["64BF35E1FA13BC5C"]
+		}
+		{
+			id: "61C62FAF7937B143"
+			title: "Tall-mato"
+			x: 6.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6D9BD080A4A854CC"
+					type: "advancement"
+					advancement: "farmersdelight:main/harvest_ropelogged_tomato"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "632F62F1B3110B82"
+					type: "item"
+					item: "minecraft:pumpkin"
+					count: 3
+				}
+			]
+			subtitle: "Hang some rope above a tomato crop to make it grow taller"
+			icon: "farmersdelight:tomato"
+			dependencies: ["64BF35E1FA13BC5C"]
+		}
+		{
+			id: "622AAB690FA2F209"
+			title: "Dipping Your Roots"
+			x: 8.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6F1DACA875F23FF1"
+					type: "advancement"
+					advancement: "farmersdelight:main/plant_rice"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6441308056638690"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 8
+				}
+			]
+			subtitle: "Plant grains of Rice in a shallow water puddle"
+			icon: "farmersdelight:rice"
+			dependencies: ["64BF35E1FA13BC5C"]
+		}
+		{
+			id: "69B1DEDF124B02E0"
+			title: "Crop Rotation"
+			x: 10.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6438FFFC763F77BE"
+					type: "advancement"
+					advancement: "farmersdelight:main/plant_all_crops"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6EA5EA624F4D9C7D"
+					type: "item"
+					item: "minecraft:carrot"
+					count: 8
+				}
+				{
+					id: "6FBEF4AC1366AAC6"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Cultivate every food-related plant you can find, such as vegetables, fruits, fungi or roots!"
+			icon: "farmersdelight:cabbage"
+			dependencies: ["622AAB690FA2F209"]
+		}
+		{
+			id: "666552D14D2BFF33"
+			title: "Just a Little Mincing"
+			x: 12.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6AB453D8C259327F"
+					type: "advancement"
+					advancement: "farm_and_charm:main/introduction_mincing"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B7771505D6489F8"
+					type: "item"
+					item: "minecraft:egg"
+					count: 6
+				}
+			]
+			subtitle: "Place Beef inside a Mincer"
+			icon: "farm_and_charm:mincer"
+			dependencies: ["66BBBDCB7E563C8A"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6994E617FAB9BBC9"
+			title: "Dinner is Coming"
+			x: 2.0d
+			y: 1.75d
+			shape: "square"
+			tasks: [
+				{
+					id: "6C1209204B52BF85"
+					type: "advancement"
+					advancement: "farm_and_charm:main/place_stove"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "657DBA3F138B14BE"
+					type: "item"
+					item: "minecraft:pumpkin"
+					count: 3
+				}
+				{
+					id: "61DD0C81F0367A6F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Place a Stove"
+			description: ["Keep space above the stove for cookware. Store firewood away from wooden walls."]
+			icon: "farm_and_charm:stove"
+			dependencies: ["66BBBDCB7E563C8A"]
+		}
+		{
+			id: "6AB39CC48A70D1B1"
+			title: "Baking Bonanza"
+			x: 4.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "60FBFE9C1EDFE56C"
+					type: "advancement"
+					advancement: "farm_and_charm:main/bake_everything"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6760B0CBF732509A"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 8
+				}
+				{
+					id: "6BA57DAEA82FB515"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Bake every recipe possible"
+			icon: "farm_and_charm:baked_lamb_ham"
+			dependencies: ["6994E617FAB9BBC9"]
+		}
+		{
+			id: "66ECC54B859686A1"
+			title: "Culinary Conqueror"
+			x: 6.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "63C3EAB896BABDE5"
+					type: "advancement"
+					advancement: "farm_and_charm:main/cook_everything"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6068251ECE59AEB9"
+					type: "item"
+					item: "minecraft:carrot"
+					count: 8
+				}
+				{
+					id: "636606B45275D40D"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Make every available dish in a Cooking Pot"
+			icon: "farm_and_charm:goulash"
+			dependencies: ["66BBBDCB7E563C8A"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "62267C9217CA853F"
+			title: "Roasting Rampage"
+			x: 8.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "62B7E83FCB525D67"
+					type: "advancement"
+					advancement: "farm_and_charm:main/roast_everything"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C3A13FC1B743F1E"
+					type: "item"
+					item: "minecraft:egg"
+					count: 6
+				}
+				{
+					id: "6B4EF1FD2A268E93"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Roast every type of food to perfection"
+			icon: "farm_and_charm:bacon_with_eggs"
+			dependencies: ["66BBBDCB7E563C8A"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "612ACF36643FCF21"
+			title: "Watch Your Fingers"
+			x: 10.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6FCDCC83EA3C6142"
+					type: "advancement"
+					advancement: "farmersdelight:main/use_cutting_board"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D80E941E6DD25BF"
+					type: "item"
+					item: "minecraft:bowl"
+					count: 8
+				}
+			]
+			subtitle: "With a tool in hand, use a Cutting Board to break down an item"
+			icon: "farmersdelight:cutting_board"
+			dependencies: ["66BBBDCB7E563C8A"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6BBF4C6855D20C4D"
+			title: "If You Can't Take the Heat..."
+			x: 12.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6F074D2EA2433146"
+					type: "advancement"
+					advancement: "farmersdelight:main/obtain_netherite_knife"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "667018E8F5E781B0"
+					type: "item"
+					item: "minecraft:pumpkin"
+					count: 3
+				}
+				{
+					id: "677355E02EAF49BB"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Spend a whole Netherite Ingot to upgrade your knife! Or get out of the kitchen."
+			icon: "farmersdelight:netherite_knife"
+			dependencies: ["612ACF36643FCF21"]
+		}
+		{
+			id: "694F44AD5D1A4448"
+			title: "Bonfire Lit"
+			x: 2.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "60F6286B9BF71B88"
+					type: "advancement"
+					advancement: "farmersdelight:main/place_campfire"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "678C496C12EA521C"
+					type: "item"
+					item: "minecraft:carrot"
+					count: 8
+				}
+			]
+			subtitle: "Place down a Campfire to cook some food"
+			icon: "minecraft:campfire"
+			dependencies: ["66BBBDCB7E563C8A"]
+		}
+		{
+			id: "6A2FACB3EB5FE07D"
+			title: "Dinner's Served!"
+			x: 4.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "695AF97486AAFBCD"
+					type: "advancement"
+					advancement: "farmersdelight:main/place_cooking_pot"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "68C4779E40940DF4"
+					type: "item"
+					item: "minecraft:egg"
+					count: 6
+				}
+				{
+					id: "61D4361E6A3CFA21"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Put down a Cooking Pot and start preparing meals!"
+			icon: "farmersdelight:cooking_pot"
+			dependencies: ["694F44AD5D1A4448"]
+		}
+		{
+			id: "664D9511833EF504"
+			title: "Master Chef"
+			x: 6.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "699B011BA9423C8E"
+					type: "advancement"
+					advancement: "farmersdelight:main/master_chef"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65FF7312EC2F2F8C"
+					type: "item"
+					item: "minecraft:bowl"
+					count: 8
+				}
+				{
+					id: "69FEA4E4AB2C1D05"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Eat a course of every meal available!"
+			icon: "farmersdelight:honey_glazed_ham"
+			dependencies: ["66BBBDCB7E563C8A"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6DFAFFF24F5BBA59"
+			title: "Masterchef Manifest"
+			x: 8.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6FF7D82440328988"
+					type: "advancement"
+					advancement: "farm_and_charm:main/make_everything"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "625466F8F9E08B1F"
+					type: "item"
+					item: "minecraft:pumpkin"
+					count: 3
+				}
+				{
+					id: "69D0E1FB2F995F7F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Craft every available Farm and Charm Dish"
+			icon: "farm_and_charm:stuffed_chicken"
+			dependencies: ["66BBBDCB7E563C8A"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "69AFCB12B713E259"
+			title: "Wild Butcher"
+			x: 10.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "68D4E4AFC32F857D"
+					type: "advancement"
+					advancement: "farmersdelight:main/get_ham"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "61EB3DD9793804EC"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 8
+				}
+			]
+			subtitle: "Use a Knife to extract Ham from Pigs or Hoglins"
+			icon: "farmersdelight:ham"
+			dependencies: ["66BBBDCB7E563C8A"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6E192C07BE7C9465"
+			title: "Grasping at Straws"
+			x: 12.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6D14CF6C8C499A0D"
+					type: "advancement"
+					advancement: "farmersdelight:main/harvest_straw"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "61F5D24216E4C06A"
+					type: "item"
+					item: "minecraft:carrot"
+					count: 8
+				}
+			]
+			subtitle: "Harvest grass, wheat or rice with a Knife to collect Straw"
+			icon: "farmersdelight:straw"
+			dependencies: ["66BBBDCB7E563C8A"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6820143211A5AD60"
+			title: "A Pantry for Winter"
+			x: 2.0d
+			y: 0.5d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "68F42C18845B8B54"
+					type: "item"
+					item: "minecraft:hay_block"
+					count: 6
+				}
+				{
+					id: "698A92096230C979"
+					type: "item"
+					item: "minecraft:baked_potato"
+					count: 24
+				}
+				{
+					id: "6005CE21DBA53CB4"
+					type: "item"
+					item: "minecraft:dried_kelp_block"
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "6C5393451DDD4F0F"
+					type: "item"
+					item: "minecraft:name_tag"
+				}
+				{
+					id: "6C92CEE9948B03DF"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 2
+				}
+			]
+			subtitle: "Stack dry staples beside the stove. A separate seed chest prevents the last harvest from becoming dinner."
+			description: ["Milestone: Dinner is Coming. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:wheat"
+			dependencies: ["6994E617FAB9BBC9"]
+		}
+		{
+			id: "604AA25C938AAB91"
+			title: "Catering the Colony"
+			x: 10.0d
+			y: -4.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6D2D3D3877165A8D"
+					type: "item"
+					item: "farmersdelight:chicken_soup"
+					count: 6
+				}
+				{
+					id: "6A29EF9809105CD3"
+					type: "item"
+					item: "minecraft:bread"
+					count: 16
+				}
+				{
+					id: "68633252CFAD47D9"
+					type: "item"
+					item: "minecraft:pumpkin_pie"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "68FB2D018D152CF0"
+					type: "item"
+					item: "minecraft:gold_block"
+					count: 2
+				}
+				{
+					id: "68A85FF84BF57754"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Prepare six hot servings and dessert before the next construction shift."
+			description: ["Milestone: Cluckingham Palace. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:wheat"
+			dependencies: ["620B9CA2365E58FF"]
+		}
+	]
+}

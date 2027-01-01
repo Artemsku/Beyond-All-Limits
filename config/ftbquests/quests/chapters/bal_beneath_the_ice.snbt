@@ -1,0 +1,553 @@
+{
+	filename: "bal_beneath_the_ice"
+	id: "69970AB478FC2FBF"
+	title: "Beneath the Ice"
+	icon: "minecraft:heart_of_the_sea"
+	group: "6D5C82B7CE72CAFA"
+	order_index: 35
+	quest_links: []
+	quests: [
+		{
+			id: "67FA8705B1AB431E"
+			title: "Beneath the Ice • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6424E8145254C7E1"
+					type: "item"
+					item: "minecraft:oak_boat"
+				}
+				{
+					id: "6DDA9F7C5E246280"
+					type: "item"
+					item: "minecraft:cooked_cod"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "63549C5D91508170"
+					type: "item"
+					item: "minecraft:lantern"
+					count: 2
+				}
+			]
+			subtitle: "Make an air pocket on the edge of the Ice Maze. Mark the route back with lights on one side only."
+			description: ["Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "minecraft:heart_of_the_sea"
+			size: 1.3d
+		}
+		{
+			id: "62DDBE8825D423AA"
+			title: "Ice Maze"
+			x: 2.0d
+			y: -3.5d
+			shape: "square"
+			tasks: [
+				{
+					id: "621631A6F055B806"
+					type: "advancement"
+					advancement: "aquamirae:adventure/find_ice_maze"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6DD53F43E968D6CE"
+					type: "item"
+					item: "minecraft:cooked_salmon"
+					count: 6
+				}
+				{
+					id: "69A2877C08A998FE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Find the Ice Maze location in the Frozen Ocean biome."
+			description: ["Bring a spare boat. Ice and open water alternate along the coast."]
+			icon: "minecraft:blue_ice"
+			dependencies: ["67FA8705B1AB431E"]
+		}
+		{
+			id: "6DD1E2121BA4CBB3"
+			title: "Shine!"
+			x: 4.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "68304E6593AE1C36"
+					type: "advancement"
+					advancement: "aquamirae:adventure/catch_golden_moth"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A4678121C4C2704"
+					type: "item"
+					item: "minecraft:prismarine_shard"
+					count: 8
+				}
+			]
+			subtitle: "Catch a shining moth in a bottle"
+			icon: "aquamirae:golden_moth_in_a_jar"
+			dependencies: ["62DDBE8825D423AA"]
+		}
+		{
+			id: "63E56D1081B5458E"
+			title: "Almost Like a Fan"
+			x: 6.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "60B379476DC25486"
+					type: "advancement"
+					advancement: "aquamirae:adventure/obtain_fin"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6F2B317C11BF89E0"
+					type: "item"
+					item: "minecraft:lantern"
+					count: 4
+				}
+			]
+			subtitle: "Obtain a Fin"
+			icon: "aquamirae:fin"
+			dependencies: ["62DDBE8825D423AA"]
+		}
+		{
+			id: "6D71EDEB997091EA"
+			title: "Perfect Instance"
+			x: 8.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6D03DF357E1EBFCB"
+					type: "advancement"
+					advancement: "aquamirae:adventure/obtain_anglers_fang"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "676630F6D7B8518D"
+					type: "item"
+					item: "minecraft:kelp"
+					count: 12
+				}
+			]
+			subtitle: "Obtain an Angler's Fang"
+			icon: "aquamirae:anglers_fang"
+			dependencies: ["63E56D1081B5458E"]
+		}
+		{
+			id: "62803CB03974BDF2"
+			title: "Terrible Armor"
+			x: 10.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6579DB802DACB365"
+					type: "advancement"
+					advancement: "aquamirae:adventure/terrible_armor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "66CA8A777471C21A"
+					type: "item"
+					item: "minecraft:glow_ink_sac"
+					count: 3
+				}
+				{
+					id: "617508A960C53500"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Craft and equip a full set of Terrible Armor"
+			icon: "aquamirae:terrible_chestplate"
+			dependencies: ["6D71EDEB997091EA"]
+		}
+		{
+			id: "614293972A96F80F"
+			title: "Three-Bolt Suit"
+			x: 12.0d
+			y: -3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "680775F137D4B1C5"
+					type: "advancement"
+					advancement: "aquamirae:adventure/three_bolt_armor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "60E404E732A125A3"
+					type: "item"
+					item: "minecraft:cooked_salmon"
+					count: 6
+				}
+				{
+					id: "68F15BDB790F3DD5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Craft and equip a full set of Three-Bolt Armor"
+			icon: "aquamirae:three_bolt_helmet"
+			dependencies: ["62803CB03974BDF2"]
+		}
+		{
+			id: "65F5DB2E03DA42B3"
+			title: "Abyssal Armor"
+			x: 2.0d
+			y: 0.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6E33E4C3C76DEC6B"
+					type: "advancement"
+					advancement: "aquamirae:adventure/abyssal_armor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6527D86B0D8559DF"
+					type: "item"
+					item: "minecraft:lantern"
+					count: 4
+				}
+				{
+					id: "62AE3917A785D39D"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Craft and equip a full set of Abyssal Armor"
+			icon: "aquamirae:abyssal_brigantine"
+			dependencies: ["67FA8705B1AB431E"]
+		}
+		{
+			id: "6CD6FB2ECDFA5404"
+			title: "The Light in the Darkness"
+			x: 4.0d
+			y: 0.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "61557B44BA49AFB4"
+					type: "advancement"
+					advancement: "aquamirae:adventure/obtain_esca"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "61EA313091919233"
+					type: "item"
+					item: "minecraft:kelp"
+					count: 12
+				}
+			]
+			subtitle: "Obtain an Esca"
+			icon: "aquamirae:esca"
+			dependencies: ["67FA8705B1AB431E"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "65FC924285123C89"
+			title: "Seafood"
+			x: 6.0d
+			y: 0.0d
+			shape: "circle"
+			tasks: [
+				{
+					id: "665CE7B1FF53D5E3"
+					type: "advancement"
+					advancement: "aquamirae:adventure/consume_sea_stew"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "68BBF95BD569E382"
+					type: "item"
+					item: "minecraft:glow_ink_sac"
+					count: 3
+				}
+				{
+					id: "6F2256D3F59666B5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Cook and eat Sea Stew"
+			icon: "aquamirae:sea_stew"
+			dependencies: ["6CD6FB2ECDFA5404"]
+		}
+		{
+			id: "68B7CB0CDDE3A07A"
+			title: "Power of the Sea"
+			x: 8.0d
+			y: 0.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6FA98AA72F308318"
+					type: "advancement"
+					advancement: "aquamirae:adventure/consume_poseidons_breakfast"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65B7A52E6349386B"
+					type: "item"
+					item: "minecraft:cooked_salmon"
+					count: 6
+				}
+				{
+					id: "6599AFD513867454"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Cook and eat Poseidon's Breakfast"
+			icon: "aquamirae:poseidons_breakfast"
+			dependencies: ["65FC924285123C89"]
+		}
+		{
+			id: "62C47635A38D14F3"
+			title: "Exploration"
+			x: 10.0d
+			y: 0.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "6FDD8B94C6C914AE"
+					type: "advancement"
+					advancement: "aquamirae:adventure/obtain_shell_horn"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6993CBC0C67EED18"
+					type: "item"
+					item: "minecraft:prismarine_shard"
+					count: 8
+				}
+				{
+					id: "6B4E484E7E6C538E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Find an important item while exploring frozen ships"
+			description: ["Mark the last safe air pocket before entering another chamber."]
+			icon: "aquamirae:shell_horn"
+			dependencies: ["67FA8705B1AB431E"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "602CBFE299CBC901"
+			title: "The Dead Sea"
+			x: 12.0d
+			y: 0.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6AA7479106D31795"
+					type: "advancement"
+					advancement: "aquamirae:adventure/obtain_frozen_key"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "627A816AE313E81B"
+					type: "item"
+					item: "minecraft:lantern"
+					count: 4
+				}
+				{
+					id: "634F38061426A630"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Use the Shell Horn near the water and take the key from the captain's ghost"
+			icon: "aquamirae:frozen_key"
+			dependencies: ["62C47635A38D14F3"]
+		}
+		{
+			id: "66706F18E77F62B3"
+			title: "Greed"
+			x: 2.0d
+			y: 3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6BCA9B418885BE2C"
+					type: "advancement"
+					advancement: "aquamirae:adventure/obtain_dagger_of_greed"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6AEB41C1F60D2E0D"
+					type: "item"
+					item: "minecraft:glow_ink_sac"
+					count: 3
+				}
+			]
+			subtitle: "Find Dagger of Greed"
+			icon: "aquamirae:dagger_of_greed"
+			dependencies: ["67FA8705B1AB431E"]
+		}
+		{
+			id: "6433BC4CD67AF9F0"
+			title: "Heart of the Storm"
+			x: 4.0d
+			y: 3.5d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6C9BC5B387F7F91C"
+					type: "advancement"
+					advancement: "aquamirae:adventure/obtain_rune_of_the_storm"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6018DA5592967662"
+					type: "item"
+					item: "minecraft:cooked_salmon"
+					count: 6
+				}
+				{
+					id: "6EDB7FEE8BAE49DC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Find Rune of the Storm"
+			icon: "aquamirae:rune_of_the_storm"
+			dependencies: ["67FA8705B1AB431E"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6ABC3EFFA80D8593"
+			title: "A Light Below"
+			x: 2.0d
+			y: -4.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "699A0B7FD329216F"
+					type: "item"
+					item: "minecraft:sea_lantern"
+					count: 4
+				}
+				{
+					id: "60E08C72EDD08492"
+					type: "item"
+					item: "minecraft:magma_block"
+					count: 4
+				}
+				{
+					id: "66F93B6C5A4663C2"
+					type: "item"
+					item: "minecraft:soul_sand"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "69E2483D91CF50FE"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 12
+				}
+				{
+					id: "6C4D61EBDF51F913"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Prepare twin bubble lifts with separate entrances. Use source water all the way up."
+			description: ["Milestone: Ice Maze. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:heart_of_the_sea"
+			dependencies: ["62DDBE8825D423AA"]
+		}
+		{
+			id: "666206D2C40EBCAD"
+			title: "Keep the Strait Open"
+			x: 10.0d
+			y: 1.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6EAD6006EFD49BD4"
+					type: "item"
+					item: "minecraft:conduit"
+				}
+				{
+					id: "60B8DBC98FB3C814"
+					type: "item"
+					item: "minecraft:prismarine"
+					count: 42
+				}
+				{
+					id: "69BFCDAE240701AD"
+					type: "kill"
+					entity: "minecraft:guardian"
+					value: 8
+				}
+			]
+			rewards: [
+				{
+					id: "69CA7DB46A067BCF"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 2
+				}
+				{
+					id: "6DD8B3D393C85C9C"
+					type: "item"
+					item: "minecraft:name_tag"
+				}
+				{
+					id: "6FA14494DDA9B606"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Clear the guardians and bring a complete frame for an underwater refuge."
+			description: ["Milestone: Exploration. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:heart_of_the_sea"
+			dependencies: ["62C47635A38D14F3"]
+		}
+	]
+}

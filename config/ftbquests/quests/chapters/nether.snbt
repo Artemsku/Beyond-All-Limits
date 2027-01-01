@@ -1,0 +1,285 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nether"
+	group: ""
+	icon: "minecraft:blaze_rod"
+	id: "664E4DB05000A0AB"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["78A5634158EFFC99"]
+			id: "294635DC48BBC9A8"
+			shape: "pentagon"
+			size: 2.0d
+			subtitle: "Ten obsidian and a Flint and Steel. The Nether is not kind to the unprepared."
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "3A10DA7C382DBA57"
+				type: "dimension"
+			}]
+			title: "Into the Fire"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["294635DC48BBC9A8"]
+			id: "28ADC3A7BB1AA4B5"
+			rewards: [{
+				count: 8
+				id: "62FE4C7F6AAFA230"
+				item: "minecraft:nether_bricks"
+				type: "item"
+			}]
+			subtitle: "Nether Fortresses are the only place to find Blazes and Wither Skeletons."
+			tasks: [{
+				advancement: "minecraft:nether/find_fortress"
+				criterion: ""
+				id: "27AB7E22B6F6BF0E"
+				type: "advancement"
+			}]
+			title: "A Fortress in the Dark"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["28ADC3A7BB1AA4B5"]
+			id: "12DC666BDA046D42"
+			rewards: [{
+				count: 4
+				id: "32A11D03F9DEE17B"
+				item: "minecraft:blaze_powder"
+				type: "item"
+			}]
+			subtitle: "Blaze Rods are needed for brewing and for Eyes of Ender."
+			tasks: [{
+				count: 6L
+				id: "78CCDDF0F03EB602"
+				item: { Count: 6, id: "minecraft:blaze_rod" }
+				type: "item"
+			}]
+			title: "Blaze Rods"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["12DC666BDA046D42"]
+			id: "37DEA66793DE7A6C"
+			rewards: [{
+				count: 8
+				id: "41A77872122DFEB8"
+				item: "minecraft:glass_bottle"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Build a Brewing Stand and brew your first potion. Fire Resistance is your best friend here."
+			tasks: [{
+				advancement: "minecraft:nether/brew_potion"
+				criterion: ""
+				id: "71560532A6D973F5"
+				type: "advancement"
+			}]
+			title: "Bottled Magic"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["28ADC3A7BB1AA4B5"]
+			id: "533452B545AA9758"
+			rewards: [{
+				count: 8
+				id: "6FDA09F6341F8632"
+				item: "minecraft:coal"
+				type: "item"
+			}]
+			subtitle: "Three skulls summon the Wither. Killing Wither Skeletons is the only reliable source."
+			tasks: [{
+				count: 3L
+				id: "65671966108CA52E"
+				item: { Count: 3, id: "minecraft:wither_skeleton_skull" }
+				type: "item"
+			}]
+			title: "Wither Skulls"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["533452B545AA9758"]
+			id: "41870D862BF41E34"
+			rewards: [{
+				id: "0913E7B9DC9EED0D"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Place the skulls on soul sand, then finish the fight. Its Nether Star opens the Wyvern tier of Draconic Evolution."
+			tasks: [{
+				entity: "minecraft:wither"
+				id: "4028AD4C3AFDAE5B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Defeat the Wither"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["294635DC48BBC9A8"]
+			id: "2D9EAF00367430EA"
+			rewards: [{
+				count: 8
+				id: "3356C62607EB8E99"
+				item: "minecraft:gold_ingot"
+				type: "item"
+			}]
+			subtitle: "Ancient Debris hides at Y 8-22. It is blast resistant - mine it, do not blow it up."
+			tasks: [{
+				count: 4L
+				id: "3293BC5F9CCED961"
+				item: { Count: 4, id: "minecraft:ancient_debris" }
+				type: "item"
+			}]
+			title: "Ancient Debris"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2D9EAF00367430EA"]
+			id: "3AA8D07810E5A578"
+			rewards: [
+				{
+					count: 8
+					id: "1D6C19D94B15470F"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					id: "59DE4660ED5908AD"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "diamond"
+			size: 1.3d
+			subtitle: "Combine Netherite Scrap with Gold in a Smithing Table. The best vanilla gear starts here."
+			tasks: [{
+				id: "54CB16B258ECEAE3"
+				item: "minecraft:netherite_ingot"
+				type: "item"
+			}]
+			title: "Netherite"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["294635DC48BBC9A8"]
+			id: "02FB67249A6512D5"
+			rewards: [{
+				count: 4
+				id: "4D6B4D7D69F545DD"
+				item: "minecraft:gunpowder"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Ghasts cry when they die. Their tears brew Regeneration - the most valuable potion in the Nether."
+			tasks: [{
+				count: 2L
+				id: "5A14DE8E00BD1A66"
+				item: { Count: 2, id: "minecraft:ghast_tear" }
+				type: "item"
+			}]
+			title: "Ghast Tears"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["12DC666BDA046D42"]
+			id: "46626BF24354BF43"
+			rewards: [{
+				count: 4
+				id: "039845EE333AED8B"
+				item: "minecraft:slime_ball"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Blaze Powder and Slime Balls make Magma Cream. Fire Resistance potions need it."
+			tasks: [{
+				count: 4L
+				id: "3752FF3AB7B5F4D1"
+				item: { Count: 4, id: "minecraft:magma_cream" }
+				type: "item"
+			}]
+			title: "Magma Cream"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["294635DC48BBC9A8"]
+			id: "0138C947611BF052"
+			rewards: [{
+				count: 2
+				id: "49E17DCF0C28A723"
+				item: "minecraft:quartz_block"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Quartz is everywhere in the Nether. It is used in comparators, observers and every redstone build."
+			tasks: [{
+				count: 16L
+				id: "1D885BD58B8A7568"
+				item: {
+					Count: 16
+					id: "minecraft:quartz"
+				}
+				type: "item"
+			}]
+			title: "Nether Quartz"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["294635DC48BBC9A8"]
+			id: "6BC263C36475A209"
+			rewards: [{
+				count: 8
+				id: "4CAAE43F8E5CC7BE"
+				item: "minecraft:glowstone_dust"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Glowstone lights an area without torches. It also brews Thick potions and builds Respawn Anchors."
+			tasks: [{
+				count: 16L
+				id: "472CA95CF60BB73F"
+				item: { Count: 16, id: "minecraft:glowstone" }
+				type: "item"
+			}]
+			title: "Glowstone"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			id: "216338DCE0F150F7"
+			rewards: [{
+				count: 4
+				id: "5227A3F0898325F7"
+				item: "minecraft:glowstone"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.2d
+			subtitle: "Beds explode in the Nether. A charged Respawn Anchor is the only safe way to set your spawn here."
+			tasks: [{
+				id: "4E59DA0B4794C5A3"
+				item: "minecraft:respawn_anchor"
+				type: "item"
+			}]
+			title: "A Nether Bed"
+			x: 6.0d
+			y: 4.5d
+		}
+	]
+	title: "Nether"
+}

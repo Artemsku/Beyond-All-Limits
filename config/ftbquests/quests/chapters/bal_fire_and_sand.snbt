@@ -1,0 +1,873 @@
+{
+	filename: "bal_fire_and_sand"
+	id: "6CDD884A07BE8E65"
+	title: "Fire and Sand"
+	icon: "minecraft:lava_bucket"
+	group: "61FFF69D318A78C6"
+	order_index: 28
+	quest_links: []
+	quests: [
+		{
+			id: "67C2CC8E052FB754"
+			title: "Fire and Sand • Departure"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "668B91B28B5A900F"
+					type: "item"
+					item: "minecraft:clay_ball"
+					count: 8
+				}
+				{
+					id: "6C246E0D78DCAF02"
+					type: "item"
+					item: "minecraft:gravel"
+					count: 8
+				}
+				{
+					id: "68230EA762EFF84E"
+					type: "item"
+					item: "minecraft:sand"
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "6371550D0A8AC42F"
+					type: "item"
+					item: "minecraft:lantern"
+					count: 2
+				}
+			]
+			description: ["Start with a small melter. Keep sand casts for prototypes and save gold casts for parts you will pour repeatedly.", "Keep the supplies in your inventory. Each branch opens here. The square milestones lead to special orders. Unconnected tasks can be completed in any order."]
+			icon: "minecraft:lava_bucket"
+			size: 1.3d
+		}
+		{
+			id: "601CEBDB4EC12391"
+			title: "Tinker In Training"
+			x: 2.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6105A66D6C42513B"
+					type: "advancement"
+					advancement: "tconstruct:tools/materials_and_you"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6287753A42CB5D34"
+					type: "item"
+					item: "minecraft:clay_ball"
+					count: 12
+				}
+			]
+			subtitle: "Craft Materials and You, the introduction book into Tinkers' Construct"
+			icon: "tconstruct:materials_and_you"
+			dependencies: ["67C2CC8E052FB754"]
+		}
+		{
+			id: "6CEE740E9E25A815"
+			title: "Nether Smelting"
+			x: 4.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "63A2779492668F0B"
+					type: "advancement"
+					advancement: "tconstruct:foundry/fantastic_foundry"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6742CAE8BB4F96A0"
+					type: "item"
+					item: "minecraft:sand"
+					count: 12
+				}
+			]
+			subtitle: "Create fantastic foundry, the nether smelting guidebook"
+			icon: "tconstruct:fantastic_foundry"
+			dependencies: ["601CEBDB4EC12391"]
+		}
+		{
+			id: "68842B5254474CFB"
+			title: "Basic Alloyer"
+			x: 6.0d
+			y: -5.25d
+			shape: "square"
+			tasks: [
+				{
+					id: "6AFC3A14041B472B"
+					type: "advancement"
+					advancement: "tconstruct:foundry/alloyer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D0B3625FC6006DD"
+					type: "item"
+					item: "minecraft:gravel"
+					count: 12
+				}
+				{
+					id: "69A2918C4DC3B0DC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			description: ["Create a basic alloying setup using an alloyer, a fuel tank, some ingot tanks, a casting table, a casting basin, and a faucet", "Feed the two input metals separately so the output tank stays clear."]
+			icon: "tconstruct:scorched_alloyer"
+			dependencies: ["6CEE740E9E25A815"]
+		}
+		{
+			id: "63485D2BDE41043F"
+			title: "Blazing Blood"
+			x: 8.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "621DEEAFFEF0C35B"
+					type: "advancement"
+					advancement: "tconstruct:foundry/blaze"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "696CD3D9706600C3"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 2
+				}
+				{
+					id: "6326FDEF608794C6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Fill a tank with blazing blood"
+			icon: "tconstruct:scorched_fuel_gauge"
+			dependencies: ["67C2CC8E052FB754"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6A2E92AF3CA86B21"
+			title: "Rich Lighting"
+			x: 10.0d
+			y: -5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6E0B7032D8433C20"
+					type: "advancement"
+					advancement: "tconstruct:foundry/manyullyn_lanterns"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "691F9AB511C6C71B"
+					type: "item"
+					item: "minecraft:charcoal"
+					count: 8
+				}
+				{
+					id: "6DC01679F7544B90"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Create a full stack of seared or scorched lanterns filled with molten manyullyn"
+			icon: "tconstruct:scorched_lantern"
+			dependencies: ["67C2CC8E052FB754"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6B6287EB85E95FB6"
+			title: "Smeltery Recruit"
+			x: 12.0d
+			y: -5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "648B114276FCF1B6"
+					type: "advancement"
+					advancement: "tconstruct:smeltery/puny_smelting"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A996794195F031F"
+					type: "item"
+					item: "minecraft:clay_ball"
+					count: 12
+				}
+			]
+			subtitle: "Craft the guidebook puny smelting"
+			icon: "tconstruct:puny_smelting"
+			dependencies: ["601CEBDB4EC12391"]
+		}
+		{
+			id: "68385DB261AC3D2F"
+			title: "Basic Meltery"
+			x: 2.0d
+			y: -1.75d
+			shape: "square"
+			tasks: [
+				{
+					id: "6A1172D011135A27"
+					type: "advancement"
+					advancement: "tconstruct:smeltery/melter"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6901147D1E3F98FC"
+					type: "item"
+					item: "minecraft:gravel"
+					count: 12
+				}
+				{
+					id: "6C7BC8099EA37B59"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			description: ["Make a basic melting setup with a melter, a heater or tank, a casting basin, a casting table, and a faucet", "Leave one face of the melter accessible for a faucet. Place a casting table underneath."]
+			icon: "tconstruct:seared_melter"
+			dependencies: ["67C2CC8E052FB754"]
+		}
+		{
+			id: "61CDFE82D5B5673B"
+			title: "Cast Collector"
+			x: 4.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6F65FE13B76D76B4"
+					type: "advancement"
+					advancement: "tconstruct:smeltery/cast_collector"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6DC91155446AF55A"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 2
+				}
+				{
+					id: "6B6E11A39688D4FC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Collect one of each gold cast"
+			icon: "tconstruct:hammer_head_cast"
+			dependencies: ["67C2CC8E052FB754"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "66F3E99C6E137E3C"
+			title: "Ability Master"
+			x: 6.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "69FB9472A750D6D9"
+					type: "advancement"
+					advancement: "tconstruct:smeltery/abilities"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E284A5835AE5316"
+					type: "item"
+					item: "minecraft:charcoal"
+					count: 8
+				}
+				{
+					id: "6E445F432D1F64AE"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Apply every single default ability modifier to a tool at least once"
+			icon: "tconstruct:silky_cloth"
+			dependencies: ["67C2CC8E052FB754"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "673CC7FACFA392DE"
+			title: "Tool Forge"
+			x: 8.0d
+			y: -1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6DBAF9DBD03D756D"
+					type: "advancement"
+					advancement: "tconstruct:smeltery/tool_forge"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "60AC6914F81A3E8A"
+					type: "item"
+					item: "minecraft:clay_ball"
+					count: 12
+				}
+				{
+					id: "608DFF0FF9785503"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Forge one of every broad tool in the anvil"
+			icon: "tconstruct:vein_hammer"
+			dependencies: ["67C2CC8E052FB754"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "63B0B56914406AF7"
+			title: "Part Builder"
+			x: 10.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6A06DBB72B6C95AC"
+					type: "advancement"
+					advancement: "tconstruct:tools/part_builder"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69D832B49B066B3C"
+					type: "item"
+					item: "minecraft:sand"
+					count: 12
+				}
+			]
+			subtitle: "Create a part builder, your first step to making tools"
+			icon: "tconstruct:part_builder"
+			dependencies: ["67C2CC8E052FB754"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6CDAEBEB3CF54AED"
+			title: "Modification"
+			x: 12.0d
+			y: -1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "61180BFB0BAC0758"
+					type: "advancement"
+					advancement: "tconstruct:tools/modified"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D3823261239397E"
+					type: "item"
+					item: "minecraft:gravel"
+					count: 12
+				}
+			]
+			subtitle: "Apply a modifier to a tinker tool"
+			icon: "minecraft:redstone"
+			dependencies: ["67C2CC8E052FB754"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "655A71418C9F3226"
+			title: "All the Upgrades"
+			x: 2.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6D5E0FA874589E73"
+					type: "advancement"
+					advancement: "tconstruct:tools/upgrade_slots"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6BFA3BA313785BD2"
+					type: "item"
+					item: "minecraft:charcoal"
+					count: 8
+				}
+				{
+					id: "61D71B04C622E59A"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 4
+				}
+			]
+			subtitle: "Give a tool 6 more upgrade slots using writable, recapitated, harmonious, forecast, and gilded"
+			icon: "minecraft:writable_book"
+			dependencies: ["67C2CC8E052FB754"]
+		}
+		{
+			id: "69EF9F7CDF17B550"
+			title: "Tool Smith"
+			x: 4.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6332D7DF291683F9"
+					type: "advancement"
+					advancement: "tconstruct:tools/tool_smith"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6EC31F57D0732CAB"
+					type: "item"
+					item: "minecraft:clay_ball"
+					count: 12
+				}
+				{
+					id: "6CF749ECA8E8D7CB"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Create one of every default small tool"
+			icon: "tconstruct:pickaxe"
+			dependencies: ["67C2CC8E052FB754"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "62E10053EDEA69EE"
+			title: "Material Master"
+			x: 6.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "667A2E9C47CD921F"
+					type: "advancement"
+					advancement: "tconstruct:tools/material_master"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B524BA8F123683D"
+					type: "item"
+					item: "minecraft:sand"
+					count: 12
+				}
+				{
+					id: "6D6520AE81DFC4A1"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+			subtitle: "Use each default material at least once"
+			icon: "tconstruct:manyullyn_ingot"
+			dependencies: ["67C2CC8E052FB754"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "69E1AE47194D48BE"
+			title: "Tinker's Gadgetry"
+			x: 8.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6745FBAC01B0EDF0"
+					type: "advancement"
+					advancement: "tconstruct:world/tinkers_gadgetry"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "671A875A4738627B"
+					type: "item"
+					item: "minecraft:gravel"
+					count: 12
+				}
+			]
+			subtitle: "Craft Tinker's Gadgetry to begin exploring the world"
+			icon: "tconstruct:tinkers_gadgetry"
+			dependencies: ["67C2CC8E052FB754"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6EEE55D0AA892411"
+			title: "Archeologists"
+			x: 10.0d
+			y: 1.75d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6F10F7693ECCEB78"
+					type: "advancement"
+					advancement: "tconstruct:world/ancient_tools"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6142ABC501D309CB"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 2
+				}
+				{
+					id: "6D48F361BF50A8B3"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+			]
+			subtitle: "Discover all original types of ancient tool"
+			icon: "tconstruct:battlesign"
+			dependencies: ["69E1AE47194D48BE"]
+		}
+		{
+			id: "616920BFD64FA4B9"
+			title: "Blood Island"
+			x: 12.0d
+			y: 1.75d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6EA0987F3CCB18B2"
+					type: "advancement"
+					advancement: "tconstruct:world/blood_island"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "611629A3E9CA9CC7"
+					type: "item"
+					item: "minecraft:charcoal"
+					count: 8
+				}
+				{
+					id: "6AA43F98973F5571"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Locate a blood island in the nether lava ocean"
+			icon: "tconstruct:blood_slime_sapling"
+			dependencies: ["69E1AE47194D48BE"]
+		}
+		{
+			id: "6DB36080654DA414"
+			title: "Clay Island"
+			x: 2.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "648140A7F4FFB9DC"
+					type: "advancement"
+					advancement: "tconstruct:world/clay_island"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6663B37BC1DA4D6E"
+					type: "item"
+					item: "minecraft:sand"
+					count: 12
+				}
+				{
+					id: "6A0516B226AF292B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Locate a clay island in the sky"
+			icon: "minecraft:clay_ball"
+			dependencies: ["67C2CC8E052FB754"]
+		}
+		{
+			id: "6A380DAF919CAF18"
+			title: "Earthslime Island"
+			x: 4.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "618859119457539B"
+					type: "advancement"
+					advancement: "tconstruct:world/earth_island"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65E2195B0197C5C1"
+					type: "item"
+					item: "minecraft:gravel"
+					count: 12
+				}
+				{
+					id: "6EE6432893784D8C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Locate an earthslime island in the ocean"
+			icon: "tconstruct:earth_slime_sapling"
+			dependencies: ["67C2CC8E052FB754"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6B7BF5AEFE047794"
+			title: "Enderslime Island"
+			x: 6.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "62979A791DB192A1"
+					type: "advancement"
+					advancement: "tconstruct:world/ender_island"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6703BDEC124782D0"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 2
+				}
+				{
+					id: "66F3EC0262D4003C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Locate an enderslime island in the end outer islands"
+			icon: "tconstruct:ender_slime_sapling"
+			dependencies: ["67C2CC8E052FB754"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "679A0514DA66BDEE"
+			title: "Pig Piggyback"
+			x: 8.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "6E6222D85E7A64D4"
+					type: "advancement"
+					advancement: "tconstruct:world/piggybackpack"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "61A2A4D0A8030D54"
+					type: "item"
+					item: "minecraft:charcoal"
+					count: 8
+				}
+				{
+					id: "6AAF7D4A393470E2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Pick up a pig with a piggybackpack"
+			icon: "tconstruct:piggy_backpack"
+			dependencies: ["67C2CC8E052FB754"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "6235C86FD4A86073"
+			title: "Skyslime Island"
+			x: 10.0d
+			y: 5.25d
+			shape: "circle"
+			tasks: [
+				{
+					id: "643CFF96B6558356"
+					type: "advancement"
+					advancement: "tconstruct:world/sky_island"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A4B7119CB7FB562"
+					type: "item"
+					item: "minecraft:clay_ball"
+					count: 12
+				}
+				{
+					id: "6B3C66EEEAED0E77"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "Locate a skyslime island in the sky"
+			icon: "tconstruct:sky_slime_sapling"
+			dependencies: ["67C2CC8E052FB754"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "679F67156148B3E1"
+			title: "Skull Collector"
+			x: 12.0d
+			y: 5.25d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "642F6EC4C32ADA64"
+					type: "advancement"
+					advancement: "tconstruct:world/slimeskull"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6CFF99324D3EA958"
+					type: "item"
+					item: "minecraft:sand"
+					count: 12
+				}
+				{
+					id: "6263C8B6EBD04D2E"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 6
+				}
+			]
+			subtitle: "Craft every type of slimeskull"
+			icon: "tconstruct:slime_helmet"
+			dependencies: ["67C2CC8E052FB754"]
+			hide_dependency_lines: true
+		}
+		{
+			id: "61B51EC00700ABA0"
+			title: "Casting Shift"
+			x: 2.0d
+			y: -3.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "677D2539962CF1FA"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 8
+				}
+				{
+					id: "62FFD55EB2D219EE"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 16
+				}
+				{
+					id: "69C7CCB30C352DA2"
+					type: "item"
+					item: "minecraft:glass"
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "62A8514085DABACB"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 2
+				}
+				{
+					id: "657380653D26AEB9"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 8
+				}
+			]
+			subtitle: "Plan a batch of reusable casts. Keep your glass supply separate from the alloys."
+			description: ["Milestone: Basic Meltery. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:lava_bucket"
+			dependencies: ["68385DB261AC3D2F"]
+		}
+		{
+			id: "627572679BBF94A5"
+			title: "The Foundry Bell"
+			x: 6.0d
+			y: -4.0d
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6823419E9E440EDA"
+					type: "item"
+					item: "minecraft:bell"
+				}
+				{
+					id: "6935197E99675E78"
+					type: "item"
+					item: "minecraft:iron_block"
+					count: 3
+				}
+				{
+					id: "65DF085B52A0BE24"
+					type: "item"
+					item: "create:brass_ingot"
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "6520A844C783EBD8"
+					type: "item"
+					item: "minecraft:emerald_block"
+				}
+				{
+					id: "6522F420B9C3A725"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			subtitle: "Mount a shift bell beside the casting line. Bring its brass fittings and iron supports together."
+			description: ["Milestone: Basic Alloyer. Check the task list for the exact requirements. Equipment stays with you."]
+			icon: "minecraft:lava_bucket"
+			dependencies: ["68842B5254474CFB"]
+		}
+	]
+}

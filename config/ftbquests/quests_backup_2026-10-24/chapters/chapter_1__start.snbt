@@ -1,0 +1,126 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_1__start"
+	group: ""
+	id: "5D6F5BE1AB2C54C5"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "467B871C0CD54DD0"
+			rewards: [{
+				count: 4
+				id: "43E4C62E5B193CBC"
+				item: "minecraft:oak_log"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2B7C2043D7E0EC23"
+				item: "minecraft:crafting_table"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["467B871C0CD54DD0"]
+			id: "7ABC1310E64B2E9E"
+			rewards: [{
+				id: "67DFB0A41AC7F570"
+				item: "minecraft:furnace"
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "6BD0F2B0CEA28F74"
+				item: { Count: 8, id: "minecraft:cobblestone" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7ABC1310E64B2E9E"]
+			id: "2C602B9F73A025C9"
+			rewards: [{
+				count: 2
+				id: "02CA35F4472F08D4"
+				item: "minecraft:chest"
+				type: "item"
+			}]
+			tasks: [{
+				count: 2L
+				id: "23BC85CE46EF913A"
+				item: { Count: 2, id: "minecraft:chest" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C602B9F73A025C9"]
+			id: "6D9F8BD5460B63B8"
+			rewards: [{
+				id: "6826E89308013970"
+				item: {
+					Count: 1
+					id: "minecraft:iron_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "2F0728E49CECA460"
+				item: { Count: 4, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6D9F8BD5460B63B8"]
+			id: "637B647BFD1D79C0"
+			rewards: [
+				{
+					id: "0BFD92CCFE94D0DF"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					id: "2A5A1D6C54180D58"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "6375F561CBF889BA"
+				item: { Count: 2, id: "minecraft:gold_ingot" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["637B647BFD1D79C0"]
+			id: "78A5634158EFFC99"
+			rewards: [{
+				id: "1187907DAFDE3D24"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "5C65DD7C93A87403"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+	]
+	title: "Start"
+}
