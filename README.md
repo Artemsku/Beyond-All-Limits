@@ -1,47 +1,47 @@
-![Beyond All Limits — дирижабль над горами на закате](banner.png)
+![Beyond All Limits — an airship over the mountains at sunset](banner.png)
 
 <div align="center">
 
-**Русский**　·　[English](README.en.md)
+[Русский](README.ru.md)　·　**English**
 
-**317 модов　·　51 глава　·　1 500 квестов　·　Forge 47.4.10**
+**317 mods　·　51 chapters　·　1,500 quests　·　Forge 47.4.10**
 
-[Сборка на CurseForge](https://www.curseforge.com/minecraft/modpacks/beyond-all-limits)　 ✦ 　[Книга квестов](config/ftbquests/quests/chapters)　 ✦ 　[Манифест](manifest.json)
+[Get the pack on CurseForge](https://www.curseforge.com/minecraft/modpacks/beyond-all-limits)　 ✦ 　[Quest book](config/ftbquests/quests/chapters)　 ✦ 　[Manifest](manifest.json)
 
 </div>
 
-## Оставь место для четырёх рамок
+## Leave room for four item frames
 
-Когда будешь строить первый дом, оставь одну стену свободной. Даже если через сотню часов ты переберёшься на летающую базу, а старый дом затеряется между заводом и стартовой площадкой. В финале **Beyond All Limits** у тебя будет повод туда вернуться.
+When you build your first house, leave one wall bare. A hundred hours from now, you might be living aboard an airship, your old house barely visible between the factory and the launchpad. The final quest in **Beyond All Limits** will give you a reason to come home.
 
-## Чем займёмся сегодня?
+## What’s on the agenda today?
 
-| Задание | Что тебя ждёт |
+| Quest | Your challenge |
 | :--- | :--- |
-| 🛩️ [The Phantom Squadron](config/ftbquests/quests/chapters/bal_flight_trials.snbt) | Сбей фантома из пушки и собери мембраны для ремонта крыльев. Меч придётся убрать. |
-| 🍲 [Inn at the Crossroads](config/ftbquests/quests/chapters/bal_the_cellar.snbt) | Открой трактир на перекрёстке. Составь безалкогольное меню для путников и оставь в инвентаре место под каждую миску и каждый торт. |
-| 🚀 [Samples from Mars](config/ftbquests/quests/chapters/bal_mission_control.snbt) | Высадись на Марсе и привези домой образцы с Луны и Марса. |
-| ✨ [The Four Seals](config/ftbquests/quests/chapters/bal_limits.snbt) | Пройди лётную школу, собери архив, закончи походное меню и закрой доску заказов. Для освещения зала понадобится звезда Незера. |
+| 🛩️ [The Phantom Squadron](config/ftbquests/quests/chapters/bal_flight_trials.snbt) | Shoot down a phantom with a cannon and collect membranes to patch your wings. Leave the sword at home. |
+| 🍲 [Inn at the Crossroads](config/ftbquests/quests/chapters/bal_the_cellar.snbt) | Open a roadside inn and serve travelers an alcohol-free menu. Save an inventory slot for each bowl and cake. |
+| 🚀 [Samples from Mars](config/ftbquests/quests/chapters/bal_mission_control.snbt) | Touch down on Mars and bring home a pair of samples, one from the Moon and one from Mars. |
+| ✨ [The Four Seals](config/ftbquests/quests/chapters/bal_limits.snbt) | Complete Flight School, The Archive, The Travelling Kitchen and Bounty Board. Bring a Nether Star to light the hall. |
 
 <details>
-<summary><strong>А что вешать в рамки?</strong> · Спойлер к последнему квесту</summary>
+<summary><strong>So what goes in the frames?</strong> · Final quest spoiler</summary>
 
-Собери четыре предмета одновременно. После сдачи они останутся у тебя.
+Have all four items in your inventory at once. You get to keep them when you turn in the quest.
 
-| Первая рамка | Вторая | Третья | Четвёртая |
+| First frame | Second | Third | Fourth |
 | :---: | :---: | :---: | :---: |
-| Очки авиатора | Терминал создания | Яблочный пирог | Око пустоты |
+| Aviator’s Goggles | Crafting Terminal | Apple Pie | Void Eye |
 | Aeronautics | Applied Energistics 2 | Farmer’s Delight | Cataclysm |
 
-Да, пирог тоже нужен. Постарайся не съесть его по дороге домой.
+Yes, you need the pie. Try not to eat it on the way home.
 
 </details>
 
-## Что лежит в репозитории
+## What’s in this repository?
 
-Здесь хранятся [квесты FTB Quests](config/ftbquests) и [список модов](manifest.json) для **Minecraft Java 1.20.1**. Чтобы поиграть, скачай [готовую сборку на CurseForge](https://www.curseforge.com/minecraft/modpacks/beyond-all-limits). Версия квестов в `main` может опережать релиз.
+This repository contains the [FTB Quests files](config/ftbquests) and [mod list](manifest.json) for **Minecraft Java Edition 1.20.1**. To play, [download the modpack on CurseForge](https://www.curseforge.com/minecraft/modpacks/beyond-all-limits). The quests on `main` may be ahead of the latest release.
 
-Для проверки квестов закрой игру, сохрани копию мира и папки `config/ftbquests`, затем замени эту папку в тестовом инстансе одноимённой папкой из репозитория.
+To test the quests, close the game and back up your world and the `config/ftbquests` folder. Then replace that folder in your test instance with the copy from this repository.
 
 > [!NOTE]
-> В `manifest.json` указаны 309 файлов CurseForge. Ещё 8 модов перечислены в дополнительном поле `additionalMods` с контрольными суммами SHA-256. Стандартный импорт CurseForge их пропустит. Сами JAR-файлы в репозиторий не входят.
+> The `manifest.json` file lists 309 CurseForge files. The custom `additionalMods` field lists 8 more mods with their SHA-256 checksums. The standard CurseForge importer skips those 8 mods. This repository contains no mod JARs.
