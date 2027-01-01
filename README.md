@@ -2,6 +2,8 @@
 
 <div align="center">
 
+**Русский**　·　[English](README.en.md)
+
 **317 модов　·　51 глава　·　1 500 квестов　·　Forge 47.4.10**
 
 [Сборка на CurseForge](https://www.curseforge.com/minecraft/modpacks/beyond-all-limits)　 ✦ 　[Книга квестов](config/ftbquests/quests/chapters)　 ✦ 　[Манифест](manifest.json)
